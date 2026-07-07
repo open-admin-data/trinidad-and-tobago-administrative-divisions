@@ -1,0 +1,45 @@
+{
+  "id": "TT36L046",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Brasso",
+    "en": "Brasso",
+    "slug": "brasso-tt36l046"
+  },
+  "code": {
+    "id": "TT36L046",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT36",
+    "level": 1,
+    "name": {
+      "local": "Couva-Tabaquite-Talparo",
+      "en": "Couva-Tabaquite-Talparo",
+      "slug": "couva-tabaquite-talparo-tt36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.412",
+    "lon": "-61.321"
+  },
+  "metadata": {},
+  "source": {}
+}

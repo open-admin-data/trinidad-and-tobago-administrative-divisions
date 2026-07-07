@@ -1,0 +1,45 @@
+{
+  "id": "TT32L005",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "La Pastora",
+    "en": "La Pastora",
+    "slug": "la-pastora-tt32l005"
+  },
+  "code": {
+    "id": "TT32L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT32",
+    "level": 1,
+    "name": {
+      "local": "San Juan-Laventille",
+      "en": "San Juan-Laventille",
+      "slug": "san-juan-laventille-tt32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.717",
+    "lon": "-61.467"
+  },
+  "metadata": {},
+  "source": {}
+}

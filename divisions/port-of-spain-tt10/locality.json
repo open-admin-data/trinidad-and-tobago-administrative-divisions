@@ -1,0 +1,587 @@
+[
+  {
+    "id": "TT10L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Belmont",
+      "en": "Belmont",
+      "slug": "belmont-tt10l010"
+    },
+    "code": {
+      "id": "TT10L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.668",
+      "lon": "-61.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Boissiere Village",
+      "en": "Boissiere Village",
+      "slug": "boissiere-village-tt10l009"
+    },
+    "code": {
+      "id": "TT10L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.667",
+      "lon": "-61.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Corbeaux Town",
+      "en": "Corbeaux Town",
+      "slug": "corbeaux-town-tt10l003"
+    },
+    "code": {
+      "id": "TT10L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-61.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Earthigg",
+      "en": "Earthigg",
+      "slug": "earthigg-tt10l012"
+    },
+    "code": {
+      "id": "TT10L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.667",
+      "lon": "-61.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "East Dry River",
+      "en": "East Dry River",
+      "slug": "east-dry-river-tt10l008"
+    },
+    "code": {
+      "id": "TT10L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.656",
+      "lon": "-61.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gonzales",
+      "en": "Gonzales",
+      "slug": "gonzales-tt10l013"
+    },
+    "code": {
+      "id": "TT10L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.659",
+      "lon": "-61.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Basse",
+      "en": "La Basse",
+      "slug": "la-basse-tt10l004"
+    },
+    "code": {
+      "id": "TT10L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-61.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mucurapo",
+      "en": "Mucurapo",
+      "slug": "mucurapo-tt10l001"
+    },
+    "code": {
+      "id": "TT10L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.667",
+      "lon": "-61.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Peru",
+      "en": "Peru",
+      "slug": "peru-tt10l007"
+    },
+    "code": {
+      "id": "TT10L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.664",
+      "lon": "-61.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Port-of-Spain",
+      "en": "Port-of-Spain",
+      "slug": "port-of-spain-tt10l002"
+    },
+    "code": {
+      "id": "TT10L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.652",
+      "lon": "-61.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Clair",
+      "en": "Saint Clair",
+      "slug": "saint-clair-tt10l005"
+    },
+    "code": {
+      "id": "TT10L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.67",
+      "lon": "-61.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint James",
+      "en": "Saint James",
+      "slug": "saint-james-tt10l006"
+    },
+    "code": {
+      "id": "TT10L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.672",
+      "lon": "-61.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT10L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Woodbrook",
+      "en": "Woodbrook",
+      "slug": "woodbrook-tt10l011"
+    },
+    "code": {
+      "id": "TT10L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT10",
+        "level": 1,
+        "name": {
+          "local": "Port of Spain",
+          "en": "Port of Spain",
+          "slug": "port-of-spain-tt10"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.664",
+      "lon": "-61.528"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

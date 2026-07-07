@@ -1,0 +1,45 @@
+{
+  "id": "TT32L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "El Socorro",
+    "en": "El Socorro",
+    "slug": "el-socorro-tt32l004"
+  },
+  "code": {
+    "id": "TT32L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT32",
+    "level": 1,
+    "name": {
+      "local": "San Juan-Laventille",
+      "en": "San Juan-Laventille",
+      "slug": "san-juan-laventille-tt32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.637",
+    "lon": "-61.455"
+  },
+  "metadata": {},
+  "source": {}
+}

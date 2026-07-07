@@ -1,0 +1,109 @@
+# Diego Martin — Trinidad and Tobago Administrative Divisions
+
+> 20 localitys
+> Code: TT31
+> Coordinates: 10.708, -61.558
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Bayshore
+
+Code: TT31L008, Coordinates: 10.678, -61.566
+
+
+### Cameron
+
+Code: TT31L006, Coordinates: 10.717, -61.55
+
+
+### Carenage
+
+Code: TT31L001, Coordinates: 10.689, -61.593
+
+
+### Coco
+
+Code: TT31L013, Coordinates: 10.683, -61.583
+
+
+### Cocorite
+
+Code: TT31L020, Coordinates: 10.681, -61.549
+
+
+### Coolie Block
+
+Code: TT31L009, Coordinates: 10.733, -61.55
+
+
+### Dibe
+
+Code: TT31L002, Coordinates: 10.683, -61.531
+
+
+### Diego Martin
+
+Code: TT31L010, Coordinates: 10.721, -61.566
+
+
+### Four Roads
+
+Code: TT31L012, Coordinates: 10.688, -61.56
+
+
+### Glencoe
+
+Code: TT31L014, Coordinates: 10.682, -61.574
+
+
+### Goodwood Park
+
+Code: TT31L015, Coordinates: 10.683, -61.569
+
+
+### Green Hill
+
+Code: TT31L011, Coordinates: 10.731, -61.563
+
+
+### La Finette
+
+Code: TT31L004, Coordinates: 10.731, -61.516
+
+
+### Maraval
+
+Code: TT31L003, Coordinates: 10.707, -61.51
+
+
+### Mount Pleasant
+
+Code: TT31L018, Coordinates: 10.713, -61.61
+
+
+### Petit Valley
+
+Code: TT31L017, Coordinates: 10.7, -61.547
+
+
+### Riche Plaine
+
+Code: TT31L016, Coordinates: 10.717, -61.567
+
+
+### Saint Ann&#39;s
+
+Code: TT31L007, Coordinates: 10.677, -61.513
+
+
+### Sea View Gardens
+
+Code: TT31L019, Coordinates: 10.684, -61.582
+
+
+### Sierra Leone
+
+Code: TT31L005, Coordinates: 10.707, -61.553
+
+

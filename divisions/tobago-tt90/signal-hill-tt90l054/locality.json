@@ -1,0 +1,45 @@
+{
+  "id": "TT90L054",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Signal Hill",
+    "en": "Signal Hill",
+    "slug": "signal-hill-tt90l054"
+  },
+  "code": {
+    "id": "TT90L054",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.18",
+    "lon": "-60.761"
+  },
+  "metadata": {},
+  "source": {}
+}

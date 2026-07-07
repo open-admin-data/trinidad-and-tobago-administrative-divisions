@@ -1,0 +1,45 @@
+{
+  "id": "TT90L007",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mary's Hill",
+    "en": "Mary's Hill",
+    "slug": "mary-s-hill-tt90l007"
+  },
+  "code": {
+    "id": "TT90L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.205",
+    "lon": "-60.756"
+  },
+  "metadata": {},
+  "source": {}
+}

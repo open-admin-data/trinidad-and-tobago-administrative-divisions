@@ -1,0 +1,45 @@
+{
+  "id": "TT61L043",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Plum",
+    "en": "Plum",
+    "slug": "plum-tt61l043"
+  },
+  "code": {
+    "id": "TT61L043",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT61",
+    "level": 1,
+    "name": {
+      "local": "Sangre Grande",
+      "en": "Sangre Grande",
+      "slug": "sangre-grande-tt61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.5",
+    "lon": "-61.067"
+  },
+  "metadata": {},
+  "source": {}
+}

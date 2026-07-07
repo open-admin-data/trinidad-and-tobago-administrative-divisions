@@ -1,0 +1,45 @@
+{
+  "id": "TT36L051",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Saint Andrew",
+    "en": "Saint Andrew",
+    "slug": "saint-andrew-tt36l051"
+  },
+  "code": {
+    "id": "TT36L051",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT36",
+    "level": 1,
+    "name": {
+      "local": "Couva-Tabaquite-Talparo",
+      "en": "Couva-Tabaquite-Talparo",
+      "slug": "couva-tabaquite-talparo-tt36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.423",
+    "lon": "-61.479"
+  },
+  "metadata": {},
+  "source": {}
+}

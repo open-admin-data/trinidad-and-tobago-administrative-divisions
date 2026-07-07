@@ -1,0 +1,45 @@
+{
+  "id": "TT90L045",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Friendsfield",
+    "en": "Friendsfield",
+    "slug": "friendsfield-tt90l045"
+  },
+  "code": {
+    "id": "TT90L045",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.194",
+    "lon": "-60.712"
+  },
+  "metadata": {},
+  "source": {}
+}

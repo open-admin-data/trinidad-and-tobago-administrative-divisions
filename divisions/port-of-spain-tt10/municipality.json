@@ -1,0 +1,33 @@
+{
+  "id": "TT10",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Port of Spain",
+    "en": "Port of Spain",
+    "slug": "port-of-spain-tt10"
+  },
+  "code": {
+    "id": "TT10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.662",
+    "lon": "-61.513"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/port-of-spain-tt10/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

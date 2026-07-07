@@ -1,0 +1,5015 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/tt/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions",
+  "data": [
+    {
+      "id": "TT30",
+      "name": {
+        "local": "Arima",
+        "en": "Arima",
+        "slug": "arima-tt30"
+      },
+      "code": {
+        "id": "TT30",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT30L001",
+          "name": {
+            "local": "Arima",
+            "en": "Arima",
+            "slug": "arima-tt30l001"
+          },
+          "code": {
+            "id": "TT30L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT30L002",
+          "name": {
+            "local": "Malabar Settlement",
+            "en": "Malabar Settlement",
+            "slug": "malabar-settlement-tt30l002"
+          },
+          "code": {
+            "id": "TT30L002",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT40",
+      "name": {
+        "local": "Chaguanas",
+        "en": "Chaguanas",
+        "slug": "chaguanas-tt40"
+      },
+      "code": {
+        "id": "TT40",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT40L001",
+          "name": {
+            "local": "Chaguanas",
+            "en": "Chaguanas",
+            "slug": "chaguanas-tt40l001"
+          },
+          "code": {
+            "id": "TT40L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L002",
+          "name": {
+            "local": "Montrose",
+            "en": "Montrose",
+            "slug": "montrose-tt40l002"
+          },
+          "code": {
+            "id": "TT40L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L003",
+          "name": {
+            "local": "Cacandee Settlement",
+            "en": "Cacandee Settlement",
+            "slug": "cacandee-settlement-tt40l003"
+          },
+          "code": {
+            "id": "TT40L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L004",
+          "name": {
+            "local": "Cumberbatch",
+            "en": "Cumberbatch",
+            "slug": "cumberbatch-tt40l004"
+          },
+          "code": {
+            "id": "TT40L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L005",
+          "name": {
+            "local": "Lendor",
+            "en": "Lendor",
+            "slug": "lendor-tt40l005"
+          },
+          "code": {
+            "id": "TT40L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L006",
+          "name": {
+            "local": "Felicity",
+            "en": "Felicity",
+            "slug": "felicity-tt40l006"
+          },
+          "code": {
+            "id": "TT40L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L007",
+          "name": {
+            "local": "Jermingham Junction",
+            "en": "Jermingham Junction",
+            "slug": "jermingham-junction-tt40l007"
+          },
+          "code": {
+            "id": "TT40L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L008",
+          "name": {
+            "local": "Enterprise",
+            "en": "Enterprise",
+            "slug": "enterprise-tt40l008"
+          },
+          "code": {
+            "id": "TT40L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L009",
+          "name": {
+            "local": "Cunupia",
+            "en": "Cunupia",
+            "slug": "cunupia-tt40l009"
+          },
+          "code": {
+            "id": "TT40L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT40L010",
+          "name": {
+            "local": "Saint Thomas",
+            "en": "Saint Thomas",
+            "slug": "saint-thomas-tt40l010"
+          },
+          "code": {
+            "id": "TT40L010",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT36",
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      },
+      "code": {
+        "id": "TT36",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT36L001",
+          "name": {
+            "local": "California",
+            "en": "California",
+            "slug": "california-tt36l001"
+          },
+          "code": {
+            "id": "TT36L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L002",
+          "name": {
+            "local": "Couva",
+            "en": "Couva",
+            "slug": "couva-tt36l002"
+          },
+          "code": {
+            "id": "TT36L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L003",
+          "name": {
+            "local": "Claxton Bay",
+            "en": "Claxton Bay",
+            "slug": "claxton-bay-tt36l003"
+          },
+          "code": {
+            "id": "TT36L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L004",
+          "name": {
+            "local": "Carapichaima",
+            "en": "Carapichaima",
+            "slug": "carapichaima-tt36l004"
+          },
+          "code": {
+            "id": "TT36L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L005",
+          "name": {
+            "local": "Tabaquite",
+            "en": "Tabaquite",
+            "slug": "tabaquite-tt36l005"
+          },
+          "code": {
+            "id": "TT36L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L006",
+          "name": {
+            "local": "Couva",
+            "en": "Couva",
+            "slug": "couva-tt36l006"
+          },
+          "code": {
+            "id": "TT36L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L007",
+          "name": {
+            "local": "Exchange",
+            "en": "Exchange",
+            "slug": "exchange-tt36l007"
+          },
+          "code": {
+            "id": "TT36L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L008",
+          "name": {
+            "local": "Saint Marys",
+            "en": "Saint Marys",
+            "slug": "saint-marys-tt36l008"
+          },
+          "code": {
+            "id": "TT36L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L009",
+          "name": {
+            "local": "Flanagin Town",
+            "en": "Flanagin Town",
+            "slug": "flanagin-town-tt36l009"
+          },
+          "code": {
+            "id": "TT36L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L010",
+          "name": {
+            "local": "San Francisco Settlement",
+            "en": "San Francisco Settlement",
+            "slug": "san-francisco-settlement-tt36l010"
+          },
+          "code": {
+            "id": "TT36L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L011",
+          "name": {
+            "local": "Carolina",
+            "en": "Carolina",
+            "slug": "carolina-tt36l011"
+          },
+          "code": {
+            "id": "TT36L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L012",
+          "name": {
+            "local": "Madras Settlement",
+            "en": "Madras Settlement",
+            "slug": "madras-settlement-tt36l012"
+          },
+          "code": {
+            "id": "TT36L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L013",
+          "name": {
+            "local": "Piparo",
+            "en": "Piparo",
+            "slug": "piparo-tt36l013"
+          },
+          "code": {
+            "id": "TT36L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L014",
+          "name": {
+            "local": "Dowe",
+            "en": "Dowe",
+            "slug": "dowe-tt36l014"
+          },
+          "code": {
+            "id": "TT36L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L015",
+          "name": {
+            "local": "Brasso Venado",
+            "en": "Brasso Venado",
+            "slug": "brasso-venado-tt36l015"
+          },
+          "code": {
+            "id": "TT36L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L016",
+          "name": {
+            "local": "Waterloo",
+            "en": "Waterloo",
+            "slug": "waterloo-tt36l016"
+          },
+          "code": {
+            "id": "TT36L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L017",
+          "name": {
+            "local": "Palmiste",
+            "en": "Palmiste",
+            "slug": "palmiste-tt36l017"
+          },
+          "code": {
+            "id": "TT36L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L018",
+          "name": {
+            "local": "Butler",
+            "en": "Butler",
+            "slug": "butler-tt36l018"
+          },
+          "code": {
+            "id": "TT36L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L019",
+          "name": {
+            "local": "Chandernagore Settlement",
+            "en": "Chandernagore Settlement",
+            "slug": "chandernagore-settlement-tt36l019"
+          },
+          "code": {
+            "id": "TT36L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L020",
+          "name": {
+            "local": "Spring",
+            "en": "Spring",
+            "slug": "spring-tt36l020"
+          },
+          "code": {
+            "id": "TT36L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L021",
+          "name": {
+            "local": "Kelly Junction",
+            "en": "Kelly Junction",
+            "slug": "kelly-junction-tt36l021"
+          },
+          "code": {
+            "id": "TT36L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L022",
+          "name": {
+            "local": "El Quemado",
+            "en": "El Quemado",
+            "slug": "el-quemado-tt36l022"
+          },
+          "code": {
+            "id": "TT36L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L023",
+          "name": {
+            "local": "Chickland",
+            "en": "Chickland",
+            "slug": "chickland-tt36l023"
+          },
+          "code": {
+            "id": "TT36L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L024",
+          "name": {
+            "local": "Saint Margaret",
+            "en": "Saint Margaret",
+            "slug": "saint-margaret-tt36l024"
+          },
+          "code": {
+            "id": "TT36L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L025",
+          "name": {
+            "local": "Caratal",
+            "en": "Caratal",
+            "slug": "caratal-tt36l025"
+          },
+          "code": {
+            "id": "TT36L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L026",
+          "name": {
+            "local": "Los Atajos",
+            "en": "Los Atajos",
+            "slug": "los-atajos-tt36l026"
+          },
+          "code": {
+            "id": "TT36L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L027",
+          "name": {
+            "local": "Brasso Piedra",
+            "en": "Brasso Piedra",
+            "slug": "brasso-piedra-tt36l027"
+          },
+          "code": {
+            "id": "TT36L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L028",
+          "name": {
+            "local": "Basterhall",
+            "en": "Basterhall",
+            "slug": "basterhall-tt36l028"
+          },
+          "code": {
+            "id": "TT36L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L029",
+          "name": {
+            "local": "Nancoo Village",
+            "en": "Nancoo Village",
+            "slug": "nancoo-village-tt36l029"
+          },
+          "code": {
+            "id": "TT36L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L030",
+          "name": {
+            "local": "Ouplay",
+            "en": "Ouplay",
+            "slug": "ouplay-tt36l030"
+          },
+          "code": {
+            "id": "TT36L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L031",
+          "name": {
+            "local": "Jaitoo",
+            "en": "Jaitoo",
+            "slug": "jaitoo-tt36l031"
+          },
+          "code": {
+            "id": "TT36L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L032",
+          "name": {
+            "local": "Felicity Hall",
+            "en": "Felicity Hall",
+            "slug": "felicity-hall-tt36l032"
+          },
+          "code": {
+            "id": "TT36L032",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L033",
+          "name": {
+            "local": "Coryal",
+            "en": "Coryal",
+            "slug": "coryal-tt36l033"
+          },
+          "code": {
+            "id": "TT36L033",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L034",
+          "name": {
+            "local": "Spring Vale",
+            "en": "Spring Vale",
+            "slug": "spring-vale-tt36l034"
+          },
+          "code": {
+            "id": "TT36L034",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L035",
+          "name": {
+            "local": "Todd's Road",
+            "en": "Todd's Road",
+            "slug": "todd-s-road-tt36l035"
+          },
+          "code": {
+            "id": "TT36L035",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L036",
+          "name": {
+            "local": "Plaisance Park",
+            "en": "Plaisance Park",
+            "slug": "plaisance-park-tt36l036"
+          },
+          "code": {
+            "id": "TT36L036",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L037",
+          "name": {
+            "local": "Morichal",
+            "en": "Morichal",
+            "slug": "morichal-tt36l037"
+          },
+          "code": {
+            "id": "TT36L037",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L038",
+          "name": {
+            "local": "Upper Carapichaima",
+            "en": "Upper Carapichaima",
+            "slug": "upper-carapichaima-tt36l038"
+          },
+          "code": {
+            "id": "TT36L038",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L039",
+          "name": {
+            "local": "Las Lomas",
+            "en": "Las Lomas",
+            "slug": "las-lomas-tt36l039"
+          },
+          "code": {
+            "id": "TT36L039",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L040",
+          "name": {
+            "local": "Windsor Park",
+            "en": "Windsor Park",
+            "slug": "windsor-park-tt36l040"
+          },
+          "code": {
+            "id": "TT36L040",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L041",
+          "name": {
+            "local": "Longdenville",
+            "en": "Longdenville",
+            "slug": "longdenville-tt36l041"
+          },
+          "code": {
+            "id": "TT36L041",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L042",
+          "name": {
+            "local": "Brickfield",
+            "en": "Brickfield",
+            "slug": "brickfield-tt36l042"
+          },
+          "code": {
+            "id": "TT36L042",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L043",
+          "name": {
+            "local": "Orange Valley",
+            "en": "Orange Valley",
+            "slug": "orange-valley-tt36l043"
+          },
+          "code": {
+            "id": "TT36L043",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L044",
+          "name": {
+            "local": "Unis",
+            "en": "Unis",
+            "slug": "unis-tt36l044"
+          },
+          "code": {
+            "id": "TT36L044",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L045",
+          "name": {
+            "local": "Preysal",
+            "en": "Preysal",
+            "slug": "preysal-tt36l045"
+          },
+          "code": {
+            "id": "TT36L045",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L046",
+          "name": {
+            "local": "Brasso",
+            "en": "Brasso",
+            "slug": "brasso-tt36l046"
+          },
+          "code": {
+            "id": "TT36L046",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L047",
+          "name": {
+            "local": "Mundo Nuevo",
+            "en": "Mundo Nuevo",
+            "slug": "mundo-nuevo-tt36l047"
+          },
+          "code": {
+            "id": "TT36L047",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L048",
+          "name": {
+            "local": "Agostini",
+            "en": "Agostini",
+            "slug": "agostini-tt36l048"
+          },
+          "code": {
+            "id": "TT36L048",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L049",
+          "name": {
+            "local": "Diamond",
+            "en": "Diamond",
+            "slug": "diamond-tt36l049"
+          },
+          "code": {
+            "id": "TT36L049",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L050",
+          "name": {
+            "local": "Brazil",
+            "en": "Brazil",
+            "slug": "brazil-tt36l050"
+          },
+          "code": {
+            "id": "TT36L050",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L051",
+          "name": {
+            "local": "Saint Andrew",
+            "en": "Saint Andrew",
+            "slug": "saint-andrew-tt36l051"
+          },
+          "code": {
+            "id": "TT36L051",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L052",
+          "name": {
+            "local": "Calcutta Settlement",
+            "en": "Calcutta Settlement",
+            "slug": "calcutta-settlement-tt36l052"
+          },
+          "code": {
+            "id": "TT36L052",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L053",
+          "name": {
+            "local": "San Rafael",
+            "en": "San Rafael",
+            "slug": "san-rafael-tt36l053"
+          },
+          "code": {
+            "id": "TT36L053",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L054",
+          "name": {
+            "local": "Freeport",
+            "en": "Freeport",
+            "slug": "freeport-tt36l054"
+          },
+          "code": {
+            "id": "TT36L054",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L055",
+          "name": {
+            "local": "Indian Chain",
+            "en": "Indian Chain",
+            "slug": "indian-chain-tt36l055"
+          },
+          "code": {
+            "id": "TT36L055",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L056",
+          "name": {
+            "local": "Wyaby",
+            "en": "Wyaby",
+            "slug": "wyaby-tt36l056"
+          },
+          "code": {
+            "id": "TT36L056",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L057",
+          "name": {
+            "local": "Talparo",
+            "en": "Talparo",
+            "slug": "talparo-tt36l057"
+          },
+          "code": {
+            "id": "TT36L057",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L058",
+          "name": {
+            "local": "La Carriere",
+            "en": "La Carriere",
+            "slug": "la-carriere-tt36l058"
+          },
+          "code": {
+            "id": "TT36L058",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L059",
+          "name": {
+            "local": "Mc Bean",
+            "en": "Mc Bean",
+            "slug": "mc-bean-tt36l059"
+          },
+          "code": {
+            "id": "TT36L059",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L060",
+          "name": {
+            "local": "Pepper Village",
+            "en": "Pepper Village",
+            "slug": "pepper-village-tt36l060"
+          },
+          "code": {
+            "id": "TT36L060",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L061",
+          "name": {
+            "local": "Mamoral",
+            "en": "Mamoral",
+            "slug": "mamoral-tt36l061"
+          },
+          "code": {
+            "id": "TT36L061",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L062",
+          "name": {
+            "local": "Four Roads",
+            "en": "Four Roads",
+            "slug": "four-roads-tt36l062"
+          },
+          "code": {
+            "id": "TT36L062",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L063",
+          "name": {
+            "local": "Gordon Settlement",
+            "en": "Gordon Settlement",
+            "slug": "gordon-settlement-tt36l063"
+          },
+          "code": {
+            "id": "TT36L063",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L064",
+          "name": {
+            "local": "Bonne Aventure",
+            "en": "Bonne Aventure",
+            "slug": "bonne-aventure-tt36l064"
+          },
+          "code": {
+            "id": "TT36L064",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L065",
+          "name": {
+            "local": "Caparo",
+            "en": "Caparo",
+            "slug": "caparo-tt36l065"
+          },
+          "code": {
+            "id": "TT36L065",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L066",
+          "name": {
+            "local": "Hermitage",
+            "en": "Hermitage",
+            "slug": "hermitage-tt36l066"
+          },
+          "code": {
+            "id": "TT36L066",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L067",
+          "name": {
+            "local": "Soledad",
+            "en": "Soledad",
+            "slug": "soledad-tt36l067"
+          },
+          "code": {
+            "id": "TT36L067",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L068",
+          "name": {
+            "local": "Tortuga",
+            "en": "Tortuga",
+            "slug": "tortuga-tt36l068"
+          },
+          "code": {
+            "id": "TT36L068",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L069",
+          "name": {
+            "local": "Forres Park",
+            "en": "Forres Park",
+            "slug": "forres-park-tt36l069"
+          },
+          "code": {
+            "id": "TT36L069",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L070",
+          "name": {
+            "local": "Gasparillo",
+            "en": "Gasparillo",
+            "slug": "gasparillo-tt36l070"
+          },
+          "code": {
+            "id": "TT36L070",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L071",
+          "name": {
+            "local": "Chase Village",
+            "en": "Chase Village",
+            "slug": "chase-village-tt36l071"
+          },
+          "code": {
+            "id": "TT36L071",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L072",
+          "name": {
+            "local": "Friendship",
+            "en": "Friendship",
+            "slug": "friendship-tt36l072"
+          },
+          "code": {
+            "id": "TT36L072",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L073",
+          "name": {
+            "local": "Mayo",
+            "en": "Mayo",
+            "slug": "mayo-tt36l073"
+          },
+          "code": {
+            "id": "TT36L073",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L074",
+          "name": {
+            "local": "Guaracara Junction",
+            "en": "Guaracara Junction",
+            "slug": "guaracara-junction-tt36l074"
+          },
+          "code": {
+            "id": "TT36L074",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT36L075",
+          "name": {
+            "local": "Phoenix Park",
+            "en": "Phoenix Park",
+            "slug": "phoenix-park-tt36l075"
+          },
+          "code": {
+            "id": "TT36L075",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT31",
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      },
+      "code": {
+        "id": "TT31",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT31L001",
+          "name": {
+            "local": "Carenage",
+            "en": "Carenage",
+            "slug": "carenage-tt31l001"
+          },
+          "code": {
+            "id": "TT31L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L002",
+          "name": {
+            "local": "Dibe",
+            "en": "Dibe",
+            "slug": "dibe-tt31l002"
+          },
+          "code": {
+            "id": "TT31L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L003",
+          "name": {
+            "local": "Maraval",
+            "en": "Maraval",
+            "slug": "maraval-tt31l003"
+          },
+          "code": {
+            "id": "TT31L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L004",
+          "name": {
+            "local": "La Finette",
+            "en": "La Finette",
+            "slug": "la-finette-tt31l004"
+          },
+          "code": {
+            "id": "TT31L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L005",
+          "name": {
+            "local": "Sierra Leone",
+            "en": "Sierra Leone",
+            "slug": "sierra-leone-tt31l005"
+          },
+          "code": {
+            "id": "TT31L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L006",
+          "name": {
+            "local": "Cameron",
+            "en": "Cameron",
+            "slug": "cameron-tt31l006"
+          },
+          "code": {
+            "id": "TT31L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L007",
+          "name": {
+            "local": "Saint Ann's",
+            "en": "Saint Ann's",
+            "slug": "saint-ann-s-tt31l007"
+          },
+          "code": {
+            "id": "TT31L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L008",
+          "name": {
+            "local": "Bayshore",
+            "en": "Bayshore",
+            "slug": "bayshore-tt31l008"
+          },
+          "code": {
+            "id": "TT31L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L009",
+          "name": {
+            "local": "Coolie Block",
+            "en": "Coolie Block",
+            "slug": "coolie-block-tt31l009"
+          },
+          "code": {
+            "id": "TT31L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L010",
+          "name": {
+            "local": "Diego Martin",
+            "en": "Diego Martin",
+            "slug": "diego-martin-tt31l010"
+          },
+          "code": {
+            "id": "TT31L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L011",
+          "name": {
+            "local": "Green Hill",
+            "en": "Green Hill",
+            "slug": "green-hill-tt31l011"
+          },
+          "code": {
+            "id": "TT31L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L012",
+          "name": {
+            "local": "Four Roads",
+            "en": "Four Roads",
+            "slug": "four-roads-tt31l012"
+          },
+          "code": {
+            "id": "TT31L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L013",
+          "name": {
+            "local": "Coco",
+            "en": "Coco",
+            "slug": "coco-tt31l013"
+          },
+          "code": {
+            "id": "TT31L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L014",
+          "name": {
+            "local": "Glencoe",
+            "en": "Glencoe",
+            "slug": "glencoe-tt31l014"
+          },
+          "code": {
+            "id": "TT31L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L015",
+          "name": {
+            "local": "Goodwood Park",
+            "en": "Goodwood Park",
+            "slug": "goodwood-park-tt31l015"
+          },
+          "code": {
+            "id": "TT31L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L016",
+          "name": {
+            "local": "Riche Plaine",
+            "en": "Riche Plaine",
+            "slug": "riche-plaine-tt31l016"
+          },
+          "code": {
+            "id": "TT31L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L017",
+          "name": {
+            "local": "Petit Valley",
+            "en": "Petit Valley",
+            "slug": "petit-valley-tt31l017"
+          },
+          "code": {
+            "id": "TT31L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L018",
+          "name": {
+            "local": "Mount Pleasant",
+            "en": "Mount Pleasant",
+            "slug": "mount-pleasant-tt31l018"
+          },
+          "code": {
+            "id": "TT31L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L019",
+          "name": {
+            "local": "Sea View Gardens",
+            "en": "Sea View Gardens",
+            "slug": "sea-view-gardens-tt31l019"
+          },
+          "code": {
+            "id": "TT31L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT31L020",
+          "name": {
+            "local": "Cocorite",
+            "en": "Cocorite",
+            "slug": "cocorite-tt31l020"
+          },
+          "code": {
+            "id": "TT31L020",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT51",
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      },
+      "code": {
+        "id": "TT51",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT51L001",
+          "name": {
+            "local": "Pierreville",
+            "en": "Pierreville",
+            "slug": "pierreville-tt51l001"
+          },
+          "code": {
+            "id": "TT51L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L002",
+          "name": {
+            "local": "Libertville",
+            "en": "Libertville",
+            "slug": "libertville-tt51l002"
+          },
+          "code": {
+            "id": "TT51L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L003",
+          "name": {
+            "local": "Biche",
+            "en": "Biche",
+            "slug": "biche-tt51l003"
+          },
+          "code": {
+            "id": "TT51L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L004",
+          "name": {
+            "local": "Charuma",
+            "en": "Charuma",
+            "slug": "charuma-tt51l004"
+          },
+          "code": {
+            "id": "TT51L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L005",
+          "name": {
+            "local": "Mouville",
+            "en": "Mouville",
+            "slug": "mouville-tt51l005"
+          },
+          "code": {
+            "id": "TT51L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L006",
+          "name": {
+            "local": "Guayaguayare",
+            "en": "Guayaguayare",
+            "slug": "guayaguayare-tt51l006"
+          },
+          "code": {
+            "id": "TT51L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L007",
+          "name": {
+            "local": "Plaisance",
+            "en": "Plaisance",
+            "slug": "plaisance-tt51l007"
+          },
+          "code": {
+            "id": "TT51L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L008",
+          "name": {
+            "local": "Ecclesville",
+            "en": "Ecclesville",
+            "slug": "ecclesville-tt51l008"
+          },
+          "code": {
+            "id": "TT51L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L009",
+          "name": {
+            "local": "Poole",
+            "en": "Poole",
+            "slug": "poole-tt51l009"
+          },
+          "code": {
+            "id": "TT51L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L010",
+          "name": {
+            "local": "Saint Joseph",
+            "en": "Saint Joseph",
+            "slug": "saint-joseph-tt51l010"
+          },
+          "code": {
+            "id": "TT51L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L011",
+          "name": {
+            "local": "Rushville",
+            "en": "Rushville",
+            "slug": "rushville-tt51l011"
+          },
+          "code": {
+            "id": "TT51L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L012",
+          "name": {
+            "local": "Saint Margaret",
+            "en": "Saint Margaret",
+            "slug": "saint-margaret-tt51l012"
+          },
+          "code": {
+            "id": "TT51L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L013",
+          "name": {
+            "local": "Navet",
+            "en": "Navet",
+            "slug": "navet-tt51l013"
+          },
+          "code": {
+            "id": "TT51L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L014",
+          "name": {
+            "local": "Rio Claro",
+            "en": "Rio Claro",
+            "slug": "rio-claro-tt51l014"
+          },
+          "code": {
+            "id": "TT51L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L015",
+          "name": {
+            "local": "Plum Mitan",
+            "en": "Plum Mitan",
+            "slug": "plum-mitan-tt51l015"
+          },
+          "code": {
+            "id": "TT51L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L016",
+          "name": {
+            "local": "Poole",
+            "en": "Poole",
+            "slug": "poole-tt51l016"
+          },
+          "code": {
+            "id": "TT51L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT51L017",
+          "name": {
+            "local": "Cuche",
+            "en": "Cuche",
+            "slug": "cuche-tt51l017"
+          },
+          "code": {
+            "id": "TT51L017",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT72",
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      },
+      "code": {
+        "id": "TT72",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT72L001",
+          "name": {
+            "local": "Debe",
+            "en": "Debe",
+            "slug": "debe-tt72l001"
+          },
+          "code": {
+            "id": "TT72L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L002",
+          "name": {
+            "local": "PeÃ±al",
+            "en": "PeÃ±al",
+            "slug": "pe-al-tt72l002"
+          },
+          "code": {
+            "id": "TT72L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L003",
+          "name": {
+            "local": "Esperance",
+            "en": "Esperance",
+            "slug": "esperance-tt72l003"
+          },
+          "code": {
+            "id": "TT72L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L004",
+          "name": {
+            "local": "Diamond",
+            "en": "Diamond",
+            "slug": "diamond-tt72l004"
+          },
+          "code": {
+            "id": "TT72L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L005",
+          "name": {
+            "local": "Morne Diablo",
+            "en": "Morne Diablo",
+            "slug": "morne-diablo-tt72l005"
+          },
+          "code": {
+            "id": "TT72L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L006",
+          "name": {
+            "local": "Duncan",
+            "en": "Duncan",
+            "slug": "duncan-tt72l006"
+          },
+          "code": {
+            "id": "TT72L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L007",
+          "name": {
+            "local": "Plaisance",
+            "en": "Plaisance",
+            "slug": "plaisance-tt72l007"
+          },
+          "code": {
+            "id": "TT72L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L008",
+          "name": {
+            "local": "Sadhoowa",
+            "en": "Sadhoowa",
+            "slug": "sadhoowa-tt72l008"
+          },
+          "code": {
+            "id": "TT72L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L009",
+          "name": {
+            "local": "Usine",
+            "en": "Usine",
+            "slug": "usine-tt72l009"
+          },
+          "code": {
+            "id": "TT72L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L010",
+          "name": {
+            "local": "Golconda",
+            "en": "Golconda",
+            "slug": "golconda-tt72l010"
+          },
+          "code": {
+            "id": "TT72L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L011",
+          "name": {
+            "local": "Saint John",
+            "en": "Saint John",
+            "slug": "saint-john-tt72l011"
+          },
+          "code": {
+            "id": "TT72L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L012",
+          "name": {
+            "local": "Bakhen",
+            "en": "Bakhen",
+            "slug": "bakhen-tt72l012"
+          },
+          "code": {
+            "id": "TT72L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L013",
+          "name": {
+            "local": "Monkey Town",
+            "en": "Monkey Town",
+            "slug": "monkey-town-tt72l013"
+          },
+          "code": {
+            "id": "TT72L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L014",
+          "name": {
+            "local": "Woodland",
+            "en": "Woodland",
+            "slug": "woodland-tt72l014"
+          },
+          "code": {
+            "id": "TT72L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L015",
+          "name": {
+            "local": "Bronte",
+            "en": "Bronte",
+            "slug": "bronte-tt72l015"
+          },
+          "code": {
+            "id": "TT72L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L016",
+          "name": {
+            "local": "Hermitage",
+            "en": "Hermitage",
+            "slug": "hermitage-tt72l016"
+          },
+          "code": {
+            "id": "TT72L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L017",
+          "name": {
+            "local": "Concord",
+            "en": "Concord",
+            "slug": "concord-tt72l017"
+          },
+          "code": {
+            "id": "TT72L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT72L018",
+          "name": {
+            "local": "Rambert",
+            "en": "Rambert",
+            "slug": "rambert-tt72l018"
+          },
+          "code": {
+            "id": "TT72L018",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT80",
+      "name": {
+        "local": "Point Fortin",
+        "en": "Point Fortin",
+        "slug": "point-fortin-tt80"
+      },
+      "code": {
+        "id": "TT80",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT80L001",
+          "name": {
+            "local": "Point Ligoure",
+            "en": "Point Ligoure",
+            "slug": "point-ligoure-tt80l001"
+          },
+          "code": {
+            "id": "TT80L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT80L002",
+          "name": {
+            "local": "Cochrane",
+            "en": "Cochrane",
+            "slug": "cochrane-tt80l002"
+          },
+          "code": {
+            "id": "TT80L002",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT10",
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      },
+      "code": {
+        "id": "TT10",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT10L001",
+          "name": {
+            "local": "Mucurapo",
+            "en": "Mucurapo",
+            "slug": "mucurapo-tt10l001"
+          },
+          "code": {
+            "id": "TT10L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L002",
+          "name": {
+            "local": "Port-of-Spain",
+            "en": "Port-of-Spain",
+            "slug": "port-of-spain-tt10l002"
+          },
+          "code": {
+            "id": "TT10L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L003",
+          "name": {
+            "local": "Corbeaux Town",
+            "en": "Corbeaux Town",
+            "slug": "corbeaux-town-tt10l003"
+          },
+          "code": {
+            "id": "TT10L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L004",
+          "name": {
+            "local": "La Basse",
+            "en": "La Basse",
+            "slug": "la-basse-tt10l004"
+          },
+          "code": {
+            "id": "TT10L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L005",
+          "name": {
+            "local": "Saint Clair",
+            "en": "Saint Clair",
+            "slug": "saint-clair-tt10l005"
+          },
+          "code": {
+            "id": "TT10L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L006",
+          "name": {
+            "local": "Saint James",
+            "en": "Saint James",
+            "slug": "saint-james-tt10l006"
+          },
+          "code": {
+            "id": "TT10L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L007",
+          "name": {
+            "local": "Peru",
+            "en": "Peru",
+            "slug": "peru-tt10l007"
+          },
+          "code": {
+            "id": "TT10L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L008",
+          "name": {
+            "local": "East Dry River",
+            "en": "East Dry River",
+            "slug": "east-dry-river-tt10l008"
+          },
+          "code": {
+            "id": "TT10L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L009",
+          "name": {
+            "local": "Boissiere Village",
+            "en": "Boissiere Village",
+            "slug": "boissiere-village-tt10l009"
+          },
+          "code": {
+            "id": "TT10L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L010",
+          "name": {
+            "local": "Belmont",
+            "en": "Belmont",
+            "slug": "belmont-tt10l010"
+          },
+          "code": {
+            "id": "TT10L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L011",
+          "name": {
+            "local": "Woodbrook",
+            "en": "Woodbrook",
+            "slug": "woodbrook-tt10l011"
+          },
+          "code": {
+            "id": "TT10L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L012",
+          "name": {
+            "local": "Earthigg",
+            "en": "Earthigg",
+            "slug": "earthigg-tt10l012"
+          },
+          "code": {
+            "id": "TT10L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT10L013",
+          "name": {
+            "local": "Gonzales",
+            "en": "Gonzales",
+            "slug": "gonzales-tt10l013"
+          },
+          "code": {
+            "id": "TT10L013",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT71",
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      },
+      "code": {
+        "id": "TT71",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT71L001",
+          "name": {
+            "local": "Princes Town",
+            "en": "Princes Town",
+            "slug": "princes-town-tt71l001"
+          },
+          "code": {
+            "id": "TT71L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L002",
+          "name": {
+            "local": "Lengua",
+            "en": "Lengua",
+            "slug": "lengua-tt71l002"
+          },
+          "code": {
+            "id": "TT71L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L003",
+          "name": {
+            "local": "Palmyra",
+            "en": "Palmyra",
+            "slug": "palmyra-tt71l003"
+          },
+          "code": {
+            "id": "TT71L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L004",
+          "name": {
+            "local": "Manahambre",
+            "en": "Manahambre",
+            "slug": "manahambre-tt71l004"
+          },
+          "code": {
+            "id": "TT71L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L005",
+          "name": {
+            "local": "Bonne Terre",
+            "en": "Bonne Terre",
+            "slug": "bonne-terre-tt71l005"
+          },
+          "code": {
+            "id": "TT71L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L006",
+          "name": {
+            "local": "Lothian",
+            "en": "Lothian",
+            "slug": "lothian-tt71l006"
+          },
+          "code": {
+            "id": "TT71L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L007",
+          "name": {
+            "local": "Moruga",
+            "en": "Moruga",
+            "slug": "moruga-tt71l007"
+          },
+          "code": {
+            "id": "TT71L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L008",
+          "name": {
+            "local": "Haswaron",
+            "en": "Haswaron",
+            "slug": "haswaron-tt71l008"
+          },
+          "code": {
+            "id": "TT71L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L009",
+          "name": {
+            "local": "Third Company",
+            "en": "Third Company",
+            "slug": "third-company-tt71l009"
+          },
+          "code": {
+            "id": "TT71L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L010",
+          "name": {
+            "local": "Moos",
+            "en": "Moos",
+            "slug": "moos-tt71l010"
+          },
+          "code": {
+            "id": "TT71L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L011",
+          "name": {
+            "local": "Williamsville",
+            "en": "Williamsville",
+            "slug": "williamsville-tt71l011"
+          },
+          "code": {
+            "id": "TT71L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L012",
+          "name": {
+            "local": "Robert",
+            "en": "Robert",
+            "slug": "robert-tt71l012"
+          },
+          "code": {
+            "id": "TT71L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L013",
+          "name": {
+            "local": "Eckel Village",
+            "en": "Eckel Village",
+            "slug": "eckel-village-tt71l013"
+          },
+          "code": {
+            "id": "TT71L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L014",
+          "name": {
+            "local": "New Grant",
+            "en": "New Grant",
+            "slug": "new-grant-tt71l014"
+          },
+          "code": {
+            "id": "TT71L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L015",
+          "name": {
+            "local": "Tableland",
+            "en": "Tableland",
+            "slug": "tableland-tt71l015"
+          },
+          "code": {
+            "id": "TT71L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L016",
+          "name": {
+            "local": "Woodlands",
+            "en": "Woodlands",
+            "slug": "woodlands-tt71l016"
+          },
+          "code": {
+            "id": "TT71L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L017",
+          "name": {
+            "local": "La Lune",
+            "en": "La Lune",
+            "slug": "la-lune-tt71l017"
+          },
+          "code": {
+            "id": "TT71L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L018",
+          "name": {
+            "local": "Tarouba",
+            "en": "Tarouba",
+            "slug": "tarouba-tt71l018"
+          },
+          "code": {
+            "id": "TT71L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L019",
+          "name": {
+            "local": "Buen Intento",
+            "en": "Buen Intento",
+            "slug": "buen-intento-tt71l019"
+          },
+          "code": {
+            "id": "TT71L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L020",
+          "name": {
+            "local": "Saint Julien",
+            "en": "Saint Julien",
+            "slug": "saint-julien-tt71l020"
+          },
+          "code": {
+            "id": "TT71L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L021",
+          "name": {
+            "local": "Preau",
+            "en": "Preau",
+            "slug": "preau-tt71l021"
+          },
+          "code": {
+            "id": "TT71L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L022",
+          "name": {
+            "local": "George Village",
+            "en": "George Village",
+            "slug": "george-village-tt71l022"
+          },
+          "code": {
+            "id": "TT71L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L023",
+          "name": {
+            "local": "Sixth Company",
+            "en": "Sixth Company",
+            "slug": "sixth-company-tt71l023"
+          },
+          "code": {
+            "id": "TT71L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L024",
+          "name": {
+            "local": "Monkey Town",
+            "en": "Monkey Town",
+            "slug": "monkey-town-tt71l024"
+          },
+          "code": {
+            "id": "TT71L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L025",
+          "name": {
+            "local": "Fifth Company",
+            "en": "Fifth Company",
+            "slug": "fifth-company-tt71l025"
+          },
+          "code": {
+            "id": "TT71L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L026",
+          "name": {
+            "local": "Fourth Company",
+            "en": "Fourth Company",
+            "slug": "fourth-company-tt71l026"
+          },
+          "code": {
+            "id": "TT71L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L027",
+          "name": {
+            "local": "Mount Stewart",
+            "en": "Mount Stewart",
+            "slug": "mount-stewart-tt71l027"
+          },
+          "code": {
+            "id": "TT71L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L028",
+          "name": {
+            "local": "Indian Walk",
+            "en": "Indian Walk",
+            "slug": "indian-walk-tt71l028"
+          },
+          "code": {
+            "id": "TT71L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L029",
+          "name": {
+            "local": "Basse Terre",
+            "en": "Basse Terre",
+            "slug": "basse-terre-tt71l029"
+          },
+          "code": {
+            "id": "TT71L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L030",
+          "name": {
+            "local": "Gordon Settlement",
+            "en": "Gordon Settlement",
+            "slug": "gordon-settlement-tt71l030"
+          },
+          "code": {
+            "id": "TT71L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L031",
+          "name": {
+            "local": "Craignish",
+            "en": "Craignish",
+            "slug": "craignish-tt71l031"
+          },
+          "code": {
+            "id": "TT71L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L032",
+          "name": {
+            "local": "Sainte Madeleine",
+            "en": "Sainte Madeleine",
+            "slug": "sainte-madeleine-tt71l032"
+          },
+          "code": {
+            "id": "TT71L032",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L033",
+          "name": {
+            "local": "Hardbargain",
+            "en": "Hardbargain",
+            "slug": "hardbargain-tt71l033"
+          },
+          "code": {
+            "id": "TT71L033",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L034",
+          "name": {
+            "local": "Reform",
+            "en": "Reform",
+            "slug": "reform-tt71l034"
+          },
+          "code": {
+            "id": "TT71L034",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L035",
+          "name": {
+            "local": "Iere",
+            "en": "Iere",
+            "slug": "iere-tt71l035"
+          },
+          "code": {
+            "id": "TT71L035",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT71L036",
+          "name": {
+            "local": "Cipero-Sainte Croix",
+            "en": "Cipero-Sainte Croix",
+            "slug": "cipero-sainte-croix-tt71l036"
+          },
+          "code": {
+            "id": "TT71L036",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT20",
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      },
+      "code": {
+        "id": "TT20",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT20L001",
+          "name": {
+            "local": "Marabella",
+            "en": "Marabella",
+            "slug": "marabella-tt20l001"
+          },
+          "code": {
+            "id": "TT20L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L002",
+          "name": {
+            "local": "Mon Repos",
+            "en": "Mon Repos",
+            "slug": "mon-repos-tt20l002"
+          },
+          "code": {
+            "id": "TT20L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L003",
+          "name": {
+            "local": "Canaan",
+            "en": "Canaan",
+            "slug": "canaan-tt20l003"
+          },
+          "code": {
+            "id": "TT20L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L004",
+          "name": {
+            "local": "Union",
+            "en": "Union",
+            "slug": "union-tt20l004"
+          },
+          "code": {
+            "id": "TT20L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L005",
+          "name": {
+            "local": "Pleasantville",
+            "en": "Pleasantville",
+            "slug": "pleasantville-tt20l005"
+          },
+          "code": {
+            "id": "TT20L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L006",
+          "name": {
+            "local": "Vistabella",
+            "en": "Vistabella",
+            "slug": "vistabella-tt20l006"
+          },
+          "code": {
+            "id": "TT20L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L007",
+          "name": {
+            "local": "Saint Joseph",
+            "en": "Saint Joseph",
+            "slug": "saint-joseph-tt20l007"
+          },
+          "code": {
+            "id": "TT20L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L008",
+          "name": {
+            "local": "La Romain",
+            "en": "La Romain",
+            "slug": "la-romain-tt20l008"
+          },
+          "code": {
+            "id": "TT20L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L009",
+          "name": {
+            "local": "Victoria",
+            "en": "Victoria",
+            "slug": "victoria-tt20l009"
+          },
+          "code": {
+            "id": "TT20L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT20L010",
+          "name": {
+            "local": "Palmiste",
+            "en": "Palmiste",
+            "slug": "palmiste-tt20l010"
+          },
+          "code": {
+            "id": "TT20L010",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT32",
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      },
+      "code": {
+        "id": "TT32",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT32L001",
+          "name": {
+            "local": "San Juan",
+            "en": "San Juan",
+            "slug": "san-juan-tt32l001"
+          },
+          "code": {
+            "id": "TT32L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L002",
+          "name": {
+            "local": "Laventille",
+            "en": "Laventille",
+            "slug": "laventille-tt32l002"
+          },
+          "code": {
+            "id": "TT32L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L003",
+          "name": {
+            "local": "Success",
+            "en": "Success",
+            "slug": "success-tt32l003"
+          },
+          "code": {
+            "id": "TT32L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L004",
+          "name": {
+            "local": "El Socorro",
+            "en": "El Socorro",
+            "slug": "el-socorro-tt32l004"
+          },
+          "code": {
+            "id": "TT32L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L005",
+          "name": {
+            "local": "La Pastora",
+            "en": "La Pastora",
+            "slug": "la-pastora-tt32l005"
+          },
+          "code": {
+            "id": "TT32L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L006",
+          "name": {
+            "local": "Petit Bourg",
+            "en": "Petit Bourg",
+            "slug": "petit-bourg-tt32l006"
+          },
+          "code": {
+            "id": "TT32L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L007",
+          "name": {
+            "local": "Saint Elizabeth",
+            "en": "Saint Elizabeth",
+            "slug": "saint-elizabeth-tt32l007"
+          },
+          "code": {
+            "id": "TT32L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L008",
+          "name": {
+            "local": "Barataria",
+            "en": "Barataria",
+            "slug": "barataria-tt32l008"
+          },
+          "code": {
+            "id": "TT32L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L009",
+          "name": {
+            "local": "Febeau",
+            "en": "Febeau",
+            "slug": "febeau-tt32l009"
+          },
+          "code": {
+            "id": "TT32L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L010",
+          "name": {
+            "local": "Warners",
+            "en": "Warners",
+            "slug": "warners-tt32l010"
+          },
+          "code": {
+            "id": "TT32L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L011",
+          "name": {
+            "local": "Morvant",
+            "en": "Morvant",
+            "slug": "morvant-tt32l011"
+          },
+          "code": {
+            "id": "TT32L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L012",
+          "name": {
+            "local": "Maracas Bay Village",
+            "en": "Maracas Bay Village",
+            "slug": "maracas-bay-village-tt32l012"
+          },
+          "code": {
+            "id": "TT32L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L013",
+          "name": {
+            "local": "Santa Cruz",
+            "en": "Santa Cruz",
+            "slug": "santa-cruz-tt32l013"
+          },
+          "code": {
+            "id": "TT32L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L014",
+          "name": {
+            "local": "Cantaro",
+            "en": "Cantaro",
+            "slug": "cantaro-tt32l014"
+          },
+          "code": {
+            "id": "TT32L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L015",
+          "name": {
+            "local": "Guamal",
+            "en": "Guamal",
+            "slug": "guamal-tt32l015"
+          },
+          "code": {
+            "id": "TT32L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT32L016",
+          "name": {
+            "local": "Curucaye",
+            "en": "Curucaye",
+            "slug": "curucaye-tt32l016"
+          },
+          "code": {
+            "id": "TT32L016",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT61",
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      },
+      "code": {
+        "id": "TT61",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT61L001",
+          "name": {
+            "local": "Valencia",
+            "en": "Valencia",
+            "slug": "valencia-tt61l001"
+          },
+          "code": {
+            "id": "TT61L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L002",
+          "name": {
+            "local": "Toco",
+            "en": "Toco",
+            "slug": "toco-tt61l002"
+          },
+          "code": {
+            "id": "TT61L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L003",
+          "name": {
+            "local": "Sangre Grande",
+            "en": "Sangre Grande",
+            "slug": "sangre-grande-tt61l003"
+          },
+          "code": {
+            "id": "TT61L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L004",
+          "name": {
+            "local": "Peters",
+            "en": "Peters",
+            "slug": "peters-tt61l004"
+          },
+          "code": {
+            "id": "TT61L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L005",
+          "name": {
+            "local": "Oropuche",
+            "en": "Oropuche",
+            "slug": "oropuche-tt61l005"
+          },
+          "code": {
+            "id": "TT61L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L006",
+          "name": {
+            "local": "Grande Riviere",
+            "en": "Grande Riviere",
+            "slug": "grande-riviere-tt61l006"
+          },
+          "code": {
+            "id": "TT61L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L007",
+          "name": {
+            "local": "Sangre Chiquita",
+            "en": "Sangre Chiquita",
+            "slug": "sangre-chiquita-tt61l007"
+          },
+          "code": {
+            "id": "TT61L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L008",
+          "name": {
+            "local": "Platanal",
+            "en": "Platanal",
+            "slug": "platanal-tt61l008"
+          },
+          "code": {
+            "id": "TT61L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L009",
+          "name": {
+            "local": "The Mission",
+            "en": "The Mission",
+            "slug": "the-mission-tt61l009"
+          },
+          "code": {
+            "id": "TT61L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L010",
+          "name": {
+            "local": "Hasnalli",
+            "en": "Hasnalli",
+            "slug": "hasnalli-tt61l010"
+          },
+          "code": {
+            "id": "TT61L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L011",
+          "name": {
+            "local": "Rampanalgas",
+            "en": "Rampanalgas",
+            "slug": "rampanalgas-tt61l011"
+          },
+          "code": {
+            "id": "TT61L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L012",
+          "name": {
+            "local": "Upper Manzanilla",
+            "en": "Upper Manzanilla",
+            "slug": "upper-manzanilla-tt61l012"
+          },
+          "code": {
+            "id": "TT61L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L013",
+          "name": {
+            "local": "Homard",
+            "en": "Homard",
+            "slug": "homard-tt61l013"
+          },
+          "code": {
+            "id": "TT61L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L014",
+          "name": {
+            "local": "Ravin Anglais",
+            "en": "Ravin Anglais",
+            "slug": "ravin-anglais-tt61l014"
+          },
+          "code": {
+            "id": "TT61L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L015",
+          "name": {
+            "local": "Cumaca",
+            "en": "Cumaca",
+            "slug": "cumaca-tt61l015"
+          },
+          "code": {
+            "id": "TT61L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L016",
+          "name": {
+            "local": "Upper Fishing Pond",
+            "en": "Upper Fishing Pond",
+            "slug": "upper-fishing-pond-tt61l016"
+          },
+          "code": {
+            "id": "TT61L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L017",
+          "name": {
+            "local": "Jaraysingh",
+            "en": "Jaraysingh",
+            "slug": "jaraysingh-tt61l017"
+          },
+          "code": {
+            "id": "TT61L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L018",
+          "name": {
+            "local": "Petit Trou",
+            "en": "Petit Trou",
+            "slug": "petit-trou-tt61l018"
+          },
+          "code": {
+            "id": "TT61L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L019",
+          "name": {
+            "local": "Morne Cabrite",
+            "en": "Morne Cabrite",
+            "slug": "morne-cabrite-tt61l019"
+          },
+          "code": {
+            "id": "TT61L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L020",
+          "name": {
+            "local": "Salybia",
+            "en": "Salybia",
+            "slug": "salybia-tt61l020"
+          },
+          "code": {
+            "id": "TT61L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L021",
+          "name": {
+            "local": "Nestor",
+            "en": "Nestor",
+            "slug": "nestor-tt61l021"
+          },
+          "code": {
+            "id": "TT61L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L022",
+          "name": {
+            "local": "Mount Harris",
+            "en": "Mount Harris",
+            "slug": "mount-harris-tt61l022"
+          },
+          "code": {
+            "id": "TT61L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L023",
+          "name": {
+            "local": "Redhead",
+            "en": "Redhead",
+            "slug": "redhead-tt61l023"
+          },
+          "code": {
+            "id": "TT61L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L024",
+          "name": {
+            "local": "James Smart",
+            "en": "James Smart",
+            "slug": "james-smart-tt61l024"
+          },
+          "code": {
+            "id": "TT61L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L025",
+          "name": {
+            "local": "Caratal",
+            "en": "Caratal",
+            "slug": "caratal-tt61l025"
+          },
+          "code": {
+            "id": "TT61L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L026",
+          "name": {
+            "local": "Cumuto",
+            "en": "Cumuto",
+            "slug": "cumuto-tt61l026"
+          },
+          "code": {
+            "id": "TT61L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L027",
+          "name": {
+            "local": "Naranjo",
+            "en": "Naranjo",
+            "slug": "naranjo-tt61l027"
+          },
+          "code": {
+            "id": "TT61L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L028",
+          "name": {
+            "local": "Matura",
+            "en": "Matura",
+            "slug": "matura-tt61l028"
+          },
+          "code": {
+            "id": "TT61L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L029",
+          "name": {
+            "local": "Mamon",
+            "en": "Mamon",
+            "slug": "mamon-tt61l029"
+          },
+          "code": {
+            "id": "TT61L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L030",
+          "name": {
+            "local": "Cunapo",
+            "en": "Cunapo",
+            "slug": "cunapo-tt61l030"
+          },
+          "code": {
+            "id": "TT61L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L031",
+          "name": {
+            "local": "Guaico",
+            "en": "Guaico",
+            "slug": "guaico-tt61l031"
+          },
+          "code": {
+            "id": "TT61L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L032",
+          "name": {
+            "local": "Guaico Tamana",
+            "en": "Guaico Tamana",
+            "slug": "guaico-tamana-tt61l032"
+          },
+          "code": {
+            "id": "TT61L032",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L033",
+          "name": {
+            "local": "Sangre Grande Oropuche",
+            "en": "Sangre Grande Oropuche",
+            "slug": "sangre-grande-oropuche-tt61l033"
+          },
+          "code": {
+            "id": "TT61L033",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L034",
+          "name": {
+            "local": "Howson",
+            "en": "Howson",
+            "slug": "howson-tt61l034"
+          },
+          "code": {
+            "id": "TT61L034",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L035",
+          "name": {
+            "local": "Cunaripa",
+            "en": "Cunaripa",
+            "slug": "cunaripa-tt61l035"
+          },
+          "code": {
+            "id": "TT61L035",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L036",
+          "name": {
+            "local": "Cheeyou",
+            "en": "Cheeyou",
+            "slug": "cheeyou-tt61l036"
+          },
+          "code": {
+            "id": "TT61L036",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L037",
+          "name": {
+            "local": "Ogis",
+            "en": "Ogis",
+            "slug": "ogis-tt61l037"
+          },
+          "code": {
+            "id": "TT61L037",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L038",
+          "name": {
+            "local": "Matelot",
+            "en": "Matelot",
+            "slug": "matelot-tt61l038"
+          },
+          "code": {
+            "id": "TT61L038",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L039",
+          "name": {
+            "local": "L'Anse Noire",
+            "en": "L'Anse Noire",
+            "slug": "l-anse-noire-tt61l039"
+          },
+          "code": {
+            "id": "TT61L039",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L040",
+          "name": {
+            "local": "Carmichael",
+            "en": "Carmichael",
+            "slug": "carmichael-tt61l040"
+          },
+          "code": {
+            "id": "TT61L040",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L041",
+          "name": {
+            "local": "Caigual",
+            "en": "Caigual",
+            "slug": "caigual-tt61l041"
+          },
+          "code": {
+            "id": "TT61L041",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L042",
+          "name": {
+            "local": "Comparo",
+            "en": "Comparo",
+            "slug": "comparo-tt61l042"
+          },
+          "code": {
+            "id": "TT61L042",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L043",
+          "name": {
+            "local": "Plum",
+            "en": "Plum",
+            "slug": "plum-tt61l043"
+          },
+          "code": {
+            "id": "TT61L043",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT61L044",
+          "name": {
+            "local": "Monte Video",
+            "en": "Monte Video",
+            "slug": "monte-video-tt61l044"
+          },
+          "code": {
+            "id": "TT61L044",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT81",
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      },
+      "code": {
+        "id": "TT81",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT81L001",
+          "name": {
+            "local": "Fyzabad",
+            "en": "Fyzabad",
+            "slug": "fyzabad-tt81l001"
+          },
+          "code": {
+            "id": "TT81L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L002",
+          "name": {
+            "local": "La Brea",
+            "en": "La Brea",
+            "slug": "la-brea-tt81l002"
+          },
+          "code": {
+            "id": "TT81L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L003",
+          "name": {
+            "local": "Siparia",
+            "en": "Siparia",
+            "slug": "siparia-tt81l003"
+          },
+          "code": {
+            "id": "TT81L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L004",
+          "name": {
+            "local": "Cap-de-Ville",
+            "en": "Cap-de-Ville",
+            "slug": "cap-de-ville-tt81l004"
+          },
+          "code": {
+            "id": "TT81L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L005",
+          "name": {
+            "local": "Fullarton",
+            "en": "Fullarton",
+            "slug": "fullarton-tt81l005"
+          },
+          "code": {
+            "id": "TT81L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L006",
+          "name": {
+            "local": "Roussillac",
+            "en": "Roussillac",
+            "slug": "roussillac-tt81l006"
+          },
+          "code": {
+            "id": "TT81L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L007",
+          "name": {
+            "local": "Buenos Ayres",
+            "en": "Buenos Ayres",
+            "slug": "buenos-ayres-tt81l007"
+          },
+          "code": {
+            "id": "TT81L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L008",
+          "name": {
+            "local": "Saint Mary's",
+            "en": "Saint Mary's",
+            "slug": "saint-mary-s-tt81l008"
+          },
+          "code": {
+            "id": "TT81L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L009",
+          "name": {
+            "local": "Parry Lands",
+            "en": "Parry Lands",
+            "slug": "parry-lands-tt81l009"
+          },
+          "code": {
+            "id": "TT81L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L010",
+          "name": {
+            "local": "Avocat",
+            "en": "Avocat",
+            "slug": "avocat-tt81l010"
+          },
+          "code": {
+            "id": "TT81L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L011",
+          "name": {
+            "local": "Irois",
+            "en": "Irois",
+            "slug": "irois-tt81l011"
+          },
+          "code": {
+            "id": "TT81L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L012",
+          "name": {
+            "local": "Icacos",
+            "en": "Icacos",
+            "slug": "icacos-tt81l012"
+          },
+          "code": {
+            "id": "TT81L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L013",
+          "name": {
+            "local": "Quarry Village",
+            "en": "Quarry Village",
+            "slug": "quarry-village-tt81l013"
+          },
+          "code": {
+            "id": "TT81L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L014",
+          "name": {
+            "local": "Los Bajos",
+            "en": "Los Bajos",
+            "slug": "los-bajos-tt81l014"
+          },
+          "code": {
+            "id": "TT81L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L015",
+          "name": {
+            "local": "Bamboo",
+            "en": "Bamboo",
+            "slug": "bamboo-tt81l015"
+          },
+          "code": {
+            "id": "TT81L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L016",
+          "name": {
+            "local": "New Jersey",
+            "en": "New Jersey",
+            "slug": "new-jersey-tt81l016"
+          },
+          "code": {
+            "id": "TT81L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L017",
+          "name": {
+            "local": "Granville",
+            "en": "Granville",
+            "slug": "granville-tt81l017"
+          },
+          "code": {
+            "id": "TT81L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L018",
+          "name": {
+            "local": "San Francique",
+            "en": "San Francique",
+            "slug": "san-francique-tt81l018"
+          },
+          "code": {
+            "id": "TT81L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L019",
+          "name": {
+            "local": "Chatham",
+            "en": "Chatham",
+            "slug": "chatham-tt81l019"
+          },
+          "code": {
+            "id": "TT81L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L020",
+          "name": {
+            "local": "Vance River",
+            "en": "Vance River",
+            "slug": "vance-river-tt81l020"
+          },
+          "code": {
+            "id": "TT81L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L021",
+          "name": {
+            "local": "Delhi Settlement",
+            "en": "Delhi Settlement",
+            "slug": "delhi-settlement-tt81l021"
+          },
+          "code": {
+            "id": "TT81L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L022",
+          "name": {
+            "local": "Thick",
+            "en": "Thick",
+            "slug": "thick-tt81l022"
+          },
+          "code": {
+            "id": "TT81L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L023",
+          "name": {
+            "local": "Coromandel Settlement",
+            "en": "Coromandel Settlement",
+            "slug": "coromandel-settlement-tt81l023"
+          },
+          "code": {
+            "id": "TT81L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L024",
+          "name": {
+            "local": "Vessigny",
+            "en": "Vessigny",
+            "slug": "vessigny-tt81l024"
+          },
+          "code": {
+            "id": "TT81L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L025",
+          "name": {
+            "local": "Bonasse",
+            "en": "Bonasse",
+            "slug": "bonasse-tt81l025"
+          },
+          "code": {
+            "id": "TT81L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT81L026",
+          "name": {
+            "local": "South Oropouche",
+            "en": "South Oropouche",
+            "slug": "south-oropouche-tt81l026"
+          },
+          "code": {
+            "id": "TT81L026",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT90",
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      },
+      "code": {
+        "id": "TT90",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT90L001",
+          "name": {
+            "local": "Belmont",
+            "en": "Belmont",
+            "slug": "belmont-tt90l001"
+          },
+          "code": {
+            "id": "TT90L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L002",
+          "name": {
+            "local": "Roxborough",
+            "en": "Roxborough",
+            "slug": "roxborough-tt90l002"
+          },
+          "code": {
+            "id": "TT90L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L003",
+          "name": {
+            "local": "Scarborough",
+            "en": "Scarborough",
+            "slug": "scarborough-tt90l003"
+          },
+          "code": {
+            "id": "TT90L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L004",
+          "name": {
+            "local": "Prospect",
+            "en": "Prospect",
+            "slug": "prospect-tt90l004"
+          },
+          "code": {
+            "id": "TT90L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L005",
+          "name": {
+            "local": "Providence",
+            "en": "Providence",
+            "slug": "providence-tt90l005"
+          },
+          "code": {
+            "id": "TT90L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L006",
+          "name": {
+            "local": "Batteaux Bay",
+            "en": "Batteaux Bay",
+            "slug": "batteaux-bay-tt90l006"
+          },
+          "code": {
+            "id": "TT90L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L007",
+          "name": {
+            "local": "Mary's Hill",
+            "en": "Mary's Hill",
+            "slug": "mary-s-hill-tt90l007"
+          },
+          "code": {
+            "id": "TT90L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L008",
+          "name": {
+            "local": "Easterfield",
+            "en": "Easterfield",
+            "slug": "easterfield-tt90l008"
+          },
+          "code": {
+            "id": "TT90L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L009",
+          "name": {
+            "local": "Carnbee Village",
+            "en": "Carnbee Village",
+            "slug": "carnbee-village-tt90l009"
+          },
+          "code": {
+            "id": "TT90L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L010",
+          "name": {
+            "local": "Mount Grace",
+            "en": "Mount Grace",
+            "slug": "mount-grace-tt90l010"
+          },
+          "code": {
+            "id": "TT90L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L011",
+          "name": {
+            "local": "Mount Dillon River",
+            "en": "Mount Dillon River",
+            "slug": "mount-dillon-river-tt90l011"
+          },
+          "code": {
+            "id": "TT90L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L012",
+          "name": {
+            "local": "Franklyns",
+            "en": "Franklyns",
+            "slug": "franklyns-tt90l012"
+          },
+          "code": {
+            "id": "TT90L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L013",
+          "name": {
+            "local": "Montgomery",
+            "en": "Montgomery",
+            "slug": "montgomery-tt90l013"
+          },
+          "code": {
+            "id": "TT90L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L014",
+          "name": {
+            "local": "Runnemede",
+            "en": "Runnemede",
+            "slug": "runnemede-tt90l014"
+          },
+          "code": {
+            "id": "TT90L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L015",
+          "name": {
+            "local": "Nutmeg Grove",
+            "en": "Nutmeg Grove",
+            "slug": "nutmeg-grove-tt90l015"
+          },
+          "code": {
+            "id": "TT90L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L016",
+          "name": {
+            "local": "King's Bay",
+            "en": "King's Bay",
+            "slug": "king-s-bay-tt90l016"
+          },
+          "code": {
+            "id": "TT90L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L017",
+          "name": {
+            "local": "Cinnamon Hill",
+            "en": "Cinnamon Hill",
+            "slug": "cinnamon-hill-tt90l017"
+          },
+          "code": {
+            "id": "TT90L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L018",
+          "name": {
+            "local": "Calder Hall",
+            "en": "Calder Hall",
+            "slug": "calder-hall-tt90l018"
+          },
+          "code": {
+            "id": "TT90L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L019",
+          "name": {
+            "local": "Courland",
+            "en": "Courland",
+            "slug": "courland-tt90l019"
+          },
+          "code": {
+            "id": "TT90L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L020",
+          "name": {
+            "local": "Bon Accord Village",
+            "en": "Bon Accord Village",
+            "slug": "bon-accord-village-tt90l020"
+          },
+          "code": {
+            "id": "TT90L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L021",
+          "name": {
+            "local": "Rockly Vale",
+            "en": "Rockly Vale",
+            "slug": "rockly-vale-tt90l021"
+          },
+          "code": {
+            "id": "TT90L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L022",
+          "name": {
+            "local": "Arden",
+            "en": "Arden",
+            "slug": "arden-tt90l022"
+          },
+          "code": {
+            "id": "TT90L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L023",
+          "name": {
+            "local": "Anse Fourmi",
+            "en": "Anse Fourmi",
+            "slug": "anse-fourmi-tt90l023"
+          },
+          "code": {
+            "id": "TT90L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L024",
+          "name": {
+            "local": "Canaan",
+            "en": "Canaan",
+            "slug": "canaan-tt90l024"
+          },
+          "code": {
+            "id": "TT90L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L025",
+          "name": {
+            "local": "Morne Quiton",
+            "en": "Morne Quiton",
+            "slug": "morne-quiton-tt90l025"
+          },
+          "code": {
+            "id": "TT90L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L026",
+          "name": {
+            "local": "Riseland",
+            "en": "Riseland",
+            "slug": "riseland-tt90l026"
+          },
+          "code": {
+            "id": "TT90L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L027",
+          "name": {
+            "local": "Speyside",
+            "en": "Speyside",
+            "slug": "speyside-tt90l027"
+          },
+          "code": {
+            "id": "TT90L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L028",
+          "name": {
+            "local": "Concordia",
+            "en": "Concordia",
+            "slug": "concordia-tt90l028"
+          },
+          "code": {
+            "id": "TT90L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L029",
+          "name": {
+            "local": "Parlatuvier",
+            "en": "Parlatuvier",
+            "slug": "parlatuvier-tt90l029"
+          },
+          "code": {
+            "id": "TT90L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L030",
+          "name": {
+            "local": "Grange",
+            "en": "Grange",
+            "slug": "grange-tt90l030"
+          },
+          "code": {
+            "id": "TT90L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L031",
+          "name": {
+            "local": "Charlotteville",
+            "en": "Charlotteville",
+            "slug": "charlotteville-tt90l031"
+          },
+          "code": {
+            "id": "TT90L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L032",
+          "name": {
+            "local": "Les Coteaux",
+            "en": "Les Coteaux",
+            "slug": "les-coteaux-tt90l032"
+          },
+          "code": {
+            "id": "TT90L032",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L033",
+          "name": {
+            "local": "Mount Thomas",
+            "en": "Mount Thomas",
+            "slug": "mount-thomas-tt90l033"
+          },
+          "code": {
+            "id": "TT90L033",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L034",
+          "name": {
+            "local": "Moriah",
+            "en": "Moriah",
+            "slug": "moriah-tt90l034"
+          },
+          "code": {
+            "id": "TT90L034",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L035",
+          "name": {
+            "local": "Golden Lane",
+            "en": "Golden Lane",
+            "slug": "golden-lane-tt90l035"
+          },
+          "code": {
+            "id": "TT90L035",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L036",
+          "name": {
+            "local": "The Whim",
+            "en": "The Whim",
+            "slug": "the-whim-tt90l036"
+          },
+          "code": {
+            "id": "TT90L036",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L037",
+          "name": {
+            "local": "Bethel",
+            "en": "Bethel",
+            "slug": "bethel-tt90l037"
+          },
+          "code": {
+            "id": "TT90L037",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L038",
+          "name": {
+            "local": "Zion Hill",
+            "en": "Zion Hill",
+            "slug": "zion-hill-tt90l038"
+          },
+          "code": {
+            "id": "TT90L038",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L039",
+          "name": {
+            "local": "Grafton",
+            "en": "Grafton",
+            "slug": "grafton-tt90l039"
+          },
+          "code": {
+            "id": "TT90L039",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L040",
+          "name": {
+            "local": "Parrot Hall",
+            "en": "Parrot Hall",
+            "slug": "parrot-hall-tt90l040"
+          },
+          "code": {
+            "id": "TT90L040",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L041",
+          "name": {
+            "local": "Lower Quarter",
+            "en": "Lower Quarter",
+            "slug": "lower-quarter-tt90l041"
+          },
+          "code": {
+            "id": "TT90L041",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L042",
+          "name": {
+            "local": "Adelphi",
+            "en": "Adelphi",
+            "slug": "adelphi-tt90l042"
+          },
+          "code": {
+            "id": "TT90L042",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L043",
+          "name": {
+            "local": "Union",
+            "en": "Union",
+            "slug": "union-tt90l043"
+          },
+          "code": {
+            "id": "TT90L043",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L044",
+          "name": {
+            "local": "Hillsborough",
+            "en": "Hillsborough",
+            "slug": "hillsborough-tt90l044"
+          },
+          "code": {
+            "id": "TT90L044",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L045",
+          "name": {
+            "local": "Friendsfield",
+            "en": "Friendsfield",
+            "slug": "friendsfield-tt90l045"
+          },
+          "code": {
+            "id": "TT90L045",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L046",
+          "name": {
+            "local": "Woodlands",
+            "en": "Woodlands",
+            "slug": "woodlands-tt90l046"
+          },
+          "code": {
+            "id": "TT90L046",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L047",
+          "name": {
+            "local": "Starwood",
+            "en": "Starwood",
+            "slug": "starwood-tt90l047"
+          },
+          "code": {
+            "id": "TT90L047",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L048",
+          "name": {
+            "local": "Englishman's Bay",
+            "en": "Englishman's Bay",
+            "slug": "englishman-s-bay-tt90l048"
+          },
+          "code": {
+            "id": "TT90L048",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L049",
+          "name": {
+            "local": "Richmond",
+            "en": "Richmond",
+            "slug": "richmond-tt90l049"
+          },
+          "code": {
+            "id": "TT90L049",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L050",
+          "name": {
+            "local": "Florida",
+            "en": "Florida",
+            "slug": "florida-tt90l050"
+          },
+          "code": {
+            "id": "TT90L050",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L051",
+          "name": {
+            "local": "Arnos Vale",
+            "en": "Arnos Vale",
+            "slug": "arnos-vale-tt90l051"
+          },
+          "code": {
+            "id": "TT90L051",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L052",
+          "name": {
+            "local": "Riversdale",
+            "en": "Riversdale",
+            "slug": "riversdale-tt90l052"
+          },
+          "code": {
+            "id": "TT90L052",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L053",
+          "name": {
+            "local": "Delaford",
+            "en": "Delaford",
+            "slug": "delaford-tt90l053"
+          },
+          "code": {
+            "id": "TT90L053",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L054",
+          "name": {
+            "local": "Signal Hill",
+            "en": "Signal Hill",
+            "slug": "signal-hill-tt90l054"
+          },
+          "code": {
+            "id": "TT90L054",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L055",
+          "name": {
+            "local": "Buccoo",
+            "en": "Buccoo",
+            "slug": "buccoo-tt90l055"
+          },
+          "code": {
+            "id": "TT90L055",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L056",
+          "name": {
+            "local": "Harmony Hall",
+            "en": "Harmony Hall",
+            "slug": "harmony-hall-tt90l056"
+          },
+          "code": {
+            "id": "TT90L056",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L057",
+          "name": {
+            "local": "Patience Hill",
+            "en": "Patience Hill",
+            "slug": "patience-hill-tt90l057"
+          },
+          "code": {
+            "id": "TT90L057",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L058",
+          "name": {
+            "local": "Black Rock",
+            "en": "Black Rock",
+            "slug": "black-rock-tt90l058"
+          },
+          "code": {
+            "id": "TT90L058",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L059",
+          "name": {
+            "local": "Merchiston",
+            "en": "Merchiston",
+            "slug": "merchiston-tt90l059"
+          },
+          "code": {
+            "id": "TT90L059",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L060",
+          "name": {
+            "local": "Orange Hill",
+            "en": "Orange Hill",
+            "slug": "orange-hill-tt90l060"
+          },
+          "code": {
+            "id": "TT90L060",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L061",
+          "name": {
+            "local": "Adventure",
+            "en": "Adventure",
+            "slug": "adventure-tt90l061"
+          },
+          "code": {
+            "id": "TT90L061",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L062",
+          "name": {
+            "local": "Castara",
+            "en": "Castara",
+            "slug": "castara-tt90l062"
+          },
+          "code": {
+            "id": "TT90L062",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L063",
+          "name": {
+            "local": "Golden Grove",
+            "en": "Golden Grove",
+            "slug": "golden-grove-tt90l063"
+          },
+          "code": {
+            "id": "TT90L063",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L064",
+          "name": {
+            "local": "Mason Hall",
+            "en": "Mason Hall",
+            "slug": "mason-hall-tt90l064"
+          },
+          "code": {
+            "id": "TT90L064",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L065",
+          "name": {
+            "local": "Diamond",
+            "en": "Diamond",
+            "slug": "diamond-tt90l065"
+          },
+          "code": {
+            "id": "TT90L065",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L066",
+          "name": {
+            "local": "Trois Rivieres",
+            "en": "Trois Rivieres",
+            "slug": "trois-rivieres-tt90l066"
+          },
+          "code": {
+            "id": "TT90L066",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L067",
+          "name": {
+            "local": "Mount Pleasant",
+            "en": "Mount Pleasant",
+            "slug": "mount-pleasant-tt90l067"
+          },
+          "code": {
+            "id": "TT90L067",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L068",
+          "name": {
+            "local": "Cardiff",
+            "en": "Cardiff",
+            "slug": "cardiff-tt90l068"
+          },
+          "code": {
+            "id": "TT90L068",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L069",
+          "name": {
+            "local": "Lower Town",
+            "en": "Lower Town",
+            "slug": "lower-town-tt90l069"
+          },
+          "code": {
+            "id": "TT90L069",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L070",
+          "name": {
+            "local": "Green Hill",
+            "en": "Green Hill",
+            "slug": "green-hill-tt90l070"
+          },
+          "code": {
+            "id": "TT90L070",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L071",
+          "name": {
+            "local": "Culloden",
+            "en": "Culloden",
+            "slug": "culloden-tt90l071"
+          },
+          "code": {
+            "id": "TT90L071",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L072",
+          "name": {
+            "local": "Plymouth",
+            "en": "Plymouth",
+            "slug": "plymouth-tt90l072"
+          },
+          "code": {
+            "id": "TT90L072",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L073",
+          "name": {
+            "local": "Cambleton",
+            "en": "Cambleton",
+            "slug": "cambleton-tt90l073"
+          },
+          "code": {
+            "id": "TT90L073",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT90L074",
+          "name": {
+            "local": "Friendship",
+            "en": "Friendship",
+            "slug": "friendship-tt90l074"
+          },
+          "code": {
+            "id": "TT90L074",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TT33",
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      },
+      "code": {
+        "id": "TT33",
+        "iso": null
+      },
+      "locality": [
+        {
+          "id": "TT33L001",
+          "name": {
+            "local": "Blanchisseuse",
+            "en": "Blanchisseuse",
+            "slug": "blanchisseuse-tt33l001"
+          },
+          "code": {
+            "id": "TT33L001",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L002",
+          "name": {
+            "local": "Arouca",
+            "en": "Arouca",
+            "slug": "arouca-tt33l002"
+          },
+          "code": {
+            "id": "TT33L002",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L003",
+          "name": {
+            "local": "Tunapuna",
+            "en": "Tunapuna",
+            "slug": "tunapuna-tt33l003"
+          },
+          "code": {
+            "id": "TT33L003",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L004",
+          "name": {
+            "local": "Tacarigua",
+            "en": "Tacarigua",
+            "slug": "tacarigua-tt33l004"
+          },
+          "code": {
+            "id": "TT33L004",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L005",
+          "name": {
+            "local": "Valsayn",
+            "en": "Valsayn",
+            "slug": "valsayn-tt33l005"
+          },
+          "code": {
+            "id": "TT33L005",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L006",
+          "name": {
+            "local": "Curepe",
+            "en": "Curepe",
+            "slug": "curepe-tt33l006"
+          },
+          "code": {
+            "id": "TT33L006",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L007",
+          "name": {
+            "local": "Carapo",
+            "en": "Carapo",
+            "slug": "carapo-tt33l007"
+          },
+          "code": {
+            "id": "TT33L007",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L008",
+          "name": {
+            "local": "Mon Plaisir",
+            "en": "Mon Plaisir",
+            "slug": "mon-plaisir-tt33l008"
+          },
+          "code": {
+            "id": "TT33L008",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L009",
+          "name": {
+            "local": "Maracas",
+            "en": "Maracas",
+            "slug": "maracas-tt33l009"
+          },
+          "code": {
+            "id": "TT33L009",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L010",
+          "name": {
+            "local": "Piarco",
+            "en": "Piarco",
+            "slug": "piarco-tt33l010"
+          },
+          "code": {
+            "id": "TT33L010",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L011",
+          "name": {
+            "local": "D'Abadie",
+            "en": "D'Abadie",
+            "slug": "d-abadie-tt33l011"
+          },
+          "code": {
+            "id": "TT33L011",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L012",
+          "name": {
+            "local": "Warren",
+            "en": "Warren",
+            "slug": "warren-tt33l012"
+          },
+          "code": {
+            "id": "TT33L012",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L013",
+          "name": {
+            "local": "Caroni",
+            "en": "Caroni",
+            "slug": "caroni-tt33l013"
+          },
+          "code": {
+            "id": "TT33L013",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L014",
+          "name": {
+            "local": "Guarata",
+            "en": "Guarata",
+            "slug": "guarata-tt33l014"
+          },
+          "code": {
+            "id": "TT33L014",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L015",
+          "name": {
+            "local": "Tulls",
+            "en": "Tulls",
+            "slug": "tulls-tt33l015"
+          },
+          "code": {
+            "id": "TT33L015",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L016",
+          "name": {
+            "local": "La Pastora",
+            "en": "La Pastora",
+            "slug": "la-pastora-tt33l016"
+          },
+          "code": {
+            "id": "TT33L016",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L017",
+          "name": {
+            "local": "Trincity",
+            "en": "Trincity",
+            "slug": "trincity-tt33l017"
+          },
+          "code": {
+            "id": "TT33L017",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L018",
+          "name": {
+            "local": "Maturita",
+            "en": "Maturita",
+            "slug": "maturita-tt33l018"
+          },
+          "code": {
+            "id": "TT33L018",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L019",
+          "name": {
+            "local": "Dinsley",
+            "en": "Dinsley",
+            "slug": "dinsley-tt33l019"
+          },
+          "code": {
+            "id": "TT33L019",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L020",
+          "name": {
+            "local": "Saint Helena",
+            "en": "Saint Helena",
+            "slug": "saint-helena-tt33l020"
+          },
+          "code": {
+            "id": "TT33L020",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L021",
+          "name": {
+            "local": "Guanapo",
+            "en": "Guanapo",
+            "slug": "guanapo-tt33l021"
+          },
+          "code": {
+            "id": "TT33L021",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L022",
+          "name": {
+            "local": "Ortinola",
+            "en": "Ortinola",
+            "slug": "ortinola-tt33l022"
+          },
+          "code": {
+            "id": "TT33L022",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L023",
+          "name": {
+            "local": "Frederick Village",
+            "en": "Frederick Village",
+            "slug": "frederick-village-tt33l023"
+          },
+          "code": {
+            "id": "TT33L023",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L024",
+          "name": {
+            "local": "Lopinot",
+            "en": "Lopinot",
+            "slug": "lopinot-tt33l024"
+          },
+          "code": {
+            "id": "TT33L024",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L025",
+          "name": {
+            "local": "La Veronica",
+            "en": "La Veronica",
+            "slug": "la-veronica-tt33l025"
+          },
+          "code": {
+            "id": "TT33L025",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L026",
+          "name": {
+            "local": "Kelly Village",
+            "en": "Kelly Village",
+            "slug": "kelly-village-tt33l026"
+          },
+          "code": {
+            "id": "TT33L026",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L027",
+          "name": {
+            "local": "Centeno",
+            "en": "Centeno",
+            "slug": "centeno-tt33l027"
+          },
+          "code": {
+            "id": "TT33L027",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L028",
+          "name": {
+            "local": "Lapai Village",
+            "en": "Lapai Village",
+            "slug": "lapai-village-tt33l028"
+          },
+          "code": {
+            "id": "TT33L028",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L029",
+          "name": {
+            "local": "Saint Joseph",
+            "en": "Saint Joseph",
+            "slug": "saint-joseph-tt33l029"
+          },
+          "code": {
+            "id": "TT33L029",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L030",
+          "name": {
+            "local": "El Chorro",
+            "en": "El Chorro",
+            "slug": "el-chorro-tt33l030"
+          },
+          "code": {
+            "id": "TT33L030",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L031",
+          "name": {
+            "local": "Caura",
+            "en": "Caura",
+            "slug": "caura-tt33l031"
+          },
+          "code": {
+            "id": "TT33L031",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L032",
+          "name": {
+            "local": "Brasso Seco Village",
+            "en": "Brasso Seco Village",
+            "slug": "brasso-seco-village-tt33l032"
+          },
+          "code": {
+            "id": "TT33L032",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L033",
+          "name": {
+            "local": "Verdant Vale",
+            "en": "Verdant Vale",
+            "slug": "verdant-vale-tt33l033"
+          },
+          "code": {
+            "id": "TT33L033",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L034",
+          "name": {
+            "local": "Red Hill",
+            "en": "Red Hill",
+            "slug": "red-hill-tt33l034"
+          },
+          "code": {
+            "id": "TT33L034",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L035",
+          "name": {
+            "local": "Loango",
+            "en": "Loango",
+            "slug": "loango-tt33l035"
+          },
+          "code": {
+            "id": "TT33L035",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L036",
+          "name": {
+            "local": "Saint Augustine",
+            "en": "Saint Augustine",
+            "slug": "saint-augustine-tt33l036"
+          },
+          "code": {
+            "id": "TT33L036",
+            "iso": null
+          }
+        },
+        {
+          "id": "TT33L037",
+          "name": {
+            "local": "El Dorado",
+            "en": "El Dorado",
+            "slug": "el-dorado-tt33l037"
+          },
+          "code": {
+            "id": "TT33L037",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

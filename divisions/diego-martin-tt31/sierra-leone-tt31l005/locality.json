@@ -1,0 +1,45 @@
+{
+  "id": "TT31L005",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Sierra Leone",
+    "en": "Sierra Leone",
+    "slug": "sierra-leone-tt31l005"
+  },
+  "code": {
+    "id": "TT31L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT31",
+    "level": 1,
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.707",
+    "lon": "-61.553"
+  },
+  "metadata": {},
+  "source": {}
+}

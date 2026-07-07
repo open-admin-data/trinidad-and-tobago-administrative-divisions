@@ -1,0 +1,94 @@
+# Mayaro/Rio Claro — Trinidad and Tobago Administrative Divisions
+
+> 17 localitys
+> Code: TT51
+> Coordinates: 10.305, -61.106
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Biche
+
+Code: TT51L003, Coordinates: 10.429, -61.134
+
+
+### Charuma
+
+Code: TT51L004, Coordinates: 10.402, -61.155
+
+
+### Cuche
+
+Code: TT51L017, Coordinates: 10.379, -61.179
+
+
+### Ecclesville
+
+Code: TT51L008, Coordinates: 10.324, -61.137
+
+
+### Guayaguayare
+
+Code: TT51L006, Coordinates: 10.147, -61.032
+
+
+### Libertville
+
+Code: TT51L002, Coordinates: 10.304, -61.193
+
+
+### Mouville
+
+Code: TT51L005, Coordinates: 10.153, -61.001
+
+
+### Navet
+
+Code: TT51L013, Coordinates: 10.356, -61.183
+
+
+### Pierreville
+
+Code: TT51L001, Coordinates: 10.295, -61.008
+
+
+### Plaisance
+
+Code: TT51L007, Coordinates: 10.294, -61
+
+
+### Plum Mitan
+
+Code: TT51L015, Coordinates: 10.45, -61.117
+
+
+### Poole
+
+Code: TT51L009, Coordinates: 10.3, -61.229
+
+
+### Poole
+
+Code: TT51L016, Coordinates: 10.451, -61.124
+
+
+### Rio Claro
+
+Code: TT51L014, Coordinates: 10.306, -61.176
+
+
+### Rushville
+
+Code: TT51L011, Coordinates: 10.129, -61.056
+
+
+### Saint Joseph
+
+Code: TT51L010, Coordinates: 10.317, -60.993
+
+
+### Saint Margaret
+
+Code: TT51L012, Coordinates: 10.256, -61.003
+
+

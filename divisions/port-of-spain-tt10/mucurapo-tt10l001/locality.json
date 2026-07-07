@@ -1,0 +1,45 @@
+{
+  "id": "TT10L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mucurapo",
+    "en": "Mucurapo",
+    "slug": "mucurapo-tt10l001"
+  },
+  "code": {
+    "id": "TT10L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT10",
+    "level": 1,
+    "name": {
+      "local": "Port of Spain",
+      "en": "Port of Spain",
+      "slug": "port-of-spain-tt10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.667",
+    "lon": "-61.533"
+  },
+  "metadata": {},
+  "source": {}
+}

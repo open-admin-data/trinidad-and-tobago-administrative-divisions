@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TT80L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cochrane",
+      "en": "Cochrane",
+      "slug": "cochrane-tt80l002"
+    },
+    "code": {
+      "id": "TT80L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT80",
+      "level": 1,
+      "name": {
+        "local": "Point Fortin",
+        "en": "Point Fortin",
+        "slug": "point-fortin-tt80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT80",
+        "level": 1,
+        "name": {
+          "local": "Point Fortin",
+          "en": "Point Fortin",
+          "slug": "point-fortin-tt80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.186",
+      "lon": "-61.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT80L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Point Ligoure",
+      "en": "Point Ligoure",
+      "slug": "point-ligoure-tt80l001"
+    },
+    "code": {
+      "id": "TT80L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT80",
+      "level": 1,
+      "name": {
+        "local": "Point Fortin",
+        "en": "Point Fortin",
+        "slug": "point-fortin-tt80"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT80",
+        "level": 1,
+        "name": {
+          "local": "Point Fortin",
+          "en": "Point Fortin",
+          "slug": "point-fortin-tt80"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.167",
+      "lon": "-61.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

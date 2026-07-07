@@ -1,0 +1,80 @@
+# Trinidad and Tobago Administrative Divisions
+
+> Open dataset of Trinidad and Tobago's administrative hierarchy:
+> 15 municipalitys, 400 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total municipalitys: 15
+- Total localitys: 400
+- Coordinates: included (all levels)
+- Last updated: 2026-07-07
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/data/all-municipality.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/data/schema.json)
+
+## Browse by Municipality
+
+- [Arima](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/arima-tt30/) — 2 localitys
+- [Chaguanas](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/chaguanas-tt40/) — 10 localitys
+- [Couva-Tabaquite-Talparo](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/couva-tabaquite-talparo-tt36/) — 75 localitys
+- [Diego Martin](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/diego-martin-tt31/) — 20 localitys
+- [Mayaro/Rio Claro](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/mayaro-rio-claro-tt51/) — 17 localitys
+- [Penal-Debe](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/penal-debe-tt72/) — 18 localitys
+- [Point Fortin](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/point-fortin-tt80/) — 2 localitys
+- [Port of Spain](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/port-of-spain-tt10/) — 13 localitys
+- [Princes Town](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/princes-town-tt71/) — 36 localitys
+- [San Fernando](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/san-fernando-tt20/) — 10 localitys
+- [San Juan-Laventille](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/san-juan-laventille-tt32/) — 16 localitys
+- [Sangre Grande](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/sangre-grande-tt61/) — 44 localitys
+- [Siparia](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/siparia-tt81/) — 26 localitys
+- [Tobago](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/tobago-tt90/) — 74 localitys
+- [Tunapuna/Piarco](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/tree/main/divisions/tunapuna-piarco-tt33/) — 37 localitys
+
+## Per-Municipality Full Data
+
+- [Arima](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/arima-tt30.txt)
+- [Chaguanas](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/chaguanas-tt40.txt)
+- [Couva-Tabaquite-Talparo](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/couva-tabaquite-talparo-tt36.txt)
+- [Diego Martin](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/diego-martin-tt31.txt)
+- [Mayaro/Rio Claro](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/mayaro-rio-claro-tt51.txt)
+- [Penal-Debe](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/penal-debe-tt72.txt)
+- [Point Fortin](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/point-fortin-tt80.txt)
+- [Port of Spain](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/port-of-spain-tt10.txt)
+- [Princes Town](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/princes-town-tt71.txt)
+- [San Fernando](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/san-fernando-tt20.txt)
+- [San Juan-Laventille](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/san-juan-laventille-tt32.txt)
+- [Sangre Grande](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/sangre-grande-tt61.txt)
+- [Siparia](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/siparia-tt81.txt)
+- [Tobago](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/tobago-tt90.txt)
+- [Tunapuna/Piarco](https://raw.githubusercontent.com/open-admin-data/trinidad-and-tobago-administrative-divisions/main/docs/llms-full/tunapuna-piarco-tt33.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (municipality), 2 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Trinidad and Tobago Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

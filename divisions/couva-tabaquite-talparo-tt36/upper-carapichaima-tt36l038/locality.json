@@ -1,0 +1,45 @@
+{
+  "id": "TT36L038",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Upper Carapichaima",
+    "en": "Upper Carapichaima",
+    "slug": "upper-carapichaima-tt36l038"
+  },
+  "code": {
+    "id": "TT36L038",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT36",
+    "level": 1,
+    "name": {
+      "local": "Couva-Tabaquite-Talparo",
+      "en": "Couva-Tabaquite-Talparo",
+      "slug": "couva-tabaquite-talparo-tt36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.446",
+    "lon": "-61.396"
+  },
+  "metadata": {},
+  "source": {}
+}

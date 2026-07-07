@@ -1,0 +1,33 @@
+{
+  "id": "TT72",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Penal-Debe",
+    "en": "Penal-Debe",
+    "slug": "penal-debe-tt72"
+  },
+  "code": {
+    "id": "TT72",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.151",
+    "lon": "-61.426"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/penal-debe-tt72/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

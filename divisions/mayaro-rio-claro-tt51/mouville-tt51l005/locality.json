@@ -1,0 +1,45 @@
+{
+  "id": "TT51L005",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mouville",
+    "en": "Mouville",
+    "slug": "mouville-tt51l005"
+  },
+  "code": {
+    "id": "TT51L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT51",
+    "level": 1,
+    "name": {
+      "local": "Mayaro/Rio Claro",
+      "en": "Mayaro/Rio Claro",
+      "slug": "mayaro-rio-claro-tt51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.153",
+    "lon": "-61.001"
+  },
+  "metadata": {},
+  "source": {}
+}

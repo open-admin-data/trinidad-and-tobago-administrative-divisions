@@ -1,0 +1,45 @@
+{
+  "id": "TT90L021",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Rockly Vale",
+    "en": "Rockly Vale",
+    "slug": "rockly-vale-tt90l021"
+  },
+  "code": {
+    "id": "TT90L021",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.19",
+    "lon": "-60.738"
+  },
+  "metadata": {},
+  "source": {}
+}

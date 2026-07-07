@@ -1,0 +1,74 @@
+# Port of Spain — Trinidad and Tobago Administrative Divisions
+
+> 13 localitys
+> Code: TT10
+> Coordinates: 10.662, -61.513
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Belmont
+
+Code: TT10L010, Coordinates: 10.668, -61.506
+
+
+### Boissiere Village
+
+Code: TT10L009, Coordinates: 10.667, -61.517
+
+
+### Corbeaux Town
+
+Code: TT10L003, Coordinates: 10.65, -61.517
+
+
+### Earthigg
+
+Code: TT10L012, Coordinates: 10.667, -61.5
+
+
+### East Dry River
+
+Code: TT10L008, Coordinates: 10.656, -61.506
+
+
+### Gonzales
+
+Code: TT10L013, Coordinates: 10.659, -61.504
+
+
+### La Basse
+
+Code: TT10L004, Coordinates: 10.65, -61.5
+
+
+### Mucurapo
+
+Code: TT10L001, Coordinates: 10.667, -61.533
+
+
+### Peru
+
+Code: TT10L007, Coordinates: 10.664, -61.536
+
+
+### Port-of-Spain
+
+Code: TT10L002, Coordinates: 10.652, -61.517
+
+
+### Saint Clair
+
+Code: TT10L005, Coordinates: 10.67, -61.522
+
+
+### Saint James
+
+Code: TT10L006, Coordinates: 10.672, -61.534
+
+
+### Woodbrook
+
+Code: TT10L011, Coordinates: 10.664, -61.528
+
+

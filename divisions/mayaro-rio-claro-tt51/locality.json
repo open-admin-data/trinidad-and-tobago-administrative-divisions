@@ -1,0 +1,767 @@
+[
+  {
+    "id": "TT51L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Biche",
+      "en": "Biche",
+      "slug": "biche-tt51l003"
+    },
+    "code": {
+      "id": "TT51L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.429",
+      "lon": "-61.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Charuma",
+      "en": "Charuma",
+      "slug": "charuma-tt51l004"
+    },
+    "code": {
+      "id": "TT51L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.402",
+      "lon": "-61.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cuche",
+      "en": "Cuche",
+      "slug": "cuche-tt51l017"
+    },
+    "code": {
+      "id": "TT51L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.379",
+      "lon": "-61.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ecclesville",
+      "en": "Ecclesville",
+      "slug": "ecclesville-tt51l008"
+    },
+    "code": {
+      "id": "TT51L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.324",
+      "lon": "-61.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Guayaguayare",
+      "en": "Guayaguayare",
+      "slug": "guayaguayare-tt51l006"
+    },
+    "code": {
+      "id": "TT51L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.147",
+      "lon": "-61.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Libertville",
+      "en": "Libertville",
+      "slug": "libertville-tt51l002"
+    },
+    "code": {
+      "id": "TT51L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.304",
+      "lon": "-61.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mouville",
+      "en": "Mouville",
+      "slug": "mouville-tt51l005"
+    },
+    "code": {
+      "id": "TT51L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.153",
+      "lon": "-61.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Navet",
+      "en": "Navet",
+      "slug": "navet-tt51l013"
+    },
+    "code": {
+      "id": "TT51L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "-61.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pierreville",
+      "en": "Pierreville",
+      "slug": "pierreville-tt51l001"
+    },
+    "code": {
+      "id": "TT51L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.295",
+      "lon": "-61.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Plaisance",
+      "en": "Plaisance",
+      "slug": "plaisance-tt51l007"
+    },
+    "code": {
+      "id": "TT51L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.294",
+      "lon": "-61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Plum Mitan",
+      "en": "Plum Mitan",
+      "slug": "plum-mitan-tt51l015"
+    },
+    "code": {
+      "id": "TT51L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.45",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Poole",
+      "en": "Poole",
+      "slug": "poole-tt51l009"
+    },
+    "code": {
+      "id": "TT51L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "-61.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Poole",
+      "en": "Poole",
+      "slug": "poole-tt51l016"
+    },
+    "code": {
+      "id": "TT51L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.451",
+      "lon": "-61.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rio Claro",
+      "en": "Rio Claro",
+      "slug": "rio-claro-tt51l014"
+    },
+    "code": {
+      "id": "TT51L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.306",
+      "lon": "-61.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rushville",
+      "en": "Rushville",
+      "slug": "rushville-tt51l011"
+    },
+    "code": {
+      "id": "TT51L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.129",
+      "lon": "-61.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Joseph",
+      "en": "Saint Joseph",
+      "slug": "saint-joseph-tt51l010"
+    },
+    "code": {
+      "id": "TT51L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.317",
+      "lon": "-60.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT51L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Margaret",
+      "en": "Saint Margaret",
+      "slug": "saint-margaret-tt51l012"
+    },
+    "code": {
+      "id": "TT51L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT51",
+        "level": 1,
+        "name": {
+          "local": "Mayaro/Rio Claro",
+          "en": "Mayaro/Rio Claro",
+          "slug": "mayaro-rio-claro-tt51"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.256",
+      "lon": "-61.003"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

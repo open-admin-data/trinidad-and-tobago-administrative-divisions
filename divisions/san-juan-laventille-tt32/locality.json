@@ -1,0 +1,722 @@
+[
+  {
+    "id": "TT32L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Barataria",
+      "en": "Barataria",
+      "slug": "barataria-tt32l008"
+    },
+    "code": {
+      "id": "TT32L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.647",
+      "lon": "-61.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cantaro",
+      "en": "Cantaro",
+      "slug": "cantaro-tt32l014"
+    },
+    "code": {
+      "id": "TT32L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.711",
+      "lon": "-61.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Curucaye",
+      "en": "Curucaye",
+      "slug": "curucaye-tt32l016"
+    },
+    "code": {
+      "id": "TT32L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.669",
+      "lon": "-61.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "El Socorro",
+      "en": "El Socorro",
+      "slug": "el-socorro-tt32l004"
+    },
+    "code": {
+      "id": "TT32L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.637",
+      "lon": "-61.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Febeau",
+      "en": "Febeau",
+      "slug": "febeau-tt32l009"
+    },
+    "code": {
+      "id": "TT32L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-61.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Guamal",
+      "en": "Guamal",
+      "slug": "guamal-tt32l015"
+    },
+    "code": {
+      "id": "TT32L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.75",
+      "lon": "-61.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Pastora",
+      "en": "La Pastora",
+      "slug": "la-pastora-tt32l005"
+    },
+    "code": {
+      "id": "TT32L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.717",
+      "lon": "-61.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Laventille",
+      "en": "Laventille",
+      "slug": "laventille-tt32l002"
+    },
+    "code": {
+      "id": "TT32L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.643",
+      "lon": "-61.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Maracas Bay Village",
+      "en": "Maracas Bay Village",
+      "slug": "maracas-bay-village-tt32l012"
+    },
+    "code": {
+      "id": "TT32L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.753",
+      "lon": "-61.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Morvant",
+      "en": "Morvant",
+      "slug": "morvant-tt32l011"
+    },
+    "code": {
+      "id": "TT32L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.663",
+      "lon": "-61.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petit Bourg",
+      "en": "Petit Bourg",
+      "slug": "petit-bourg-tt32l006"
+    },
+    "code": {
+      "id": "TT32L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-61.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Elizabeth",
+      "en": "Saint Elizabeth",
+      "slug": "saint-elizabeth-tt32l007"
+    },
+    "code": {
+      "id": "TT32L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.683",
+      "lon": "-61.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-tt32l001"
+    },
+    "code": {
+      "id": "TT32L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.658",
+      "lon": "-61.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-tt32l013"
+    },
+    "code": {
+      "id": "TT32L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.723",
+      "lon": "-61.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Success",
+      "en": "Success",
+      "slug": "success-tt32l003"
+    },
+    "code": {
+      "id": "TT32L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-61.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT32L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Warners",
+      "en": "Warners",
+      "slug": "warners-tt32l010"
+    },
+    "code": {
+      "id": "TT32L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT32",
+        "level": 1,
+        "name": {
+          "local": "San Juan-Laventille",
+          "en": "San Juan-Laventille",
+          "slug": "san-juan-laventille-tt32"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.573",
+      "lon": "-61.417"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

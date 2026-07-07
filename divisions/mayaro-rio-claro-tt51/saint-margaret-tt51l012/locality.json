@@ -1,0 +1,45 @@
+{
+  "id": "TT51L012",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Saint Margaret",
+    "en": "Saint Margaret",
+    "slug": "saint-margaret-tt51l012"
+  },
+  "code": {
+    "id": "TT51L012",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT51",
+    "level": 1,
+    "name": {
+      "local": "Mayaro/Rio Claro",
+      "en": "Mayaro/Rio Claro",
+      "slug": "mayaro-rio-claro-tt51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.256",
+    "lon": "-61.003"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,19 @@
+# Arima — Trinidad and Tobago Administrative Divisions
+
+> 2 localitys
+> Code: TT30
+> Coordinates: 10.624, -61.278
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Arima
+
+Code: TT30L001, Coordinates: 10.633, -61.283
+
+
+### Malabar Settlement
+
+Code: TT30L002, Coordinates: 10.625, -61.281
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "TT90L073",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Cambleton",
+    "en": "Cambleton",
+    "slug": "cambleton-tt90l073"
+  },
+  "code": {
+    "id": "TT90L073",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.317",
+    "lon": "-60.552"
+  },
+  "metadata": {},
+  "source": {}
+}

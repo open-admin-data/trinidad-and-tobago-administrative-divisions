@@ -1,0 +1,45 @@
+{
+  "id": "TT36L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "California",
+    "en": "California",
+    "slug": "california-tt36l001"
+  },
+  "code": {
+    "id": "TT36L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT36",
+    "level": 1,
+    "name": {
+      "local": "Couva-Tabaquite-Talparo",
+      "en": "Couva-Tabaquite-Talparo",
+      "slug": "couva-tabaquite-talparo-tt36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.409",
+    "lon": "-61.473"
+  },
+  "metadata": {},
+  "source": {}
+}

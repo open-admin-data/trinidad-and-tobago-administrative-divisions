@@ -1,0 +1,45 @@
+{
+  "id": "TT36L042",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Brickfield",
+    "en": "Brickfield",
+    "slug": "brickfield-tt36l042"
+  },
+  "code": {
+    "id": "TT36L042",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT36",
+    "level": 1,
+    "name": {
+      "local": "Couva-Tabaquite-Talparo",
+      "en": "Couva-Tabaquite-Talparo",
+      "slug": "couva-tabaquite-talparo-tt36"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.342",
+    "lon": "-61.275"
+  },
+  "metadata": {},
+  "source": {}
+}

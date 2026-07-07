@@ -1,0 +1,45 @@
+{
+  "id": "TT71L012",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Robert",
+    "en": "Robert",
+    "slug": "robert-tt71l012"
+  },
+  "code": {
+    "id": "TT71L012",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.271",
+    "lon": "-61.289"
+  },
+  "metadata": {},
+  "source": {}
+}

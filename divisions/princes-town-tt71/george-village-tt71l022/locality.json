@@ -1,0 +1,45 @@
+{
+  "id": "TT71L022",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "George Village",
+    "en": "George Village",
+    "slug": "george-village-tt71l022"
+  },
+  "code": {
+    "id": "TT71L022",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.279",
+    "lon": "-61.32"
+  },
+  "metadata": {},
+  "source": {}
+}

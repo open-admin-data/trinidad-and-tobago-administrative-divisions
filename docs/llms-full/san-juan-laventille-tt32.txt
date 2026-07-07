@@ -1,0 +1,89 @@
+# San Juan-Laventille — Trinidad and Tobago Administrative Divisions
+
+> 16 localitys
+> Code: TT32
+> Coordinates: 10.68, -61.461
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Barataria
+
+Code: TT32L008, Coordinates: 10.647, -61.46
+
+
+### Cantaro
+
+Code: TT32L014, Coordinates: 10.711, -61.472
+
+
+### Curucaye
+
+Code: TT32L016, Coordinates: 10.669, -61.45
+
+
+### El Socorro
+
+Code: TT32L004, Coordinates: 10.637, -61.455
+
+
+### Febeau
+
+Code: TT32L009, Coordinates: 10.65, -61.45
+
+
+### Guamal
+
+Code: TT32L015, Coordinates: 10.75, -61.367
+
+
+### La Pastora
+
+Code: TT32L005, Coordinates: 10.717, -61.467
+
+
+### Laventille
+
+Code: TT32L002, Coordinates: 10.643, -61.483
+
+
+### Maracas Bay Village
+
+Code: TT32L012, Coordinates: 10.753, -61.438
+
+
+### Morvant
+
+Code: TT32L011, Coordinates: 10.663, -61.476
+
+
+### Petit Bourg
+
+Code: TT32L006, Coordinates: 10.65, -61.45
+
+
+### Saint Elizabeth
+
+Code: TT32L007, Coordinates: 10.683, -61.5
+
+
+### San Juan
+
+Code: TT32L001, Coordinates: 10.658, -61.446
+
+
+### Santa Cruz
+
+Code: TT32L013, Coordinates: 10.723, -61.47
+
+
+### Success
+
+Code: TT32L003, Coordinates: 10.65, -61.483
+
+
+### Warners
+
+Code: TT32L010, Coordinates: 10.573, -61.417
+
+

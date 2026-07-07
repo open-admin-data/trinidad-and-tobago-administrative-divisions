@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "TT61L041",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Caigual",
+      "en": "Caigual",
+      "slug": "caigual-tt61l041"
+    },
+    "code": {
+      "id": "TT61L041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.557",
+      "lon": "-61.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L025",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Caratal",
+      "en": "Caratal",
+      "slug": "caratal-tt61l025"
+    },
+    "code": {
+      "id": "TT61L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.528",
+      "lon": "-61.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L040",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Carmichael",
+      "en": "Carmichael",
+      "slug": "carmichael-tt61l040"
+    },
+    "code": {
+      "id": "TT61L040",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.497",
+      "lon": "-61.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L036",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cheeyou",
+      "en": "Cheeyou",
+      "slug": "cheeyou-tt61l036"
+    },
+    "code": {
+      "id": "TT61L036",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.55",
+      "lon": "-61.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L042",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Comparo",
+      "en": "Comparo",
+      "slug": "comparo-tt61l042"
+    },
+    "code": {
+      "id": "TT61L042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.533",
+      "lon": "-61.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cumaca",
+      "en": "Cumaca",
+      "slug": "cumaca-tt61l015"
+    },
+    "code": {
+      "id": "TT61L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.709",
+      "lon": "-61.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L026",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cumuto",
+      "en": "Cumuto",
+      "slug": "cumuto-tt61l026"
+    },
+    "code": {
+      "id": "TT61L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.587",
+      "lon": "-61.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L030",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cunapo",
+      "en": "Cunapo",
+      "slug": "cunapo-tt61l030"
+    },
+    "code": {
+      "id": "TT61L030",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.583",
+      "lon": "-61.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L035",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cunaripa",
+      "en": "Cunaripa",
+      "slug": "cunaripa-tt61l035"
+    },
+    "code": {
+      "id": "TT61L035",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.556",
+      "lon": "-61.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Grande Riviere",
+      "en": "Grande Riviere",
+      "slug": "grande-riviere-tt61l006"
+    },
+    "code": {
+      "id": "TT61L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.825",
+      "lon": "-61.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L031",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Guaico",
+      "en": "Guaico",
+      "slug": "guaico-tt61l031"
+    },
+    "code": {
+      "id": "TT61L031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.595",
+      "lon": "-61.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L032",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Guaico Tamana",
+      "en": "Guaico Tamana",
+      "slug": "guaico-tamana-tt61l032"
+    },
+    "code": {
+      "id": "TT61L032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.482",
+      "lon": "-61.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hasnalli",
+      "en": "Hasnalli",
+      "slug": "hasnalli-tt61l010"
+    },
+    "code": {
+      "id": "TT61L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.563",
+      "lon": "-61.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Homard",
+      "en": "Homard",
+      "slug": "homard-tt61l013"
+    },
+    "code": {
+      "id": "TT61L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.828",
+      "lon": "-61.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L034",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Howson",
+      "en": "Howson",
+      "slug": "howson-tt61l034"
+    },
+    "code": {
+      "id": "TT61L034",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.525",
+      "lon": "-61.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L024",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "James Smart",
+      "en": "James Smart",
+      "slug": "james-smart-tt61l024"
+    },
+    "code": {
+      "id": "TT61L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.55",
+      "lon": "-61.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Jaraysingh",
+      "en": "Jaraysingh",
+      "slug": "jaraysingh-tt61l017"
+    },
+    "code": {
+      "id": "TT61L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.533",
+      "lon": "-61.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L039",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "L'Anse Noire",
+      "en": "L'Anse Noire",
+      "slug": "l-anse-noire-tt61l039"
+    },
+    "code": {
+      "id": "TT61L039",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.835",
+      "lon": "-60.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L029",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mamon",
+      "en": "Mamon",
+      "slug": "mamon-tt61l029"
+    },
+    "code": {
+      "id": "TT61L029",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.476",
+      "lon": "-61.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L038",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Matelot",
+      "en": "Matelot",
+      "slug": "matelot-tt61l038"
+    },
+    "code": {
+      "id": "TT61L038",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.819",
+      "lon": "-61.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L028",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Matura",
+      "en": "Matura",
+      "slug": "matura-tt61l028"
+    },
+    "code": {
+      "id": "TT61L028",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.676",
+      "lon": "-61.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L044",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Monte Video",
+      "en": "Monte Video",
+      "slug": "monte-video-tt61l044"
+    },
+    "code": {
+      "id": "TT61L044",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.821",
+      "lon": "-61.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Morne Cabrite",
+      "en": "Morne Cabrite",
+      "slug": "morne-cabrite-tt61l019"
+    },
+    "code": {
+      "id": "TT61L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.803",
+      "lon": "-60.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L022",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mount Harris",
+      "en": "Mount Harris",
+      "slug": "mount-harris-tt61l022"
+    },
+    "code": {
+      "id": "TT61L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.499",
+      "lon": "-61.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L027",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Naranjo",
+      "en": "Naranjo",
+      "slug": "naranjo-tt61l027"
+    },
+    "code": {
+      "id": "TT61L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.783",
+      "lon": "-60.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L021",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nestor",
+      "en": "Nestor",
+      "slug": "nestor-tt61l021"
+    },
+    "code": {
+      "id": "TT61L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.528",
+      "lon": "-61.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L037",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ogis",
+      "en": "Ogis",
+      "slug": "ogis-tt61l037"
+    },
+    "code": {
+      "id": "TT61L037",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.565",
+      "lon": "-61.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Oropuche",
+      "en": "Oropuche",
+      "slug": "oropuche-tt61l005"
+    },
+    "code": {
+      "id": "TT61L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.605",
+      "lon": "-61.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Peters",
+      "en": "Peters",
+      "slug": "peters-tt61l004"
+    },
+    "code": {
+      "id": "TT61L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.5",
+      "lon": "-61.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petit Trou",
+      "en": "Petit Trou",
+      "slug": "petit-trou-tt61l018"
+    },
+    "code": {
+      "id": "TT61L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.833",
+      "lon": "-60.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Platanal",
+      "en": "Platanal",
+      "slug": "platanal-tt61l008"
+    },
+    "code": {
+      "id": "TT61L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.741",
+      "lon": "-61.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L043",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Plum",
+      "en": "Plum",
+      "slug": "plum-tt61l043"
+    },
+    "code": {
+      "id": "TT61L043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.5",
+      "lon": "-61.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Rampanalgas",
+      "en": "Rampanalgas",
+      "slug": "rampanalgas-tt61l011"
+    },
+    "code": {
+      "id": "TT61L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.735",
+      "lon": "-60.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ravin Anglais",
+      "en": "Ravin Anglais",
+      "slug": "ravin-anglais-tt61l014"
+    },
+    "code": {
+      "id": "TT61L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.792",
+      "lon": "-60.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L023",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Redhead",
+      "en": "Redhead",
+      "slug": "redhead-tt61l023"
+    },
+    "code": {
+      "id": "TT61L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.792",
+      "lon": "-60.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Salybia",
+      "en": "Salybia",
+      "slug": "salybia-tt61l020"
+    },
+    "code": {
+      "id": "TT61L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.701",
+      "lon": "-61.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sangre Chiquita",
+      "en": "Sangre Chiquita",
+      "slug": "sangre-chiquita-tt61l007"
+    },
+    "code": {
+      "id": "TT61L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.567",
+      "lon": "-61.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sangre Grande",
+      "en": "Sangre Grande",
+      "slug": "sangre-grande-tt61l003"
+    },
+    "code": {
+      "id": "TT61L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.583",
+      "lon": "-61.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L033",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sangre Grande Oropuche",
+      "en": "Sangre Grande Oropuche",
+      "slug": "sangre-grande-oropuche-tt61l033"
+    },
+    "code": {
+      "id": "TT61L033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.594",
+      "lon": "-61.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "The Mission",
+      "en": "The Mission",
+      "slug": "the-mission-tt61l009"
+    },
+    "code": {
+      "id": "TT61L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.831",
+      "lon": "-60.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Toco",
+      "en": "Toco",
+      "slug": "toco-tt61l002"
+    },
+    "code": {
+      "id": "TT61L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.835",
+      "lon": "-60.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Upper Fishing Pond",
+      "en": "Upper Fishing Pond",
+      "slug": "upper-fishing-pond-tt61l016"
+    },
+    "code": {
+      "id": "TT61L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.588",
+      "lon": "-61.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Upper Manzanilla",
+      "en": "Upper Manzanilla",
+      "slug": "upper-manzanilla-tt61l012"
+    },
+    "code": {
+      "id": "TT61L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.523",
+      "lon": "-61.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT61L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Valencia",
+      "en": "Valencia",
+      "slug": "valencia-tt61l001"
+    },
+    "code": {
+      "id": "TT61L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT61",
+        "level": 1,
+        "name": {
+          "local": "Sangre Grande",
+          "en": "Sangre Grande",
+          "slug": "sangre-grande-tt61"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-61.2"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "TT33L007",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Carapo",
+    "en": "Carapo",
+    "slug": "carapo-tt33l007"
+  },
+  "code": {
+    "id": "TT33L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT33",
+    "level": 1,
+    "name": {
+      "local": "Tunapuna/Piarco",
+      "en": "Tunapuna/Piarco",
+      "slug": "tunapuna-piarco-tt33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT33",
+      "level": 1,
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.594",
+    "lon": "-61.296"
+  },
+  "metadata": {},
+  "source": {}
+}

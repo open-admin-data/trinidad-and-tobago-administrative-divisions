@@ -1,0 +1,45 @@
+{
+  "id": "TT31L015",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Goodwood Park",
+    "en": "Goodwood Park",
+    "slug": "goodwood-park-tt31l015"
+  },
+  "code": {
+    "id": "TT31L015",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT31",
+    "level": 1,
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.683",
+    "lon": "-61.569"
+  },
+  "metadata": {},
+  "source": {}
+}

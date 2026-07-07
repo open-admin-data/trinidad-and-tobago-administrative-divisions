@@ -1,0 +1,45 @@
+{
+  "id": "TT40L003",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Cacandee Settlement",
+    "en": "Cacandee Settlement",
+    "slug": "cacandee-settlement-tt40l003"
+  },
+  "code": {
+    "id": "TT40L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT40",
+    "level": 1,
+    "name": {
+      "local": "Chaguanas",
+      "en": "Chaguanas",
+      "slug": "chaguanas-tt40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT40",
+      "level": 1,
+      "name": {
+        "local": "Chaguanas",
+        "en": "Chaguanas",
+        "slug": "chaguanas-tt40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.55",
+    "lon": "-61.433"
+  },
+  "metadata": {},
+  "source": {}
+}

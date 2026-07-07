@@ -1,0 +1,45 @@
+{
+  "id": "TT81L013",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Quarry Village",
+    "en": "Quarry Village",
+    "slug": "quarry-village-tt81l013"
+  },
+  "code": {
+    "id": "TT81L013",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT81",
+    "level": 1,
+    "name": {
+      "local": "Siparia",
+      "en": "Siparia",
+      "slug": "siparia-tt81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.133",
+    "lon": "-61.533"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TT33L031",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Caura",
+    "en": "Caura",
+    "slug": "caura-tt33l031"
+  },
+  "code": {
+    "id": "TT33L031",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT33",
+    "level": 1,
+    "name": {
+      "local": "Tunapuna/Piarco",
+      "en": "Tunapuna/Piarco",
+      "slug": "tunapuna-piarco-tt33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT33",
+      "level": 1,
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.713",
+    "lon": "-61.357"
+  },
+  "metadata": {},
+  "source": {}
+}

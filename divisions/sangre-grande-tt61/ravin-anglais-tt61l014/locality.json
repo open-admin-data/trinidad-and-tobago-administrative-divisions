@@ -1,0 +1,45 @@
+{
+  "id": "TT61L014",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Ravin Anglais",
+    "en": "Ravin Anglais",
+    "slug": "ravin-anglais-tt61l014"
+  },
+  "code": {
+    "id": "TT61L014",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT61",
+    "level": 1,
+    "name": {
+      "local": "Sangre Grande",
+      "en": "Sangre Grande",
+      "slug": "sangre-grande-tt61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.792",
+    "lon": "-60.953"
+  },
+  "metadata": {},
+  "source": {}
+}

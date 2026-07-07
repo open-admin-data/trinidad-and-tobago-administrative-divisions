@@ -1,0 +1,3377 @@
+[
+  {
+    "id": "TT36L048",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Agostini",
+      "en": "Agostini",
+      "slug": "agostini-tt36l048"
+    },
+    "code": {
+      "id": "TT36L048",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "-61.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L028",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Basterhall",
+      "en": "Basterhall",
+      "slug": "basterhall-tt36l028"
+    },
+    "code": {
+      "id": "TT36L028",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.401",
+      "lon": "-61.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L064",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bonne Aventure",
+      "en": "Bonne Aventure",
+      "slug": "bonne-aventure-tt36l064"
+    },
+    "code": {
+      "id": "TT36L064",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.334",
+      "lon": "-61.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L046",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brasso",
+      "en": "Brasso",
+      "slug": "brasso-tt36l046"
+    },
+    "code": {
+      "id": "TT36L046",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.412",
+      "lon": "-61.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L027",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brasso Piedra",
+      "en": "Brasso Piedra",
+      "slug": "brasso-piedra-tt36l027"
+    },
+    "code": {
+      "id": "TT36L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.44",
+      "lon": "-61.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brasso Venado",
+      "en": "Brasso Venado",
+      "slug": "brasso-venado-tt36l015"
+    },
+    "code": {
+      "id": "TT36L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.425",
+      "lon": "-61.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L050",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brazil",
+      "en": "Brazil",
+      "slug": "brazil-tt36l050"
+    },
+    "code": {
+      "id": "TT36L050",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.555",
+      "lon": "-61.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L042",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Brickfield",
+      "en": "Brickfield",
+      "slug": "brickfield-tt36l042"
+    },
+    "code": {
+      "id": "TT36L042",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.342",
+      "lon": "-61.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Butler",
+      "en": "Butler",
+      "slug": "butler-tt36l018"
+    },
+    "code": {
+      "id": "TT36L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.48",
+      "lon": "-61.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L052",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Calcutta Settlement",
+      "en": "Calcutta Settlement",
+      "slug": "calcutta-settlement-tt36l052"
+    },
+    "code": {
+      "id": "TT36L052",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.435",
+      "lon": "-61.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "California",
+      "en": "California",
+      "slug": "california-tt36l001"
+    },
+    "code": {
+      "id": "TT36L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.409",
+      "lon": "-61.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L065",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Caparo",
+      "en": "Caparo",
+      "slug": "caparo-tt36l065"
+    },
+    "code": {
+      "id": "TT36L065",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.457",
+      "lon": "-61.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Carapichaima",
+      "en": "Carapichaima",
+      "slug": "carapichaima-tt36l004"
+    },
+    "code": {
+      "id": "TT36L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.482",
+      "lon": "-61.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L025",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Caratal",
+      "en": "Caratal",
+      "slug": "caratal-tt36l025"
+    },
+    "code": {
+      "id": "TT36L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.35",
+      "lon": "-61.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Carolina",
+      "en": "Carolina",
+      "slug": "carolina-tt36l011"
+    },
+    "code": {
+      "id": "TT36L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "-61.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chandernagore Settlement",
+      "en": "Chandernagore Settlement",
+      "slug": "chandernagore-settlement-tt36l019"
+    },
+    "code": {
+      "id": "TT36L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.493",
+      "lon": "-61.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L071",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chase Village",
+      "en": "Chase Village",
+      "slug": "chase-village-tt36l071"
+    },
+    "code": {
+      "id": "TT36L071",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.476",
+      "lon": "-61.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L023",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chickland",
+      "en": "Chickland",
+      "slug": "chickland-tt36l023"
+    },
+    "code": {
+      "id": "TT36L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.427",
+      "lon": "-61.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Claxton Bay",
+      "en": "Claxton Bay",
+      "slug": "claxton-bay-tt36l003"
+    },
+    "code": {
+      "id": "TT36L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.366",
+      "lon": "-61.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L033",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Coryal",
+      "en": "Coryal",
+      "slug": "coryal-tt36l033"
+    },
+    "code": {
+      "id": "TT36L033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.485",
+      "lon": "-61.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Couva",
+      "en": "Couva",
+      "slug": "couva-tt36l002"
+    },
+    "code": {
+      "id": "TT36L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.422",
+      "lon": "-61.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Couva",
+      "en": "Couva",
+      "slug": "couva-tt36l006"
+    },
+    "code": {
+      "id": "TT36L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.422",
+      "lon": "-61.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L049",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Diamond",
+      "en": "Diamond",
+      "slug": "diamond-tt36l049"
+    },
+    "code": {
+      "id": "TT36L049",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.368",
+      "lon": "-61.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dowe",
+      "en": "Dowe",
+      "slug": "dowe-tt36l014"
+    },
+    "code": {
+      "id": "TT36L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.404",
+      "lon": "-61.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L022",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "El Quemado",
+      "en": "El Quemado",
+      "slug": "el-quemado-tt36l022"
+    },
+    "code": {
+      "id": "TT36L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "-61.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Exchange",
+      "en": "Exchange",
+      "slug": "exchange-tt36l007"
+    },
+    "code": {
+      "id": "TT36L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.422",
+      "lon": "-61.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L032",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Felicity Hall",
+      "en": "Felicity Hall",
+      "slug": "felicity-hall-tt36l032"
+    },
+    "code": {
+      "id": "TT36L032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.448",
+      "lon": "-61.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Flanagin Town",
+      "en": "Flanagin Town",
+      "slug": "flanagin-town-tt36l009"
+    },
+    "code": {
+      "id": "TT36L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.432",
+      "lon": "-61.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L069",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Forres Park",
+      "en": "Forres Park",
+      "slug": "forres-park-tt36l069"
+    },
+    "code": {
+      "id": "TT36L069",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.364",
+      "lon": "-61.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L062",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Four Roads",
+      "en": "Four Roads",
+      "slug": "four-roads-tt36l062"
+    },
+    "code": {
+      "id": "TT36L062",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.487",
+      "lon": "-61.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L054",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Freeport",
+      "en": "Freeport",
+      "slug": "freeport-tt36l054"
+    },
+    "code": {
+      "id": "TT36L054",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.458",
+      "lon": "-61.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L072",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Friendship",
+      "en": "Friendship",
+      "slug": "friendship-tt36l072"
+    },
+    "code": {
+      "id": "TT36L072",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.388",
+      "lon": "-61.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L070",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gasparillo",
+      "en": "Gasparillo",
+      "slug": "gasparillo-tt36l070"
+    },
+    "code": {
+      "id": "TT36L070",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.317",
+      "lon": "-61.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L063",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gordon Settlement",
+      "en": "Gordon Settlement",
+      "slug": "gordon-settlement-tt36l063"
+    },
+    "code": {
+      "id": "TT36L063",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.39",
+      "lon": "-61.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L074",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Guaracara Junction",
+      "en": "Guaracara Junction",
+      "slug": "guaracara-junction-tt36l074"
+    },
+    "code": {
+      "id": "TT36L074",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.38",
+      "lon": "-61.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L066",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hermitage",
+      "en": "Hermitage",
+      "slug": "hermitage-tt36l066"
+    },
+    "code": {
+      "id": "TT36L066",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.35",
+      "lon": "-61.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L055",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Indian Chain",
+      "en": "Indian Chain",
+      "slug": "indian-chain-tt36l055"
+    },
+    "code": {
+      "id": "TT36L055",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "-61.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L031",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Jaitoo",
+      "en": "Jaitoo",
+      "slug": "jaitoo-tt36l031"
+    },
+    "code": {
+      "id": "TT36L031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.435",
+      "lon": "-61.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L021",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Kelly Junction",
+      "en": "Kelly Junction",
+      "slug": "kelly-junction-tt36l021"
+    },
+    "code": {
+      "id": "TT36L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.327",
+      "lon": "-61.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L058",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Carriere",
+      "en": "La Carriere",
+      "slug": "la-carriere-tt36l058"
+    },
+    "code": {
+      "id": "TT36L058",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.323",
+      "lon": "-61.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L039",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Las Lomas",
+      "en": "Las Lomas",
+      "slug": "las-lomas-tt36l039"
+    },
+    "code": {
+      "id": "TT36L039",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.538",
+      "lon": "-61.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L041",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Longdenville",
+      "en": "Longdenville",
+      "slug": "longdenville-tt36l041"
+    },
+    "code": {
+      "id": "TT36L041",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.506",
+      "lon": "-61.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L026",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Los Atajos",
+      "en": "Los Atajos",
+      "slug": "los-atajos-tt36l026"
+    },
+    "code": {
+      "id": "TT36L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.417",
+      "lon": "-61.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Madras Settlement",
+      "en": "Madras Settlement",
+      "slug": "madras-settlement-tt36l012"
+    },
+    "code": {
+      "id": "TT36L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.553",
+      "lon": "-61.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L061",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mamoral",
+      "en": "Mamoral",
+      "slug": "mamoral-tt36l061"
+    },
+    "code": {
+      "id": "TT36L061",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.449",
+      "lon": "-61.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L073",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mayo",
+      "en": "Mayo",
+      "slug": "mayo-tt36l073"
+    },
+    "code": {
+      "id": "TT36L073",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.354",
+      "lon": "-61.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L059",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mc Bean",
+      "en": "Mc Bean",
+      "slug": "mc-bean-tt36l059"
+    },
+    "code": {
+      "id": "TT36L059",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.448",
+      "lon": "-61.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L037",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Morichal",
+      "en": "Morichal",
+      "slug": "morichal-tt36l037"
+    },
+    "code": {
+      "id": "TT36L037",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.36",
+      "lon": "-61.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L047",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mundo Nuevo",
+      "en": "Mundo Nuevo",
+      "slug": "mundo-nuevo-tt36l047"
+    },
+    "code": {
+      "id": "TT36L047",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.478",
+      "lon": "-61.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L029",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Nancoo Village",
+      "en": "Nancoo Village",
+      "slug": "nancoo-village-tt36l029"
+    },
+    "code": {
+      "id": "TT36L029",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.564",
+      "lon": "-61.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L043",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Orange Valley",
+      "en": "Orange Valley",
+      "slug": "orange-valley-tt36l043"
+    },
+    "code": {
+      "id": "TT36L043",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.459",
+      "lon": "-61.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L030",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Ouplay",
+      "en": "Ouplay",
+      "slug": "ouplay-tt36l030"
+    },
+    "code": {
+      "id": "TT36L030",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.397",
+      "lon": "-61.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Palmiste",
+      "en": "Palmiste",
+      "slug": "palmiste-tt36l017"
+    },
+    "code": {
+      "id": "TT36L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.493",
+      "lon": "-61.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L060",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pepper Village",
+      "en": "Pepper Village",
+      "slug": "pepper-village-tt36l060"
+    },
+    "code": {
+      "id": "TT36L060",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.403",
+      "lon": "-61.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L075",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Phoenix Park",
+      "en": "Phoenix Park",
+      "slug": "phoenix-park-tt36l075"
+    },
+    "code": {
+      "id": "TT36L075",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.384",
+      "lon": "-61.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Piparo",
+      "en": "Piparo",
+      "slug": "piparo-tt36l013"
+    },
+    "code": {
+      "id": "TT36L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.34",
+      "lon": "-61.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L036",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Plaisance Park",
+      "en": "Plaisance Park",
+      "slug": "plaisance-park-tt36l036"
+    },
+    "code": {
+      "id": "TT36L036",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.337",
+      "lon": "-61.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L045",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Preysal",
+      "en": "Preysal",
+      "slug": "preysal-tt36l045"
+    },
+    "code": {
+      "id": "TT36L045",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.422",
+      "lon": "-61.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L051",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Andrew",
+      "en": "Saint Andrew",
+      "slug": "saint-andrew-tt36l051"
+    },
+    "code": {
+      "id": "TT36L051",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.423",
+      "lon": "-61.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L024",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Margaret",
+      "en": "Saint Margaret",
+      "slug": "saint-margaret-tt36l024"
+    },
+    "code": {
+      "id": "TT36L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.345",
+      "lon": "-61.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Marys",
+      "en": "Saint Marys",
+      "slug": "saint-marys-tt36l008"
+    },
+    "code": {
+      "id": "TT36L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.462",
+      "lon": "-61.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "San Francisco Settlement",
+      "en": "San Francisco Settlement",
+      "slug": "san-francisco-settlement-tt36l010"
+    },
+    "code": {
+      "id": "TT36L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.432",
+      "lon": "-61.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L053",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-tt36l053"
+    },
+    "code": {
+      "id": "TT36L053",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.574",
+      "lon": "-61.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L067",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Soledad",
+      "en": "Soledad",
+      "slug": "soledad-tt36l067"
+    },
+    "code": {
+      "id": "TT36L067",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.358",
+      "lon": "-61.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Spring",
+      "en": "Spring",
+      "slug": "spring-tt36l020"
+    },
+    "code": {
+      "id": "TT36L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.421",
+      "lon": "-61.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L034",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Spring Vale",
+      "en": "Spring Vale",
+      "slug": "spring-vale-tt36l034"
+    },
+    "code": {
+      "id": "TT36L034",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.374",
+      "lon": "-61.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tabaquite",
+      "en": "Tabaquite",
+      "slug": "tabaquite-tt36l005"
+    },
+    "code": {
+      "id": "TT36L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.394",
+      "lon": "-61.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L057",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Talparo",
+      "en": "Talparo",
+      "slug": "talparo-tt36l057"
+    },
+    "code": {
+      "id": "TT36L057",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.5",
+      "lon": "-61.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L035",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Todd's Road",
+      "en": "Todd's Road",
+      "slug": "todd-s-road-tt36l035"
+    },
+    "code": {
+      "id": "TT36L035",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.481",
+      "lon": "-61.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L068",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tortuga",
+      "en": "Tortuga",
+      "slug": "tortuga-tt36l068"
+    },
+    "code": {
+      "id": "TT36L068",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.372",
+      "lon": "-61.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L044",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Unis",
+      "en": "Unis",
+      "slug": "unis-tt36l044"
+    },
+    "code": {
+      "id": "TT36L044",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.334",
+      "lon": "-61.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L038",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Upper Carapichaima",
+      "en": "Upper Carapichaima",
+      "slug": "upper-carapichaima-tt36l038"
+    },
+    "code": {
+      "id": "TT36L038",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.446",
+      "lon": "-61.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Waterloo",
+      "en": "Waterloo",
+      "slug": "waterloo-tt36l016"
+    },
+    "code": {
+      "id": "TT36L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.478",
+      "lon": "-61.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L040",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Windsor Park",
+      "en": "Windsor Park",
+      "slug": "windsor-park-tt36l040"
+    },
+    "code": {
+      "id": "TT36L040",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.384",
+      "lon": "-61.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT36L056",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Wyaby",
+      "en": "Wyaby",
+      "slug": "wyaby-tt36l056"
+    },
+    "code": {
+      "id": "TT36L056",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT36",
+      "level": 1,
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT36",
+        "level": 1,
+        "name": {
+          "local": "Couva-Tabaquite-Talparo",
+          "en": "Couva-Tabaquite-Talparo",
+          "slug": "couva-tabaquite-talparo-tt36"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.481",
+      "lon": "-61.445"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

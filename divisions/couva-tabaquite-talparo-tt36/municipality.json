@@ -1,0 +1,33 @@
+{
+  "id": "TT36",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Couva-Tabaquite-Talparo",
+    "en": "Couva-Tabaquite-Talparo",
+    "slug": "couva-tabaquite-talparo-tt36"
+  },
+  "code": {
+    "id": "TT36",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 75
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.432",
+    "lon": "-61.311"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/couva-tabaquite-talparo-tt36/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

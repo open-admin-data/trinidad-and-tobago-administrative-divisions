@@ -1,0 +1,189 @@
+# Princes Town — Trinidad and Tobago Administrative Divisions
+
+> 36 localitys
+> Code: TT71
+> Coordinates: 10.196, -61.282
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Basse Terre
+
+Code: TT71L029, Coordinates: 10.127, -61.296
+
+
+### Bonne Terre
+
+Code: TT71L005, Coordinates: 10.314, -61.308
+
+
+### Buen Intento
+
+Code: TT71L019, Coordinates: 10.279, -61.369
+
+
+### Cipero-Sainte Croix
+
+Code: TT71L036, Coordinates: 10.228, -61.377
+
+
+### Craignish
+
+Code: TT71L031, Coordinates: 10.268, -61.367
+
+
+### Eckel Village
+
+Code: TT71L013, Coordinates: 10.322, -61.381
+
+
+### Fifth Company
+
+Code: TT71L025, Coordinates: 10.232, -61.325
+
+
+### Fourth Company
+
+Code: TT71L026, Coordinates: 10.239, -61.335
+
+
+### George Village
+
+Code: TT71L022, Coordinates: 10.279, -61.32
+
+
+### Gordon Settlement
+
+Code: TT71L030, Coordinates: 10.3, -61.4
+
+
+### Hardbargain
+
+Code: TT71L033, Coordinates: 10.311, -61.362
+
+
+### Haswaron
+
+Code: TT71L008, Coordinates: 10.3, -61.318
+
+
+### Iere
+
+Code: TT71L035, Coordinates: 10.287, -61.389
+
+
+### Indian Walk
+
+Code: TT71L028, Coordinates: 10.275, -61.33
+
+
+### La Lune
+
+Code: TT71L017, Coordinates: 10.076, -61.333
+
+
+### Lengua
+
+Code: TT71L002, Coordinates: 10.255, -61.367
+
+
+### Lothian
+
+Code: TT71L006, Coordinates: 10.256, -61.381
+
+
+### Manahambre
+
+Code: TT71L004, Coordinates: 10.267, -61.385
+
+
+### Monkey Town
+
+Code: TT71L024, Coordinates: 10.267, -61.333
+
+
+### Moos
+
+Code: TT71L010, Coordinates: 10.27, -61.283
+
+
+### Moruga
+
+Code: TT71L007, Coordinates: 10.088, -61.281
+
+
+### Mount Stewart
+
+Code: TT71L027, Coordinates: 10.29, -61.406
+
+
+### New Grant
+
+Code: TT71L014, Coordinates: 10.285, -61.322
+
+
+### Palmyra
+
+Code: TT71L003, Coordinates: 10.281, -61.428
+
+
+### Preau
+
+Code: TT71L021, Coordinates: 10.203, -61.316
+
+
+### Princes Town
+
+Code: TT71L001, Coordinates: 10.267, -61.383
+
+
+### Reform
+
+Code: TT71L034, Coordinates: 10.306, -61.416
+
+
+### Robert
+
+Code: TT71L012, Coordinates: 10.271, -61.289
+
+
+### Saint Julien
+
+Code: TT71L020, Coordinates: 10.271, -61.359
+
+
+### Sainte Madeleine
+
+Code: TT71L032, Coordinates: 10.272, -61.43
+
+
+### Sixth Company
+
+Code: TT71L023, Coordinates: 10.263, -61.345
+
+
+### Tableland
+
+Code: TT71L015, Coordinates: 10.278, -61.271
+
+
+### Tarouba
+
+Code: TT71L018, Coordinates: 10.275, -61.434
+
+
+### Third Company
+
+Code: TT71L009, Coordinates: 10.251, -61.336
+
+
+### Williamsville
+
+Code: TT71L011, Coordinates: 10.313, -61.383
+
+
+### Woodlands
+
+Code: TT71L016, Coordinates: 10.257, -61.4
+
+

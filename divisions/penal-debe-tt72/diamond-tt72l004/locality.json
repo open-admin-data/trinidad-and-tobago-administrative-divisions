@@ -1,0 +1,45 @@
+{
+  "id": "TT72L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Diamond",
+    "en": "Diamond",
+    "slug": "diamond-tt72l004"
+  },
+  "code": {
+    "id": "TT72L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT72",
+    "level": 1,
+    "name": {
+      "local": "Penal-Debe",
+      "en": "Penal-Debe",
+      "slug": "penal-debe-tt72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT72",
+      "level": 1,
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.237",
+    "lon": "-61.443"
+  },
+  "metadata": {},
+  "source": {}
+}

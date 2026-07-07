@@ -1,0 +1,45 @@
+{
+  "id": "TT72L015",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Bronte",
+    "en": "Bronte",
+    "slug": "bronte-tt72l015"
+  },
+  "code": {
+    "id": "TT72L015",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT72",
+    "level": 1,
+    "name": {
+      "local": "Penal-Debe",
+      "en": "Penal-Debe",
+      "slug": "penal-debe-tt72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT72",
+      "level": 1,
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.216",
+    "lon": "-61.399"
+  },
+  "metadata": {},
+  "source": {}
+}

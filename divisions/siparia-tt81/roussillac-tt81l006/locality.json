@@ -1,0 +1,45 @@
+{
+  "id": "TT81L006",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Roussillac",
+    "en": "Roussillac",
+    "slug": "roussillac-tt81l006"
+  },
+  "code": {
+    "id": "TT81L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT81",
+    "level": 1,
+    "name": {
+      "local": "Siparia",
+      "en": "Siparia",
+      "slug": "siparia-tt81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.215",
+    "lon": "-61.583"
+  },
+  "metadata": {},
+  "source": {}
+}

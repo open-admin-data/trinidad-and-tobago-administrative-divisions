@@ -1,0 +1,45 @@
+{
+  "id": "TT71L017",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "La Lune",
+    "en": "La Lune",
+    "slug": "la-lune-tt71l017"
+  },
+  "code": {
+    "id": "TT71L017",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.076",
+    "lon": "-61.333"
+  },
+  "metadata": {},
+  "source": {}
+}

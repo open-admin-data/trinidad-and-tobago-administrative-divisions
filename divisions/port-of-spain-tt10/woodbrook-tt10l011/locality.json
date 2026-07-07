@@ -1,0 +1,45 @@
+{
+  "id": "TT10L011",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Woodbrook",
+    "en": "Woodbrook",
+    "slug": "woodbrook-tt10l011"
+  },
+  "code": {
+    "id": "TT10L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT10",
+    "level": 1,
+    "name": {
+      "local": "Port of Spain",
+      "en": "Port of Spain",
+      "slug": "port-of-spain-tt10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.664",
+    "lon": "-61.528"
+  },
+  "metadata": {},
+  "source": {}
+}

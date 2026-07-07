@@ -1,0 +1,45 @@
+{
+  "id": "TT31L018",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mount Pleasant",
+    "en": "Mount Pleasant",
+    "slug": "mount-pleasant-tt31l018"
+  },
+  "code": {
+    "id": "TT31L018",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT31",
+    "level": 1,
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.713",
+    "lon": "-61.61"
+  },
+  "metadata": {},
+  "source": {}
+}

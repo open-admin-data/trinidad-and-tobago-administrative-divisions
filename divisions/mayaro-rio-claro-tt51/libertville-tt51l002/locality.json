@@ -1,0 +1,45 @@
+{
+  "id": "TT51L002",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Libertville",
+    "en": "Libertville",
+    "slug": "libertville-tt51l002"
+  },
+  "code": {
+    "id": "TT51L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT51",
+    "level": 1,
+    "name": {
+      "local": "Mayaro/Rio Claro",
+      "en": "Mayaro/Rio Claro",
+      "slug": "mayaro-rio-claro-tt51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.304",
+    "lon": "-61.193"
+  },
+  "metadata": {},
+  "source": {}
+}

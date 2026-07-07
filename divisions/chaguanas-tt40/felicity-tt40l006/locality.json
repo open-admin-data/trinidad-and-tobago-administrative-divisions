@@ -1,0 +1,45 @@
+{
+  "id": "TT40L006",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Felicity",
+    "en": "Felicity",
+    "slug": "felicity-tt40l006"
+  },
+  "code": {
+    "id": "TT40L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT40",
+    "level": 1,
+    "name": {
+      "local": "Chaguanas",
+      "en": "Chaguanas",
+      "slug": "chaguanas-tt40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT40",
+      "level": 1,
+      "name": {
+        "local": "Chaguanas",
+        "en": "Chaguanas",
+        "slug": "chaguanas-tt40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.539",
+    "lon": "-61.439"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TT72L016",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Hermitage",
+    "en": "Hermitage",
+    "slug": "hermitage-tt72l016"
+  },
+  "code": {
+    "id": "TT72L016",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT72",
+    "level": 1,
+    "name": {
+      "local": "Penal-Debe",
+      "en": "Penal-Debe",
+      "slug": "penal-debe-tt72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT72",
+      "level": 1,
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.235",
+    "lon": "-61.461"
+  },
+  "metadata": {},
+  "source": {}
+}

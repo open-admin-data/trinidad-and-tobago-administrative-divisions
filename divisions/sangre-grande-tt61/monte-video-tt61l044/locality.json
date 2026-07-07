@@ -1,0 +1,45 @@
+{
+  "id": "TT61L044",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Monte Video",
+    "en": "Monte Video",
+    "slug": "monte-video-tt61l044"
+  },
+  "code": {
+    "id": "TT61L044",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT61",
+    "level": 1,
+    "name": {
+      "local": "Sangre Grande",
+      "en": "Sangre Grande",
+      "slug": "sangre-grande-tt61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.821",
+    "lon": "-61.025"
+  },
+  "metadata": {},
+  "source": {}
+}

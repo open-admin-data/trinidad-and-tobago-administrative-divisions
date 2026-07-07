@@ -1,0 +1,45 @@
+{
+  "id": "TT71L007",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Moruga",
+    "en": "Moruga",
+    "slug": "moruga-tt71l007"
+  },
+  "code": {
+    "id": "TT71L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.088",
+    "lon": "-61.281"
+  },
+  "metadata": {},
+  "source": {}
+}

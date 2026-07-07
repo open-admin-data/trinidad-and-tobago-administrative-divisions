@@ -1,0 +1,45 @@
+{
+  "id": "TT90L068",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Cardiff",
+    "en": "Cardiff",
+    "slug": "cardiff-tt90l068"
+  },
+  "code": {
+    "id": "TT90L068",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.234",
+    "lon": "-60.634"
+  },
+  "metadata": {},
+  "source": {}
+}

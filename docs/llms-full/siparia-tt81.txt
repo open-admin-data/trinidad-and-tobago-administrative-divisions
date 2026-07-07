@@ -1,0 +1,139 @@
+# Siparia — Trinidad and Tobago Administrative Divisions
+
+> 26 localitys
+> Code: TT81
+> Coordinates: 10.154, -61.565
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Avocat
+
+Code: TT81L010, Coordinates: 10.2, -61.535
+
+
+### Bamboo
+
+Code: TT81L015, Coordinates: 10.096, -61.846
+
+
+### Bonasse
+
+Code: TT81L025, Coordinates: 10.091, -61.861
+
+
+### Buenos Ayres
+
+Code: TT81L007, Coordinates: 10.104, -61.684
+
+
+### Cap-de-Ville
+
+Code: TT81L004, Coordinates: 10.153, -61.708
+
+
+### Chatham
+
+Code: TT81L019, Coordinates: 10.089, -61.735
+
+
+### Coromandel Settlement
+
+Code: TT81L023, Coordinates: 10.101, -61.801
+
+
+### Delhi Settlement
+
+Code: TT81L021, Coordinates: 10.185, -61.561
+
+
+### Fullarton
+
+Code: TT81L005, Coordinates: 10.085, -61.886
+
+
+### Fyzabad
+
+Code: TT81L001, Coordinates: 10.184, -61.549
+
+
+### Granville
+
+Code: TT81L017, Coordinates: 10.133, -61.804
+
+
+### Icacos
+
+Code: TT81L012, Coordinates: 10.047, -61.912
+
+
+### Irois
+
+Code: TT81L011, Coordinates: 10.134, -61.747
+
+
+### La Brea
+
+Code: TT81L002, Coordinates: 10.242, -61.613
+
+
+### Los Bajos
+
+Code: TT81L014, Coordinates: 10.112, -61.565
+
+
+### New Jersey
+
+Code: TT81L016, Coordinates: 10.233, -61.633
+
+
+### Parry Lands
+
+Code: TT81L009, Coordinates: 10.173, -61.64
+
+
+### Quarry Village
+
+Code: TT81L013, Coordinates: 10.133, -61.533
+
+
+### Roussillac
+
+Code: TT81L006, Coordinates: 10.215, -61.583
+
+
+### Saint Mary&#39;s
+
+Code: TT81L008, Coordinates: 10.223, -61.543
+
+
+### San Francique
+
+Code: TT81L018, Coordinates: 10.076, -61.653
+
+
+### Siparia
+
+Code: TT81L003, Coordinates: 10.133, -61.5
+
+
+### South Oropouche
+
+Code: TT81L026, Coordinates: 10.228, -61.548
+
+
+### Thick
+
+Code: TT81L022, Coordinates: 10.176, -61.521
+
+
+### Vance River
+
+Code: TT81L020, Coordinates: 10.202, -61.631
+
+
+### Vessigny
+
+Code: TT81L024, Coordinates: 10.224, -61.629
+
+

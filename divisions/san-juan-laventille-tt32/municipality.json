@@ -1,0 +1,33 @@
+{
+  "id": "TT32",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Juan-Laventille",
+    "en": "San Juan-Laventille",
+    "slug": "san-juan-laventille-tt32"
+  },
+  "code": {
+    "id": "TT32",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 16
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.68",
+    "lon": "-61.461"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/san-juan-laventille-tt32/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

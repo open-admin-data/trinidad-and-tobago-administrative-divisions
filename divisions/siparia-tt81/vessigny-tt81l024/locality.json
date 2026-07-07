@@ -1,0 +1,45 @@
+{
+  "id": "TT81L024",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Vessigny",
+    "en": "Vessigny",
+    "slug": "vessigny-tt81l024"
+  },
+  "code": {
+    "id": "TT81L024",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT81",
+    "level": 1,
+    "name": {
+      "local": "Siparia",
+      "en": "Siparia",
+      "slug": "siparia-tt81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.224",
+    "lon": "-61.629"
+  },
+  "metadata": {},
+  "source": {}
+}

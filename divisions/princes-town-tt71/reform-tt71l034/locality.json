@@ -1,0 +1,45 @@
+{
+  "id": "TT71L034",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Reform",
+    "en": "Reform",
+    "slug": "reform-tt71l034"
+  },
+  "code": {
+    "id": "TT71L034",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.306",
+    "lon": "-61.416"
+  },
+  "metadata": {},
+  "source": {}
+}

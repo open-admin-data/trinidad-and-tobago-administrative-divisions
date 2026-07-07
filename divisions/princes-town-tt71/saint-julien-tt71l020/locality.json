@@ -1,0 +1,45 @@
+{
+  "id": "TT71L020",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Saint Julien",
+    "en": "Saint Julien",
+    "slug": "saint-julien-tt71l020"
+  },
+  "code": {
+    "id": "TT71L020",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.271",
+    "lon": "-61.359"
+  },
+  "metadata": {},
+  "source": {}
+}

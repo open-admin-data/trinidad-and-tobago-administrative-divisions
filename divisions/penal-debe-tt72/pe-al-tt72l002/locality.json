@@ -1,0 +1,45 @@
+{
+  "id": "TT72L002",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "PeÃ±al",
+    "en": "PeÃ±al",
+    "slug": "pe-al-tt72l002"
+  },
+  "code": {
+    "id": "TT72L002",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT72",
+    "level": 1,
+    "name": {
+      "local": "Penal-Debe",
+      "en": "Penal-Debe",
+      "slug": "penal-debe-tt72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT72",
+      "level": 1,
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.167",
+    "lon": "-61.467"
+  },
+  "metadata": {},
+  "source": {}
+}

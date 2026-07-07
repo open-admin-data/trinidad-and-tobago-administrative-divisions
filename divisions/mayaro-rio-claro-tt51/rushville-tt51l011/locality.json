@@ -1,0 +1,45 @@
+{
+  "id": "TT51L011",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Rushville",
+    "en": "Rushville",
+    "slug": "rushville-tt51l011"
+  },
+  "code": {
+    "id": "TT51L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT51",
+    "level": 1,
+    "name": {
+      "local": "Mayaro/Rio Claro",
+      "en": "Mayaro/Rio Claro",
+      "slug": "mayaro-rio-claro-tt51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.129",
+    "lon": "-61.056"
+  },
+  "metadata": {},
+  "source": {}
+}

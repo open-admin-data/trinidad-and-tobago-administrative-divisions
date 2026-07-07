@@ -1,0 +1,452 @@
+[
+  {
+    "id": "TT20L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Canaan",
+      "en": "Canaan",
+      "slug": "canaan-tt20l003"
+    },
+    "code": {
+      "id": "TT20L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.253",
+      "lon": "-61.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Romain",
+      "en": "La Romain",
+      "slug": "la-romain-tt20l008"
+    },
+    "code": {
+      "id": "TT20L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "-61.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Marabella",
+      "en": "Marabella",
+      "slug": "marabella-tt20l001"
+    },
+    "code": {
+      "id": "TT20L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.306",
+      "lon": "-61.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mon Repos",
+      "en": "Mon Repos",
+      "slug": "mon-repos-tt20l002"
+    },
+    "code": {
+      "id": "TT20L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.283",
+      "lon": "-61.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Palmiste",
+      "en": "Palmiste",
+      "slug": "palmiste-tt20l010"
+    },
+    "code": {
+      "id": "TT20L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.263",
+      "lon": "-61.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Pleasantville",
+      "en": "Pleasantville",
+      "slug": "pleasantville-tt20l005"
+    },
+    "code": {
+      "id": "TT20L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.269",
+      "lon": "-61.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Joseph",
+      "en": "Saint Joseph",
+      "slug": "saint-joseph-tt20l007"
+    },
+    "code": {
+      "id": "TT20L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.284",
+      "lon": "-61.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Union",
+      "en": "Union",
+      "slug": "union-tt20l004"
+    },
+    "code": {
+      "id": "TT20L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "-61.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Victoria",
+      "en": "Victoria",
+      "slug": "victoria-tt20l009"
+    },
+    "code": {
+      "id": "TT20L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.261",
+      "lon": "-61.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT20L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vistabella",
+      "en": "Vistabella",
+      "slug": "vistabella-tt20l006"
+    },
+    "code": {
+      "id": "TT20L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT20",
+        "level": 1,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-tt20"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "-61.454"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

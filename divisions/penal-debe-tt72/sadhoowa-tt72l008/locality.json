@@ -1,0 +1,45 @@
+{
+  "id": "TT72L008",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Sadhoowa",
+    "en": "Sadhoowa",
+    "slug": "sadhoowa-tt72l008"
+  },
+  "code": {
+    "id": "TT72L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT72",
+    "level": 1,
+    "name": {
+      "local": "Penal-Debe",
+      "en": "Penal-Debe",
+      "slug": "penal-debe-tt72"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT72",
+      "level": 1,
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.131",
+    "lon": "-61.433"
+  },
+  "metadata": {},
+  "source": {}
+}

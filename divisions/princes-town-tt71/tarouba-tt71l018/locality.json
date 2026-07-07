@@ -1,0 +1,45 @@
+{
+  "id": "TT71L018",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Tarouba",
+    "en": "Tarouba",
+    "slug": "tarouba-tt71l018"
+  },
+  "code": {
+    "id": "TT71L018",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.275",
+    "lon": "-61.434"
+  },
+  "metadata": {},
+  "source": {}
+}

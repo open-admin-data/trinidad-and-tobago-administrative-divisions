@@ -1,0 +1,21 @@
+# Claxton Bay
+
+[Home](../../../) &gt; [Couva-Tabaquite-Talparo](../) > **Claxton Bay**
+
+Claxton Bay is a locality in Trinidad and Tobago, under Couva-Tabaquite-Talparo.
+
+## Overview
+
+| Item | Details |
+|------|---------|
+| Code | TT36L003 |
+| Coordinates | 10.366, -61.46 |
+| Parent | Couva-Tabaquite-Talparo |
+
+## Data Files
+
+- [locality.json](locality.json) — Locality metadata
+
+---
+
+<- Back to [Couva-Tabaquite-Talparo](../)

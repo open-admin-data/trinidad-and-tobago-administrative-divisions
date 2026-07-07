@@ -1,0 +1,45 @@
+{
+  "id": "TT61L006",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Grande Riviere",
+    "en": "Grande Riviere",
+    "slug": "grande-riviere-tt61l006"
+  },
+  "code": {
+    "id": "TT61L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT61",
+    "level": 1,
+    "name": {
+      "local": "Sangre Grande",
+      "en": "Sangre Grande",
+      "slug": "sangre-grande-tt61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.825",
+    "lon": "-61.051"
+  },
+  "metadata": {},
+  "source": {}
+}

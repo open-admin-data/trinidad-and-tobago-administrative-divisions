@@ -1,0 +1,45 @@
+{
+  "id": "TT10L012",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Earthigg",
+    "en": "Earthigg",
+    "slug": "earthigg-tt10l012"
+  },
+  "code": {
+    "id": "TT10L012",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT10",
+    "level": 1,
+    "name": {
+      "local": "Port of Spain",
+      "en": "Port of Spain",
+      "slug": "port-of-spain-tt10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.667",
+    "lon": "-61.5"
+  },
+  "metadata": {},
+  "source": {}
+}

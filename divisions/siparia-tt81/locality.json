@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "TT81L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Avocat",
+      "en": "Avocat",
+      "slug": "avocat-tt81l010"
+    },
+    "code": {
+      "id": "TT81L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "-61.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bamboo",
+      "en": "Bamboo",
+      "slug": "bamboo-tt81l015"
+    },
+    "code": {
+      "id": "TT81L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.096",
+      "lon": "-61.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L025",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bonasse",
+      "en": "Bonasse",
+      "slug": "bonasse-tt81l025"
+    },
+    "code": {
+      "id": "TT81L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.091",
+      "lon": "-61.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Buenos Ayres",
+      "en": "Buenos Ayres",
+      "slug": "buenos-ayres-tt81l007"
+    },
+    "code": {
+      "id": "TT81L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.104",
+      "lon": "-61.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cap-de-Ville",
+      "en": "Cap-de-Ville",
+      "slug": "cap-de-ville-tt81l004"
+    },
+    "code": {
+      "id": "TT81L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.153",
+      "lon": "-61.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Chatham",
+      "en": "Chatham",
+      "slug": "chatham-tt81l019"
+    },
+    "code": {
+      "id": "TT81L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.089",
+      "lon": "-61.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L023",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Coromandel Settlement",
+      "en": "Coromandel Settlement",
+      "slug": "coromandel-settlement-tt81l023"
+    },
+    "code": {
+      "id": "TT81L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.101",
+      "lon": "-61.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L021",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Delhi Settlement",
+      "en": "Delhi Settlement",
+      "slug": "delhi-settlement-tt81l021"
+    },
+    "code": {
+      "id": "TT81L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.185",
+      "lon": "-61.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fullarton",
+      "en": "Fullarton",
+      "slug": "fullarton-tt81l005"
+    },
+    "code": {
+      "id": "TT81L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.085",
+      "lon": "-61.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fyzabad",
+      "en": "Fyzabad",
+      "slug": "fyzabad-tt81l001"
+    },
+    "code": {
+      "id": "TT81L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.184",
+      "lon": "-61.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Granville",
+      "en": "Granville",
+      "slug": "granville-tt81l017"
+    },
+    "code": {
+      "id": "TT81L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.133",
+      "lon": "-61.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Icacos",
+      "en": "Icacos",
+      "slug": "icacos-tt81l012"
+    },
+    "code": {
+      "id": "TT81L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.047",
+      "lon": "-61.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Irois",
+      "en": "Irois",
+      "slug": "irois-tt81l011"
+    },
+    "code": {
+      "id": "TT81L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.134",
+      "lon": "-61.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Brea",
+      "en": "La Brea",
+      "slug": "la-brea-tt81l002"
+    },
+    "code": {
+      "id": "TT81L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.242",
+      "lon": "-61.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Los Bajos",
+      "en": "Los Bajos",
+      "slug": "los-bajos-tt81l014"
+    },
+    "code": {
+      "id": "TT81L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.112",
+      "lon": "-61.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "New Jersey",
+      "en": "New Jersey",
+      "slug": "new-jersey-tt81l016"
+    },
+    "code": {
+      "id": "TT81L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.233",
+      "lon": "-61.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Parry Lands",
+      "en": "Parry Lands",
+      "slug": "parry-lands-tt81l009"
+    },
+    "code": {
+      "id": "TT81L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.173",
+      "lon": "-61.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Quarry Village",
+      "en": "Quarry Village",
+      "slug": "quarry-village-tt81l013"
+    },
+    "code": {
+      "id": "TT81L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.133",
+      "lon": "-61.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Roussillac",
+      "en": "Roussillac",
+      "slug": "roussillac-tt81l006"
+    },
+    "code": {
+      "id": "TT81L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "-61.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Mary's",
+      "en": "Saint Mary's",
+      "slug": "saint-mary-s-tt81l008"
+    },
+    "code": {
+      "id": "TT81L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.223",
+      "lon": "-61.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "San Francique",
+      "en": "San Francique",
+      "slug": "san-francique-tt81l018"
+    },
+    "code": {
+      "id": "TT81L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.076",
+      "lon": "-61.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Siparia",
+      "en": "Siparia",
+      "slug": "siparia-tt81l003"
+    },
+    "code": {
+      "id": "TT81L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.133",
+      "lon": "-61.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L026",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "South Oropouche",
+      "en": "South Oropouche",
+      "slug": "south-oropouche-tt81l026"
+    },
+    "code": {
+      "id": "TT81L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.228",
+      "lon": "-61.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L022",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Thick",
+      "en": "Thick",
+      "slug": "thick-tt81l022"
+    },
+    "code": {
+      "id": "TT81L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.176",
+      "lon": "-61.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vance River",
+      "en": "Vance River",
+      "slug": "vance-river-tt81l020"
+    },
+    "code": {
+      "id": "TT81L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.202",
+      "lon": "-61.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT81L024",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Vessigny",
+      "en": "Vessigny",
+      "slug": "vessigny-tt81l024"
+    },
+    "code": {
+      "id": "TT81L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT81",
+        "level": 1,
+        "name": {
+          "local": "Siparia",
+          "en": "Siparia",
+          "slug": "siparia-tt81"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "-61.629"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

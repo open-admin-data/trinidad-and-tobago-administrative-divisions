@@ -1,0 +1,33 @@
+{
+  "id": "TT61",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sangre Grande",
+    "en": "Sangre Grande",
+    "slug": "sangre-grande-tt61"
+  },
+  "code": {
+    "id": "TT61",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.681",
+    "lon": "-61.123"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/sangre-grande-tt61/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TT51L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Pierreville",
+    "en": "Pierreville",
+    "slug": "pierreville-tt51l001"
+  },
+  "code": {
+    "id": "TT51L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT51",
+    "level": 1,
+    "name": {
+      "local": "Mayaro/Rio Claro",
+      "en": "Mayaro/Rio Claro",
+      "slug": "mayaro-rio-claro-tt51"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT51",
+      "level": 1,
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.295",
+    "lon": "-61.008"
+  },
+  "metadata": {},
+  "source": {}
+}

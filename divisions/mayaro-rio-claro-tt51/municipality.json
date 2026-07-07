@@ -1,0 +1,33 @@
+{
+  "id": "TT51",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mayaro/Rio Claro",
+    "en": "Mayaro/Rio Claro",
+    "slug": "mayaro-rio-claro-tt51"
+  },
+  "code": {
+    "id": "TT51",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.305",
+    "lon": "-61.106"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/mayaro-rio-claro-tt51/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

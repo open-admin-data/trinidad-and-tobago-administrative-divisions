@@ -1,0 +1,45 @@
+{
+  "id": "TT20L006",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Vistabella",
+    "en": "Vistabella",
+    "slug": "vistabella-tt20l006"
+  },
+  "code": {
+    "id": "TT20L006",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT20",
+    "level": 1,
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-tt20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.289",
+    "lon": "-61.454"
+  },
+  "metadata": {},
+  "source": {}
+}

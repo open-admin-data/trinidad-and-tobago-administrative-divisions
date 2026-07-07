@@ -1,0 +1,45 @@
+{
+  "id": "TT61L029",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mamon",
+    "en": "Mamon",
+    "slug": "mamon-tt61l029"
+  },
+  "code": {
+    "id": "TT61L029",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT61",
+    "level": 1,
+    "name": {
+      "local": "Sangre Grande",
+      "en": "Sangre Grande",
+      "slug": "sangre-grande-tt61"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT61",
+      "level": 1,
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.476",
+    "lon": "-61.162"
+  },
+  "metadata": {},
+  "source": {}
+}

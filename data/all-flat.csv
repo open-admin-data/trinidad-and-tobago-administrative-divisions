@@ -1,0 +1,17 @@
+# Data from Open Admin Data (https://openadmindata.org/tt/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.municipality,children_count.locality,zip_codes,geo.lat,geo.lon,source_url
+TT10,1,Municipality,Municipality,Port of Spain,Port of Spain,port-of-spain-tt10,TT10,,,,,,13,,10.662,-61.513,https://openadmindata.org/tt/municipalities/port-of-spain-tt10/
+TT20,1,Municipality,Municipality,San Fernando,San Fernando,san-fernando-tt20,TT20,,,,,,10,,10.28,-61.449,https://openadmindata.org/tt/municipalities/san-fernando-tt20/
+TT30,1,Municipality,Municipality,Arima,Arima,arima-tt30,TT30,,,,,,2,,10.624,-61.278,https://openadmindata.org/tt/municipalities/arima-tt30/
+TT31,1,Municipality,Municipality,Diego Martin,Diego Martin,diego-martin-tt31,TT31,,,,,,20,,10.708,-61.558,https://openadmindata.org/tt/municipalities/diego-martin-tt31/
+TT32,1,Municipality,Municipality,San Juan-Laventille,San Juan-Laventille,san-juan-laventille-tt32,TT32,,,,,,16,,10.68,-61.461,https://openadmindata.org/tt/municipalities/san-juan-laventille-tt32/
+TT33,1,Municipality,Municipality,Tunapuna/Piarco,Tunapuna/Piarco,tunapuna-piarco-tt33,TT33,,,,,,37,,10.667,-61.352,https://openadmindata.org/tt/municipalities/tunapuna-piarco-tt33/
+TT36,1,Municipality,Municipality,Couva-Tabaquite-Talparo,Couva-Tabaquite-Talparo,couva-tabaquite-talparo-tt36,TT36,,,,,,75,,10.432,-61.311,https://openadmindata.org/tt/municipalities/couva-tabaquite-talparo-tt36/
+TT40,1,Municipality,Municipality,Chaguanas,Chaguanas,chaguanas-tt40,TT40,,,,,,10,,10.535,-61.404,https://openadmindata.org/tt/municipalities/chaguanas-tt40/
+TT51,1,Municipality,Municipality,Mayaro/Rio Claro,Mayaro/Rio Claro,mayaro-rio-claro-tt51,TT51,,,,,,17,,10.305,-61.106,https://openadmindata.org/tt/municipalities/mayaro-rio-claro-tt51/
+TT61,1,Municipality,Municipality,Sangre Grande,Sangre Grande,sangre-grande-tt61,TT61,,,,,,44,,10.681,-61.123,https://openadmindata.org/tt/municipalities/sangre-grande-tt61/
+TT71,1,Municipality,Municipality,Princes Town,Princes Town,princes-town-tt71,TT71,,,,,,36,,10.196,-61.282,https://openadmindata.org/tt/municipalities/princes-town-tt71/
+TT72,1,Municipality,Municipality,Penal-Debe,Penal-Debe,penal-debe-tt72,TT72,,,,,,18,,10.151,-61.426,https://openadmindata.org/tt/municipalities/penal-debe-tt72/
+TT80,1,Municipality,Municipality,Point Fortin,Point Fortin,point-fortin-tt80,TT80,,,,,,2,,10.171,-61.664,https://openadmindata.org/tt/municipalities/point-fortin-tt80/
+TT81,1,Municipality,Municipality,Siparia,Siparia,siparia-tt81,TT81,,,,,,26,,10.154,-61.565,https://openadmindata.org/tt/municipalities/siparia-tt81/
+TT90,1,Municipality,Municipality,Tobago,Tobago,tobago-tt90,TT90,,,,,,74,,11.248,-60.675,https://openadmindata.org/tt/municipalities/tobago-tt90/

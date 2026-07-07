@@ -1,0 +1,45 @@
+{
+  "id": "TT33L023",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Frederick Village",
+    "en": "Frederick Village",
+    "slug": "frederick-village-tt33l023"
+  },
+  "code": {
+    "id": "TT33L023",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT33",
+    "level": 1,
+    "name": {
+      "local": "Tunapuna/Piarco",
+      "en": "Tunapuna/Piarco",
+      "slug": "tunapuna-piarco-tt33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT33",
+      "level": 1,
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.605",
+    "lon": "-61.395"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "TT31L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bayshore",
+      "en": "Bayshore",
+      "slug": "bayshore-tt31l008"
+    },
+    "code": {
+      "id": "TT31L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.678",
+      "lon": "-61.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cameron",
+      "en": "Cameron",
+      "slug": "cameron-tt31l006"
+    },
+    "code": {
+      "id": "TT31L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.717",
+      "lon": "-61.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Carenage",
+      "en": "Carenage",
+      "slug": "carenage-tt31l001"
+    },
+    "code": {
+      "id": "TT31L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.689",
+      "lon": "-61.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Coco",
+      "en": "Coco",
+      "slug": "coco-tt31l013"
+    },
+    "code": {
+      "id": "TT31L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.683",
+      "lon": "-61.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cocorite",
+      "en": "Cocorite",
+      "slug": "cocorite-tt31l020"
+    },
+    "code": {
+      "id": "TT31L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.681",
+      "lon": "-61.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Coolie Block",
+      "en": "Coolie Block",
+      "slug": "coolie-block-tt31l009"
+    },
+    "code": {
+      "id": "TT31L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.733",
+      "lon": "-61.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Dibe",
+      "en": "Dibe",
+      "slug": "dibe-tt31l002"
+    },
+    "code": {
+      "id": "TT31L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.683",
+      "lon": "-61.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31l010"
+    },
+    "code": {
+      "id": "TT31L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.721",
+      "lon": "-61.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Four Roads",
+      "en": "Four Roads",
+      "slug": "four-roads-tt31l012"
+    },
+    "code": {
+      "id": "TT31L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.688",
+      "lon": "-61.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Glencoe",
+      "en": "Glencoe",
+      "slug": "glencoe-tt31l014"
+    },
+    "code": {
+      "id": "TT31L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.682",
+      "lon": "-61.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Goodwood Park",
+      "en": "Goodwood Park",
+      "slug": "goodwood-park-tt31l015"
+    },
+    "code": {
+      "id": "TT31L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.683",
+      "lon": "-61.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Green Hill",
+      "en": "Green Hill",
+      "slug": "green-hill-tt31l011"
+    },
+    "code": {
+      "id": "TT31L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.731",
+      "lon": "-61.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Finette",
+      "en": "La Finette",
+      "slug": "la-finette-tt31l004"
+    },
+    "code": {
+      "id": "TT31L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.731",
+      "lon": "-61.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Maraval",
+      "en": "Maraval",
+      "slug": "maraval-tt31l003"
+    },
+    "code": {
+      "id": "TT31L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.707",
+      "lon": "-61.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mount Pleasant",
+      "en": "Mount Pleasant",
+      "slug": "mount-pleasant-tt31l018"
+    },
+    "code": {
+      "id": "TT31L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.713",
+      "lon": "-61.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Petit Valley",
+      "en": "Petit Valley",
+      "slug": "petit-valley-tt31l017"
+    },
+    "code": {
+      "id": "TT31L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.7",
+      "lon": "-61.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Riche Plaine",
+      "en": "Riche Plaine",
+      "slug": "riche-plaine-tt31l016"
+    },
+    "code": {
+      "id": "TT31L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.717",
+      "lon": "-61.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Ann's",
+      "en": "Saint Ann's",
+      "slug": "saint-ann-s-tt31l007"
+    },
+    "code": {
+      "id": "TT31L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.677",
+      "lon": "-61.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sea View Gardens",
+      "en": "Sea View Gardens",
+      "slug": "sea-view-gardens-tt31l019"
+    },
+    "code": {
+      "id": "TT31L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.684",
+      "lon": "-61.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT31L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sierra Leone",
+      "en": "Sierra Leone",
+      "slug": "sierra-leone-tt31l005"
+    },
+    "code": {
+      "id": "TT31L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT31",
+        "level": 1,
+        "name": {
+          "local": "Diego Martin",
+          "en": "Diego Martin",
+          "slug": "diego-martin-tt31"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.707",
+      "lon": "-61.553"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

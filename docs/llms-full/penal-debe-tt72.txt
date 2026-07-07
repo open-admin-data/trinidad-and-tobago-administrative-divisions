@@ -1,0 +1,99 @@
+# Penal-Debe — Trinidad and Tobago Administrative Divisions
+
+> 18 localitys
+> Code: TT72
+> Coordinates: 10.151, -61.426
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Bakhen
+
+Code: TT72L012, Coordinates: 10.178, -61.451
+
+
+### Bronte
+
+Code: TT72L015, Coordinates: 10.216, -61.399
+
+
+### Concord
+
+Code: TT72L017, Coordinates: 10.234, -61.488
+
+
+### Debe
+
+Code: TT72L001, Coordinates: 10.214, -61.447
+
+
+### Diamond
+
+Code: TT72L004, Coordinates: 10.237, -61.443
+
+
+### Duncan
+
+Code: TT72L006, Coordinates: 10.253, -61.46
+
+
+### Esperance
+
+Code: TT72L003, Coordinates: 10.247, -61.453
+
+
+### Golconda
+
+Code: TT72L010, Coordinates: 10.25, -61.433
+
+
+### Hermitage
+
+Code: TT72L016, Coordinates: 10.235, -61.461
+
+
+### Monkey Town
+
+Code: TT72L013, Coordinates: 10.214, -61.427
+
+
+### Morne Diablo
+
+Code: TT72L005, Coordinates: 10.109, -61.446
+
+
+### PeÃ±al
+
+Code: TT72L002, Coordinates: 10.167, -61.467
+
+
+### Plaisance
+
+Code: TT72L007, Coordinates: 10.245, -61.485
+
+
+### Rambert
+
+Code: TT72L018, Coordinates: 10.239, -61.474
+
+
+### Sadhoowa
+
+Code: TT72L008, Coordinates: 10.131, -61.433
+
+
+### Saint John
+
+Code: TT72L011, Coordinates: 10.248, -61.418
+
+
+### Usine
+
+Code: TT72L009, Coordinates: 10.221, -61.486
+
+
+### Woodland
+
+Code: TT72L014, Coordinates: 10.215, -61.484
+
+

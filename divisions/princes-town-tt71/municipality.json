@@ -1,0 +1,33 @@
+{
+  "id": "TT71",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Princes Town",
+    "en": "Princes Town",
+    "slug": "princes-town-tt71"
+  },
+  "code": {
+    "id": "TT71",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.196",
+    "lon": "-61.282"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/princes-town-tt71/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

@@ -1,0 +1,19 @@
+# Point Fortin — Trinidad and Tobago Administrative Divisions
+
+> 2 localitys
+> Code: TT80
+> Coordinates: 10.171, -61.664
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Cochrane
+
+Code: TT80L002, Coordinates: 10.186, -61.645
+
+
+### Point Ligoure
+
+Code: TT80L001, Coordinates: 10.167, -61.667
+
+

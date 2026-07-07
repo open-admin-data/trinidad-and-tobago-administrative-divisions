@@ -1,0 +1,45 @@
+{
+  "id": "TT71L008",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Haswaron",
+    "en": "Haswaron",
+    "slug": "haswaron-tt71l008"
+  },
+  "code": {
+    "id": "TT71L008",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.3",
+    "lon": "-61.318"
+  },
+  "metadata": {},
+  "source": {}
+}

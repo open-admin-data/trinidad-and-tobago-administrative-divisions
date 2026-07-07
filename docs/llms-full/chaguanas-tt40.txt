@@ -1,0 +1,59 @@
+# Chaguanas — Trinidad and Tobago Administrative Divisions
+
+> 10 localitys
+> Code: TT40
+> Coordinates: 10.535, -61.404
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Cacandee Settlement
+
+Code: TT40L003, Coordinates: 10.55, -61.433
+
+
+### Chaguanas
+
+Code: TT40L001, Coordinates: 10.517, -61.417
+
+
+### Cumberbatch
+
+Code: TT40L004, Coordinates: 10.507, -61.409
+
+
+### Cunupia
+
+Code: TT40L009, Coordinates: 10.547, -61.376
+
+
+### Enterprise
+
+Code: TT40L008, Coordinates: 10.523, -61.386
+
+
+### Felicity
+
+Code: TT40L006, Coordinates: 10.539, -61.439
+
+
+### Jermingham Junction
+
+Code: TT40L007, Coordinates: 10.549, -61.399
+
+
+### Lendor
+
+Code: TT40L005, Coordinates: 10.517, -61.4
+
+
+### Montrose
+
+Code: TT40L002, Coordinates: 10.517, -61.395
+
+
+### Saint Thomas
+
+Code: TT40L010, Coordinates: 10.52, -61.423
+
+

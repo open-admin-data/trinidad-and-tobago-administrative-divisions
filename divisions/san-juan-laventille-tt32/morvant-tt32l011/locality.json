@@ -1,0 +1,45 @@
+{
+  "id": "TT32L011",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Morvant",
+    "en": "Morvant",
+    "slug": "morvant-tt32l011"
+  },
+  "code": {
+    "id": "TT32L011",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT32",
+    "level": 1,
+    "name": {
+      "local": "San Juan-Laventille",
+      "en": "San Juan-Laventille",
+      "slug": "san-juan-laventille-tt32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.663",
+    "lon": "-61.476"
+  },
+  "metadata": {},
+  "source": {}
+}

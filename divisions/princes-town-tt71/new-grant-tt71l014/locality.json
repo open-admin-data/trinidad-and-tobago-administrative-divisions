@@ -1,0 +1,45 @@
+{
+  "id": "TT71L014",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "New Grant",
+    "en": "New Grant",
+    "slug": "new-grant-tt71l014"
+  },
+  "code": {
+    "id": "TT71L014",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.285",
+    "lon": "-61.322"
+  },
+  "metadata": {},
+  "source": {}
+}

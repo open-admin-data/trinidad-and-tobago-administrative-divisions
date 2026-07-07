@@ -1,0 +1,45 @@
+{
+  "id": "TT90L064",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Mason Hall",
+    "en": "Mason Hall",
+    "slug": "mason-hall-tt90l064"
+  },
+  "code": {
+    "id": "TT90L064",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.221",
+    "lon": "-60.71"
+  },
+  "metadata": {},
+  "source": {}
+}

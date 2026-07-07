@@ -1,0 +1,45 @@
+{
+  "id": "TT31L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "La Finette",
+    "en": "La Finette",
+    "slug": "la-finette-tt31l004"
+  },
+  "code": {
+    "id": "TT31L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT31",
+    "level": 1,
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.731",
+    "lon": "-61.516"
+  },
+  "metadata": {},
+  "source": {}
+}

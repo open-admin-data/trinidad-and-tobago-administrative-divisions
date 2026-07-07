@@ -1,0 +1,45 @@
+{
+  "id": "TT20L010",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Palmiste",
+    "en": "Palmiste",
+    "slug": "palmiste-tt20l010"
+  },
+  "code": {
+    "id": "TT20L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT20",
+    "level": 1,
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-tt20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.263",
+    "lon": "-61.465"
+  },
+  "metadata": {},
+  "source": {}
+}

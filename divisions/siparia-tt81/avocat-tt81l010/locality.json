@@ -1,0 +1,45 @@
+{
+  "id": "TT81L010",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Avocat",
+    "en": "Avocat",
+    "slug": "avocat-tt81l010"
+  },
+  "code": {
+    "id": "TT81L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT81",
+    "level": 1,
+    "name": {
+      "local": "Siparia",
+      "en": "Siparia",
+      "slug": "siparia-tt81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.2",
+    "lon": "-61.535"
+  },
+  "metadata": {},
+  "source": {}
+}

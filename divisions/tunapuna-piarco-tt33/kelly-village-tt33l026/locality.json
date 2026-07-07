@@ -1,0 +1,45 @@
+{
+  "id": "TT33L026",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Kelly Village",
+    "en": "Kelly Village",
+    "slug": "kelly-village-tt33l026"
+  },
+  "code": {
+    "id": "TT33L026",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT33",
+    "level": 1,
+    "name": {
+      "local": "Tunapuna/Piarco",
+      "en": "Tunapuna/Piarco",
+      "slug": "tunapuna-piarco-tt33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT33",
+      "level": 1,
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.587",
+    "lon": "-61.359"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TT10L003",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Corbeaux Town",
+    "en": "Corbeaux Town",
+    "slug": "corbeaux-town-tt10l003"
+  },
+  "code": {
+    "id": "TT10L003",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT10",
+    "level": 1,
+    "name": {
+      "local": "Port of Spain",
+      "en": "Port of Spain",
+      "slug": "port-of-spain-tt10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.65",
+    "lon": "-61.517"
+  },
+  "metadata": {},
+  "source": {}
+}

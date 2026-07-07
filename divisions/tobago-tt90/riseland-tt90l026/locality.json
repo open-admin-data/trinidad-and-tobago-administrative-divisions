@@ -1,0 +1,45 @@
+{
+  "id": "TT90L026",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Riseland",
+    "en": "Riseland",
+    "slug": "riseland-tt90l026"
+  },
+  "code": {
+    "id": "TT90L026",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.173",
+    "lon": "-60.781"
+  },
+  "metadata": {},
+  "source": {}
+}

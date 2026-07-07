@@ -1,0 +1,45 @@
+{
+  "id": "TT20L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Union",
+    "en": "Union",
+    "slug": "union-tt20l004"
+  },
+  "code": {
+    "id": "TT20L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT20",
+    "level": 1,
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-tt20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT20",
+      "level": 1,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.302",
+    "lon": "-61.44"
+  },
+  "metadata": {},
+  "source": {}
+}

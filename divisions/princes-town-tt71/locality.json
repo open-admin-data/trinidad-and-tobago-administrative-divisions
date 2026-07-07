@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "TT71L029",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Basse Terre",
+      "en": "Basse Terre",
+      "slug": "basse-terre-tt71l029"
+    },
+    "code": {
+      "id": "TT71L029",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.127",
+      "lon": "-61.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L005",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Bonne Terre",
+      "en": "Bonne Terre",
+      "slug": "bonne-terre-tt71l005"
+    },
+    "code": {
+      "id": "TT71L005",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.314",
+      "lon": "-61.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L019",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Buen Intento",
+      "en": "Buen Intento",
+      "slug": "buen-intento-tt71l019"
+    },
+    "code": {
+      "id": "TT71L019",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.279",
+      "lon": "-61.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L036",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Cipero-Sainte Croix",
+      "en": "Cipero-Sainte Croix",
+      "slug": "cipero-sainte-croix-tt71l036"
+    },
+    "code": {
+      "id": "TT71L036",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.228",
+      "lon": "-61.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L031",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Craignish",
+      "en": "Craignish",
+      "slug": "craignish-tt71l031"
+    },
+    "code": {
+      "id": "TT71L031",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.268",
+      "lon": "-61.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L013",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Eckel Village",
+      "en": "Eckel Village",
+      "slug": "eckel-village-tt71l013"
+    },
+    "code": {
+      "id": "TT71L013",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.322",
+      "lon": "-61.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L025",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fifth Company",
+      "en": "Fifth Company",
+      "slug": "fifth-company-tt71l025"
+    },
+    "code": {
+      "id": "TT71L025",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.232",
+      "lon": "-61.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L026",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Fourth Company",
+      "en": "Fourth Company",
+      "slug": "fourth-company-tt71l026"
+    },
+    "code": {
+      "id": "TT71L026",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.239",
+      "lon": "-61.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L022",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "George Village",
+      "en": "George Village",
+      "slug": "george-village-tt71l022"
+    },
+    "code": {
+      "id": "TT71L022",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.279",
+      "lon": "-61.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L030",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Gordon Settlement",
+      "en": "Gordon Settlement",
+      "slug": "gordon-settlement-tt71l030"
+    },
+    "code": {
+      "id": "TT71L030",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "-61.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L033",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Hardbargain",
+      "en": "Hardbargain",
+      "slug": "hardbargain-tt71l033"
+    },
+    "code": {
+      "id": "TT71L033",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.311",
+      "lon": "-61.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L008",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Haswaron",
+      "en": "Haswaron",
+      "slug": "haswaron-tt71l008"
+    },
+    "code": {
+      "id": "TT71L008",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "-61.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L035",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Iere",
+      "en": "Iere",
+      "slug": "iere-tt71l035"
+    },
+    "code": {
+      "id": "TT71L035",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.287",
+      "lon": "-61.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L028",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Indian Walk",
+      "en": "Indian Walk",
+      "slug": "indian-walk-tt71l028"
+    },
+    "code": {
+      "id": "TT71L028",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.275",
+      "lon": "-61.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L017",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "La Lune",
+      "en": "La Lune",
+      "slug": "la-lune-tt71l017"
+    },
+    "code": {
+      "id": "TT71L017",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.076",
+      "lon": "-61.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lengua",
+      "en": "Lengua",
+      "slug": "lengua-tt71l002"
+    },
+    "code": {
+      "id": "TT71L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "-61.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L006",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Lothian",
+      "en": "Lothian",
+      "slug": "lothian-tt71l006"
+    },
+    "code": {
+      "id": "TT71L006",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.256",
+      "lon": "-61.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L004",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Manahambre",
+      "en": "Manahambre",
+      "slug": "manahambre-tt71l004"
+    },
+    "code": {
+      "id": "TT71L004",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "-61.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L024",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Monkey Town",
+      "en": "Monkey Town",
+      "slug": "monkey-town-tt71l024"
+    },
+    "code": {
+      "id": "TT71L024",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "-61.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L010",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Moos",
+      "en": "Moos",
+      "slug": "moos-tt71l010"
+    },
+    "code": {
+      "id": "TT71L010",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.27",
+      "lon": "-61.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L007",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Moruga",
+      "en": "Moruga",
+      "slug": "moruga-tt71l007"
+    },
+    "code": {
+      "id": "TT71L007",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.088",
+      "lon": "-61.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L027",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Mount Stewart",
+      "en": "Mount Stewart",
+      "slug": "mount-stewart-tt71l027"
+    },
+    "code": {
+      "id": "TT71L027",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.29",
+      "lon": "-61.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L014",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "New Grant",
+      "en": "New Grant",
+      "slug": "new-grant-tt71l014"
+    },
+    "code": {
+      "id": "TT71L014",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.285",
+      "lon": "-61.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L003",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Palmyra",
+      "en": "Palmyra",
+      "slug": "palmyra-tt71l003"
+    },
+    "code": {
+      "id": "TT71L003",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.281",
+      "lon": "-61.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L021",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Preau",
+      "en": "Preau",
+      "slug": "preau-tt71l021"
+    },
+    "code": {
+      "id": "TT71L021",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.203",
+      "lon": "-61.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71l001"
+    },
+    "code": {
+      "id": "TT71L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.267",
+      "lon": "-61.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L034",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Reform",
+      "en": "Reform",
+      "slug": "reform-tt71l034"
+    },
+    "code": {
+      "id": "TT71L034",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.306",
+      "lon": "-61.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L012",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Robert",
+      "en": "Robert",
+      "slug": "robert-tt71l012"
+    },
+    "code": {
+      "id": "TT71L012",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.271",
+      "lon": "-61.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L020",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Saint Julien",
+      "en": "Saint Julien",
+      "slug": "saint-julien-tt71l020"
+    },
+    "code": {
+      "id": "TT71L020",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.271",
+      "lon": "-61.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L032",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sainte Madeleine",
+      "en": "Sainte Madeleine",
+      "slug": "sainte-madeleine-tt71l032"
+    },
+    "code": {
+      "id": "TT71L032",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.272",
+      "lon": "-61.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L023",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Sixth Company",
+      "en": "Sixth Company",
+      "slug": "sixth-company-tt71l023"
+    },
+    "code": {
+      "id": "TT71L023",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.263",
+      "lon": "-61.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L015",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tableland",
+      "en": "Tableland",
+      "slug": "tableland-tt71l015"
+    },
+    "code": {
+      "id": "TT71L015",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.278",
+      "lon": "-61.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L018",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Tarouba",
+      "en": "Tarouba",
+      "slug": "tarouba-tt71l018"
+    },
+    "code": {
+      "id": "TT71L018",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.275",
+      "lon": "-61.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L009",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Third Company",
+      "en": "Third Company",
+      "slug": "third-company-tt71l009"
+    },
+    "code": {
+      "id": "TT71L009",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.251",
+      "lon": "-61.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L011",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Williamsville",
+      "en": "Williamsville",
+      "slug": "williamsville-tt71l011"
+    },
+    "code": {
+      "id": "TT71L011",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.313",
+      "lon": "-61.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT71L016",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Woodlands",
+      "en": "Woodlands",
+      "slug": "woodlands-tt71l016"
+    },
+    "code": {
+      "id": "TT71L016",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT71",
+        "level": 1,
+        "name": {
+          "local": "Princes Town",
+          "en": "Princes Town",
+          "slug": "princes-town-tt71"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.257",
+      "lon": "-61.4"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

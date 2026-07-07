@@ -1,0 +1,45 @@
+{
+  "id": "TT71L024",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Monkey Town",
+    "en": "Monkey Town",
+    "slug": "monkey-town-tt71l024"
+  },
+  "code": {
+    "id": "TT71L024",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.267",
+    "lon": "-61.333"
+  },
+  "metadata": {},
+  "source": {}
+}

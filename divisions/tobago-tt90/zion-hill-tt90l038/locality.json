@@ -1,0 +1,45 @@
+{
+  "id": "TT90L038",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Zion Hill",
+    "en": "Zion Hill",
+    "slug": "zion-hill-tt90l038"
+  },
+  "code": {
+    "id": "TT90L038",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.233",
+    "lon": "-60.617"
+  },
+  "metadata": {},
+  "source": {}
+}

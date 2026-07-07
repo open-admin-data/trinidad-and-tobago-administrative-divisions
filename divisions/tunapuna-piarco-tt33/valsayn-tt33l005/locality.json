@@ -1,0 +1,45 @@
+{
+  "id": "TT33L005",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Valsayn",
+    "en": "Valsayn",
+    "slug": "valsayn-tt33l005"
+  },
+  "code": {
+    "id": "TT33L005",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT33",
+    "level": 1,
+    "name": {
+      "local": "Tunapuna/Piarco",
+      "en": "Tunapuna/Piarco",
+      "slug": "tunapuna-piarco-tt33"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT33",
+      "level": 1,
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.641",
+    "lon": "-61.418"
+  },
+  "metadata": {},
+  "source": {}
+}

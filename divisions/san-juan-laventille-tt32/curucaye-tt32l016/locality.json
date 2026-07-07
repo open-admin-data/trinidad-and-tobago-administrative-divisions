@@ -1,0 +1,45 @@
+{
+  "id": "TT32L016",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Curucaye",
+    "en": "Curucaye",
+    "slug": "curucaye-tt32l016"
+  },
+  "code": {
+    "id": "TT32L016",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT32",
+    "level": 1,
+    "name": {
+      "local": "San Juan-Laventille",
+      "en": "San Juan-Laventille",
+      "slug": "san-juan-laventille-tt32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.669",
+    "lon": "-61.45"
+  },
+  "metadata": {},
+  "source": {}
+}

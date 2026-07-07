@@ -1,0 +1,45 @@
+{
+  "id": "TT40L004",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Cumberbatch",
+    "en": "Cumberbatch",
+    "slug": "cumberbatch-tt40l004"
+  },
+  "code": {
+    "id": "TT40L004",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT40",
+    "level": 1,
+    "name": {
+      "local": "Chaguanas",
+      "en": "Chaguanas",
+      "slug": "chaguanas-tt40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT40",
+      "level": 1,
+      "name": {
+        "local": "Chaguanas",
+        "en": "Chaguanas",
+        "slug": "chaguanas-tt40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.507",
+    "lon": "-61.409"
+  },
+  "metadata": {},
+  "source": {}
+}

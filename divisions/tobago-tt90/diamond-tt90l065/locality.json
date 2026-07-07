@@ -1,0 +1,45 @@
+{
+  "id": "TT90L065",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Diamond",
+    "en": "Diamond",
+    "slug": "diamond-tt90l065"
+  },
+  "code": {
+    "id": "TT90L065",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.172",
+    "lon": "-60.77"
+  },
+  "metadata": {},
+  "source": {}
+}

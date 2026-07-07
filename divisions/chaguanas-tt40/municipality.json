@@ -1,0 +1,33 @@
+{
+  "id": "TT40",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Chaguanas",
+    "en": "Chaguanas",
+    "slug": "chaguanas-tt40"
+  },
+  "code": {
+    "id": "TT40",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.535",
+    "lon": "-61.404"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/chaguanas-tt40/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "TT31",
+  "level": 1,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Diego Martin",
+    "en": "Diego Martin",
+    "slug": "diego-martin-tt31"
+  },
+  "code": {
+    "id": "TT31",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.708",
+    "lon": "-61.558"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tt/municipalities/diego-martin-tt31/",
+    "api": "https://openadmindata.org/api/tt/"
+  }
+}

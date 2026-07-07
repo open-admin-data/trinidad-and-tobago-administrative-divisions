@@ -1,0 +1,45 @@
+{
+  "id": "TT31L009",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Coolie Block",
+    "en": "Coolie Block",
+    "slug": "coolie-block-tt31l009"
+  },
+  "code": {
+    "id": "TT31L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT31",
+    "level": 1,
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.733",
+    "lon": "-61.55"
+  },
+  "metadata": {},
+  "source": {}
+}

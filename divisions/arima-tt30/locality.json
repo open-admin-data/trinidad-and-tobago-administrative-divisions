@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TT30L001",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Arima",
+      "en": "Arima",
+      "slug": "arima-tt30l001"
+    },
+    "code": {
+      "id": "TT30L001",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT30",
+      "level": 1,
+      "name": {
+        "local": "Arima",
+        "en": "Arima",
+        "slug": "arima-tt30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT30",
+        "level": 1,
+        "name": {
+          "local": "Arima",
+          "en": "Arima",
+          "slug": "arima-tt30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.633",
+      "lon": "-61.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TT30L002",
+    "level": 2,
+    "level_name": {
+      "local": "Locality",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "Malabar Settlement",
+      "en": "Malabar Settlement",
+      "slug": "malabar-settlement-tt30l002"
+    },
+    "code": {
+      "id": "TT30L002",
+      "iso": null
+    },
+    "parent": {
+      "id": "TT30",
+      "level": 1,
+      "name": {
+        "local": "Arima",
+        "en": "Arima",
+        "slug": "arima-tt30"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TT30",
+        "level": 1,
+        "name": {
+          "local": "Arima",
+          "en": "Arima",
+          "slug": "arima-tt30"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.625",
+      "lon": "-61.281"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

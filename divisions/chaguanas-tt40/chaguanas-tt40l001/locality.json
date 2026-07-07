@@ -1,0 +1,45 @@
+{
+  "id": "TT40L001",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Chaguanas",
+    "en": "Chaguanas",
+    "slug": "chaguanas-tt40l001"
+  },
+  "code": {
+    "id": "TT40L001",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT40",
+    "level": 1,
+    "name": {
+      "local": "Chaguanas",
+      "en": "Chaguanas",
+      "slug": "chaguanas-tt40"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT40",
+      "level": 1,
+      "name": {
+        "local": "Chaguanas",
+        "en": "Chaguanas",
+        "slug": "chaguanas-tt40"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.517",
+    "lon": "-61.417"
+  },
+  "metadata": {},
+  "source": {}
+}

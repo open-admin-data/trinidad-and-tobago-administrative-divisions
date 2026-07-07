@@ -1,0 +1,41 @@
+# Trinidad and Tobago Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Per-Municipality Data Files
+
+- [Arima](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/arima-tt30.txt) — 2 localitys
+- [Chaguanas](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/chaguanas-tt40.txt) — 10 localitys
+- [Couva-Tabaquite-Talparo](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/couva-tabaquite-talparo-tt36.txt) — 75 localitys
+- [Diego Martin](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/diego-martin-tt31.txt) — 20 localitys
+- [Mayaro/Rio Claro](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/mayaro-rio-claro-tt51.txt) — 17 localitys
+- [Penal-Debe](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/penal-debe-tt72.txt) — 18 localitys
+- [Point Fortin](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/point-fortin-tt80.txt) — 2 localitys
+- [Port of Spain](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/port-of-spain-tt10.txt) — 13 localitys
+- [Princes Town](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/princes-town-tt71.txt) — 36 localitys
+- [San Fernando](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/san-fernando-tt20.txt) — 10 localitys
+- [San Juan-Laventille](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/san-juan-laventille-tt32.txt) — 16 localitys
+- [Sangre Grande](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/sangre-grande-tt61.txt) — 44 localitys
+- [Siparia](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/siparia-tt81.txt) — 26 localitys
+- [Tobago](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/tobago-tt90.txt) — 74 localitys
+- [Tunapuna/Piarco](https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions/blob/main/docs/llms-full/tunapuna-piarco-tt33.txt) — 37 localitys
+
+## Summary
+
+| Municipality | Localitys | 
+|---|---|
+| Arima | 2 | 
+| Chaguanas | 10 | 
+| Couva-Tabaquite-Talparo | 75 | 
+| Diego Martin | 20 | 
+| Mayaro/Rio Claro | 17 | 
+| Penal-Debe | 18 | 
+| Point Fortin | 2 | 
+| Port of Spain | 13 | 
+| Princes Town | 36 | 
+| San Fernando | 10 | 
+| San Juan-Laventille | 16 | 
+| Sangre Grande | 44 | 
+| Siparia | 26 | 
+| Tobago | 74 | 
+| Tunapuna/Piarco | 37 | 

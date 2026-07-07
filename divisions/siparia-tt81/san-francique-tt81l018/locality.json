@@ -1,0 +1,45 @@
+{
+  "id": "TT81L018",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "San Francique",
+    "en": "San Francique",
+    "slug": "san-francique-tt81l018"
+  },
+  "code": {
+    "id": "TT81L018",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT81",
+    "level": 1,
+    "name": {
+      "local": "Siparia",
+      "en": "Siparia",
+      "slug": "siparia-tt81"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT81",
+      "level": 1,
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.076",
+    "lon": "-61.653"
+  },
+  "metadata": {},
+  "source": {}
+}

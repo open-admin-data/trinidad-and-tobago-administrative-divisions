@@ -1,0 +1,45 @@
+{
+  "id": "TT31L007",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Saint Ann's",
+    "en": "Saint Ann's",
+    "slug": "saint-ann-s-tt31l007"
+  },
+  "code": {
+    "id": "TT31L007",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT31",
+    "level": 1,
+    "name": {
+      "local": "Diego Martin",
+      "en": "Diego Martin",
+      "slug": "diego-martin-tt31"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT31",
+      "level": 1,
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.677",
+    "lon": "-61.513"
+  },
+  "metadata": {},
+  "source": {}
+}

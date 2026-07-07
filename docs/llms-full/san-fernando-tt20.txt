@@ -1,0 +1,59 @@
+# San Fernando — Trinidad and Tobago Administrative Divisions
+
+> 10 localitys
+> Code: TT20
+> Coordinates: 10.28, -61.449
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Canaan
+
+Code: TT20L003, Coordinates: 10.253, -61.476
+
+
+### La Romain
+
+Code: TT20L008, Coordinates: 10.25, -61.484
+
+
+### Marabella
+
+Code: TT20L001, Coordinates: 10.306, -61.447
+
+
+### Mon Repos
+
+Code: TT20L002, Coordinates: 10.283, -61.446
+
+
+### Palmiste
+
+Code: TT20L010, Coordinates: 10.263, -61.465
+
+
+### Pleasantville
+
+Code: TT20L005, Coordinates: 10.269, -61.455
+
+
+### Saint Joseph
+
+Code: TT20L007, Coordinates: 10.284, -61.447
+
+
+### Union
+
+Code: TT20L004, Coordinates: 10.302, -61.44
+
+
+### Victoria
+
+Code: TT20L009, Coordinates: 10.261, -61.455
+
+
+### Vistabella
+
+Code: TT20L006, Coordinates: 10.289, -61.454
+
+

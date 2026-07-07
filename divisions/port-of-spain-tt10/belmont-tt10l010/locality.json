@@ -1,0 +1,45 @@
+{
+  "id": "TT10L010",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Belmont",
+    "en": "Belmont",
+    "slug": "belmont-tt10l010"
+  },
+  "code": {
+    "id": "TT10L010",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT10",
+    "level": 1,
+    "name": {
+      "local": "Port of Spain",
+      "en": "Port of Spain",
+      "slug": "port-of-spain-tt10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT10",
+      "level": 1,
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.668",
+    "lon": "-61.506"
+  },
+  "metadata": {},
+  "source": {}
+}

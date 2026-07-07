@@ -1,0 +1,384 @@
+# Couva-Tabaquite-Talparo — Trinidad and Tobago Administrative Divisions
+
+> 75 localitys
+> Code: TT36
+> Coordinates: 10.432, -61.311
+> Last updated: 2026-07-07. License: CC-BY-4.0.
+
+## Localitys
+
+### Agostini
+
+Code: TT36L048, Coordinates: 10.483, -61.4
+
+
+### Basterhall
+
+Code: TT36L028, Coordinates: 10.401, -61.441
+
+
+### Bonne Aventure
+
+Code: TT36L064, Coordinates: 10.334, -61.411
+
+
+### Brasso
+
+Code: TT36L046, Coordinates: 10.412, -61.321
+
+
+### Brasso Piedra
+
+Code: TT36L027, Coordinates: 10.44, -61.312
+
+
+### Brasso Venado
+
+Code: TT36L015, Coordinates: 10.425, -61.273
+
+
+### Brazil
+
+Code: TT36L050, Coordinates: 10.555, -61.276
+
+
+### Brickfield
+
+Code: TT36L042, Coordinates: 10.342, -61.275
+
+
+### Butler
+
+Code: TT36L018, Coordinates: 10.48, -61.463
+
+
+### Calcutta Settlement
+
+Code: TT36L052, Coordinates: 10.435, -61.449
+
+
+### California
+
+Code: TT36L001, Coordinates: 10.409, -61.473
+
+
+### Caparo
+
+Code: TT36L065, Coordinates: 10.457, -61.322
+
+
+### Carapichaima
+
+Code: TT36L004, Coordinates: 10.482, -61.451
+
+
+### Caratal
+
+Code: TT36L025, Coordinates: 10.35, -61.417
+
+
+### Carolina
+
+Code: TT36L011, Coordinates: 10.396, -61.427
+
+
+### Chandernagore Settlement
+
+Code: TT36L019, Coordinates: 10.493, -61.41
+
+
+### Chase Village
+
+Code: TT36L071, Coordinates: 10.476, -61.411
+
+
+### Chickland
+
+Code: TT36L023, Coordinates: 10.427, -61.376
+
+
+### Claxton Bay
+
+Code: TT36L003, Coordinates: 10.366, -61.46
+
+
+### Coryal
+
+Code: TT36L033, Coordinates: 10.485, -61.434
+
+
+### Couva
+
+Code: TT36L002, Coordinates: 10.422, -61.441
+
+
+### Couva
+
+Code: TT36L006, Coordinates: 10.422, -61.467
+
+
+### Diamond
+
+Code: TT36L049, Coordinates: 10.368, -61.437
+
+
+### Dowe
+
+Code: TT36L014, Coordinates: 10.404, -61.471
+
+
+### El Quemado
+
+Code: TT36L022, Coordinates: 10.483, -61.25
+
+
+### Exchange
+
+Code: TT36L007, Coordinates: 10.422, -61.453
+
+
+### Felicity Hall
+
+Code: TT36L032, Coordinates: 10.448, -61.477
+
+
+### Flanagin Town
+
+Code: TT36L009, Coordinates: 10.432, -61.316
+
+
+### Forres Park
+
+Code: TT36L069, Coordinates: 10.364, -61.431
+
+
+### Four Roads
+
+Code: TT36L062, Coordinates: 10.487, -61.218
+
+
+### Freeport
+
+Code: TT36L054, Coordinates: 10.458, -61.416
+
+
+### Friendship
+
+Code: TT36L072, Coordinates: 10.388, -61.474
+
+
+### Gasparillo
+
+Code: TT36L070, Coordinates: 10.317, -61.426
+
+
+### Gordon Settlement
+
+Code: TT36L063, Coordinates: 10.39, -61.392
+
+
+### Guaracara Junction
+
+Code: TT36L074, Coordinates: 10.38, -61.325
+
+
+### Hermitage
+
+Code: TT36L066, Coordinates: 10.35, -61.433
+
+
+### Indian Chain
+
+Code: TT36L055, Coordinates: 10.396, -61.412
+
+
+### Jaitoo
+
+Code: TT36L031, Coordinates: 10.435, -61.389
+
+
+### Kelly Junction
+
+Code: TT36L021, Coordinates: 10.327, -61.373
+
+
+### La Carriere
+
+Code: TT36L058, Coordinates: 10.323, -61.454
+
+
+### Las Lomas
+
+Code: TT36L039, Coordinates: 10.538, -61.314
+
+
+### Longdenville
+
+Code: TT36L041, Coordinates: 10.506, -61.372
+
+
+### Los Atajos
+
+Code: TT36L026, Coordinates: 10.417, -61.3
+
+
+### Madras Settlement
+
+Code: TT36L012, Coordinates: 10.553, -61.334
+
+
+### Mamoral
+
+Code: TT36L061, Coordinates: 10.449, -61.291
+
+
+### Mayo
+
+Code: TT36L073, Coordinates: 10.354, -61.381
+
+
+### Mc Bean
+
+Code: TT36L059, Coordinates: 10.448, -61.452
+
+
+### Morichal
+
+Code: TT36L037, Coordinates: 10.36, -61.351
+
+
+### Mundo Nuevo
+
+Code: TT36L047, Coordinates: 10.478, -61.259
+
+
+### Nancoo Village
+
+Code: TT36L029, Coordinates: 10.564, -61.325
+
+
+### Orange Valley
+
+Code: TT36L043, Coordinates: 10.459, -61.473
+
+
+### Ouplay
+
+Code: TT36L030, Coordinates: 10.397, -61.456
+
+
+### Palmiste
+
+Code: TT36L017, Coordinates: 10.493, -61.368
+
+
+### Pepper Village
+
+Code: TT36L060, Coordinates: 10.403, -61.356
+
+
+### Phoenix Park
+
+Code: TT36L075, Coordinates: 10.384, -61.46
+
+
+### Piparo
+
+Code: TT36L013, Coordinates: 10.34, -61.341
+
+
+### Plaisance Park
+
+Code: TT36L036, Coordinates: 10.337, -61.458
+
+
+### Preysal
+
+Code: TT36L045, Coordinates: 10.422, -61.404
+
+
+### Saint Andrew
+
+Code: TT36L051, Coordinates: 10.423, -61.479
+
+
+### Saint Margaret
+
+Code: TT36L024, Coordinates: 10.345, -61.453
+
+
+### Saint Marys
+
+Code: TT36L008, Coordinates: 10.462, -61.427
+
+
+### San Francisco Settlement
+
+Code: TT36L010, Coordinates: 10.432, -61.395
+
+
+### San Rafael
+
+Code: TT36L053, Coordinates: 10.574, -61.27
+
+
+### Soledad
+
+Code: TT36L067, Coordinates: 10.358, -61.452
+
+
+### Spring
+
+Code: TT36L020, Coordinates: 10.421, -61.426
+
+
+### Spring Vale
+
+Code: TT36L034, Coordinates: 10.374, -61.425
+
+
+### Tabaquite
+
+Code: TT36L005, Coordinates: 10.394, -61.302
+
+
+### Talparo
+
+Code: TT36L057, Coordinates: 10.5, -61.267
+
+
+### Todd&#39;s Road
+
+Code: TT36L035, Coordinates: 10.481, -61.333
+
+
+### Tortuga
+
+Code: TT36L068, Coordinates: 10.372, -61.393
+
+
+### Unis
+
+Code: TT36L044, Coordinates: 10.334, -61.278
+
+
+### Upper Carapichaima
+
+Code: TT36L038, Coordinates: 10.446, -61.396
+
+
+### Waterloo
+
+Code: TT36L016, Coordinates: 10.478, -61.469
+
+
+### Windsor Park
+
+Code: TT36L040, Coordinates: 10.384, -61.444
+
+
+### Wyaby
+
+Code: TT36L056, Coordinates: 10.481, -61.445
+
+

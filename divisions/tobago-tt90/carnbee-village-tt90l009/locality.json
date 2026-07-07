@@ -1,0 +1,45 @@
+{
+  "id": "TT90L009",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Carnbee Village",
+    "en": "Carnbee Village",
+    "slug": "carnbee-village-tt90l009"
+  },
+  "code": {
+    "id": "TT90L009",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.167",
+    "lon": "-60.784"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TT90L056",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Harmony Hall",
+    "en": "Harmony Hall",
+    "slug": "harmony-hall-tt90l056"
+  },
+  "code": {
+    "id": "TT90L056",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.198",
+    "lon": "-60.732"
+  },
+  "metadata": {},
+  "source": {}
+}

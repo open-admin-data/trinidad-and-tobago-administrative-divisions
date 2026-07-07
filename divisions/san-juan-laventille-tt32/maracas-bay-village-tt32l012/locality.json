@@ -1,0 +1,45 @@
+{
+  "id": "TT32L012",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Maracas Bay Village",
+    "en": "Maracas Bay Village",
+    "slug": "maracas-bay-village-tt32l012"
+  },
+  "code": {
+    "id": "TT32L012",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT32",
+    "level": 1,
+    "name": {
+      "local": "San Juan-Laventille",
+      "en": "San Juan-Laventille",
+      "slug": "san-juan-laventille-tt32"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT32",
+      "level": 1,
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.753",
+    "lon": "-61.438"
+  },
+  "metadata": {},
+  "source": {}
+}

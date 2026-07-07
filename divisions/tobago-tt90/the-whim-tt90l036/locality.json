@@ -1,0 +1,45 @@
+{
+  "id": "TT90L036",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "The Whim",
+    "en": "The Whim",
+    "slug": "the-whim-tt90l036"
+  },
+  "code": {
+    "id": "TT90L036",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.206",
+    "lon": "-60.744"
+  },
+  "metadata": {},
+  "source": {}
+}

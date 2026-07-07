@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Trinidad and Tobago Administrative Divisions Dataset"
+version: "2026.07"
+date-released: "2026-07-07"
+url: "https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - trinidad and tobago
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Trinidad and Tobago's administrative hierarchy:
+  15 municipalitys, 400 localitys.
+  Bilingual with coordinates and postal codes where available.

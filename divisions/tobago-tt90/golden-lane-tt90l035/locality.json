@@ -1,0 +1,45 @@
+{
+  "id": "TT90L035",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Golden Lane",
+    "en": "Golden Lane",
+    "slug": "golden-lane-tt90l035"
+  },
+  "code": {
+    "id": "TT90L035",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT90",
+    "level": 1,
+    "name": {
+      "local": "Tobago",
+      "en": "Tobago",
+      "slug": "tobago-tt90"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT90",
+      "level": 1,
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.243",
+    "lon": "-60.735"
+  },
+  "metadata": {},
+  "source": {}
+}

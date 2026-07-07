@@ -1,0 +1,45 @@
+{
+  "id": "TT71L023",
+  "level": 2,
+  "level_name": {
+    "local": "Locality",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "Sixth Company",
+    "en": "Sixth Company",
+    "slug": "sixth-company-tt71l023"
+  },
+  "code": {
+    "id": "TT71L023",
+    "iso": null
+  },
+  "parent": {
+    "id": "TT71",
+    "level": 1,
+    "name": {
+      "local": "Princes Town",
+      "en": "Princes Town",
+      "slug": "princes-town-tt71"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TT71",
+      "level": 1,
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.263",
+    "lon": "-61.345"
+  },
+  "metadata": {},
+  "source": {}
+}

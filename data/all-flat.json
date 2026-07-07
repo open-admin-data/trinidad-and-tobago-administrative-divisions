@@ -1,0 +1,500 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/tt/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/trinidad-and-tobago-administrative-divisions",
+  "data": [
+    {
+      "id": "TT10",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Port of Spain",
+        "en": "Port of Spain",
+        "slug": "port-of-spain-tt10"
+      },
+      "code": {
+        "id": "TT10",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 13
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.662",
+        "lon": "-61.513"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/port-of-spain-tt10/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT20",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-tt20"
+      },
+      "code": {
+        "id": "TT20",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.28",
+        "lon": "-61.449"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/san-fernando-tt20/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT30",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Arima",
+        "en": "Arima",
+        "slug": "arima-tt30"
+      },
+      "code": {
+        "id": "TT30",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.624",
+        "lon": "-61.278"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/arima-tt30/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT31",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Diego Martin",
+        "en": "Diego Martin",
+        "slug": "diego-martin-tt31"
+      },
+      "code": {
+        "id": "TT31",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 20
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.708",
+        "lon": "-61.558"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/diego-martin-tt31/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT32",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "San Juan-Laventille",
+        "en": "San Juan-Laventille",
+        "slug": "san-juan-laventille-tt32"
+      },
+      "code": {
+        "id": "TT32",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 16
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.68",
+        "lon": "-61.461"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/san-juan-laventille-tt32/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT33",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Tunapuna/Piarco",
+        "en": "Tunapuna/Piarco",
+        "slug": "tunapuna-piarco-tt33"
+      },
+      "code": {
+        "id": "TT33",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 37
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.667",
+        "lon": "-61.352"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/tunapuna-piarco-tt33/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT36",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Couva-Tabaquite-Talparo",
+        "en": "Couva-Tabaquite-Talparo",
+        "slug": "couva-tabaquite-talparo-tt36"
+      },
+      "code": {
+        "id": "TT36",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 75
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.432",
+        "lon": "-61.311"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/couva-tabaquite-talparo-tt36/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT40",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Chaguanas",
+        "en": "Chaguanas",
+        "slug": "chaguanas-tt40"
+      },
+      "code": {
+        "id": "TT40",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 10
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.535",
+        "lon": "-61.404"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/chaguanas-tt40/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT51",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Mayaro/Rio Claro",
+        "en": "Mayaro/Rio Claro",
+        "slug": "mayaro-rio-claro-tt51"
+      },
+      "code": {
+        "id": "TT51",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 17
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.305",
+        "lon": "-61.106"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/mayaro-rio-claro-tt51/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT61",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Sangre Grande",
+        "en": "Sangre Grande",
+        "slug": "sangre-grande-tt61"
+      },
+      "code": {
+        "id": "TT61",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 44
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.681",
+        "lon": "-61.123"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/sangre-grande-tt61/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT71",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Princes Town",
+        "en": "Princes Town",
+        "slug": "princes-town-tt71"
+      },
+      "code": {
+        "id": "TT71",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 36
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.196",
+        "lon": "-61.282"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/princes-town-tt71/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT72",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Penal-Debe",
+        "en": "Penal-Debe",
+        "slug": "penal-debe-tt72"
+      },
+      "code": {
+        "id": "TT72",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 18
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.151",
+        "lon": "-61.426"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/penal-debe-tt72/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT80",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Point Fortin",
+        "en": "Point Fortin",
+        "slug": "point-fortin-tt80"
+      },
+      "code": {
+        "id": "TT80",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.171",
+        "lon": "-61.664"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/point-fortin-tt80/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT81",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Siparia",
+        "en": "Siparia",
+        "slug": "siparia-tt81"
+      },
+      "code": {
+        "id": "TT81",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 26
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "10.154",
+        "lon": "-61.565"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/siparia-tt81/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    },
+    {
+      "id": "TT90",
+      "level": 1,
+      "level_name": {
+        "local": "Municipality",
+        "en": "Municipality"
+      },
+      "name": {
+        "local": "Tobago",
+        "en": "Tobago",
+        "slug": "tobago-tt90"
+      },
+      "code": {
+        "id": "TT90",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "locality": 74
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "11.248",
+        "lon": "-60.675"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/tt/municipalities/tobago-tt90/",
+        "api": "https://openadmindata.org/api/tt/"
+      }
+    }
+  ]
+}
